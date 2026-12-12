@@ -853,8 +853,7 @@
         <h3 class="sub-heading">Featured Videos from Other Channels</h3>
         <div class="yt-add-bar">
           <input type="text" id="ytTitleInput" class="input-field" placeholder="Video title (e.g., Hadith al-Ghadeer Lecture)" aria-label="Video title" />
-          <input type="text" id="ytUrlInput" class="input-field" placeholder="Paste any YouTube URL or Video ID..." aria-label="https://www.youtube.com/watch?v=w1J_-7SZ4OU" />
-          <input type="text" id="ytUrlInput" class="input-field" placeholder="Paste any YouTube URL or Video ID..." aria-label="https://www.youtube.com/watch?v=x8gWEAqPp7k" />
+          <input type="text" id="ytUrlInput" class="input-field" placeholder="Paste any YouTube URL or Video ID..." aria-label="YouTube URL or Video ID" />
           <button type="button" class="btn btn-primary" id="addOtherYtBtn">Preview Video</button>
         </div>
         <div id="otherVideoGrid" class="yt-grid"></div>
@@ -960,9 +959,11 @@
 
     // 4. Add videos from ANY other YouTube channel here (paste full YouTube URL or video ID)
     const OTHER_YOUTUBE_VIDEOS = [
-      // Example:
-      { title: 'Great Shia Scholars of India (Persian Documentary with Urdu Subtitles)', channelName: 'ejazhusain786'
-, url: 'https://www.youtube.com/watch?v=w1J_-7SZ4OU' }
+      {
+        title: 'Great Shia Scholars of India (Persian Documentary with Urdu Subtitles)',
+        channelName: 'ejazhusain786',
+        url: 'https://www.youtube.com/watch?v=w1J_-7SZ4OU'
+      }
     ];
 
     // 5. Add important external websites here
