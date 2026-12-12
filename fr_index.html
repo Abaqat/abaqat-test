@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abaqat al-Anwar (Français) — عبقات الأنوار في إمامة الأئمة الأطهار</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: #ffffff;
+      color: #1e293b;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .topbar {
+      background-color: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      text-decoration: none;
+      color: #064e3b;
+      flex-wrap: wrap;
+    }
+
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+    }
+
+    .brand-ar {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #0f766e;
+      direction: rtl;
+    }
+
+    .brand-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      background-color: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a,
+    .nav-links button {
+      text-decoration: none;
+      color: #334155;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 6px 4px;
+      border: none;
+      background: none;
+      font-family: inherit;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links button:hover {
+      color: #047857;
+      border-bottom-color: #047857;
+    }
+
+    .nav-links .nav-home-tab {
+      background-color: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-weight: 700;
+    }
+
+    .nav-links .nav-home-tab:hover {
+      background-color: #d1fae5;
+      border-color: #059669;
+      border-bottom-color: #059669;
+    }
+
+    .hero-banner {
+      background: linear-gradient(125deg, #065f46 0%, #0d9488 45%, #1d4ed8 100%);
+      border-bottom: 4px solid #f59e0b;
+      color: #ffffff;
+      padding: 18px 20px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.12);
+    }
+
+    .banner-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 190px 1fr 190px;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .banner-media {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 6px;
+    }
+
+    .banner-img-wrap {
+      width: 180px;
+      height: 124px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 2px solid rgba(251, 191, 36, 0.85);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.28);
+      background-color: #064e3b;
+    }
+
+    .banner-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .banner-caption {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #fef3c7;
+      letter-spacing: 0.01em;
+      line-height: 1.3;
+    }
+
+    .banner-hadith {
+      text-align: center;
+      padding: 10px 14px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 12px;
+      backdrop-filter: blur(4px);
+    }
+
+    .hadith-label {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background-color: #f59e0b;
+      color: #1e293b;
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .hadith-ar {
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.5;
+      color: #ffffff;
+      direction: rtl;
+      margin-bottom: 4px;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    }
+
+    .hadith-trans {
+      font-size: 0.98rem;
+      font-weight: 500;
+      color: #f0fdfa;
+      margin-bottom: 6px;
+    }
+
+    .hadith-ref {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #fde68a;
+    }
+
+    .main-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 36px 20px 56px;
+      background-color: #ffffff;
+    }
+
+    .section {
+      margin-bottom: 48px;
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #e2e8f0;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .section-subtitle {
+      font-size: 0.9rem;
+      color: #64748b;
+    }
+
+    .book-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 200px;
+      width: 100%;
+      padding: 10px 14px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-family: inherit;
+      color: #0f172a;
+      background-color: #ffffff;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: #0d9488;
+      box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.14);
+    }
+
+    .book-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .book-card {
+      text-decoration: none;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 16px 18px;
+      background-color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+    }
+
+    .book-card:hover,
+    .book-card:focus-visible {
+      outline: none;
+      transform: translateY(-2px);
+      border-color: #0d9488;
+      background-color: #f0fdfa;
+      box-shadow: 0 8px 18px rgba(13, 148, 136, 0.1);
+    }
+
+    .book-info {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+    }
+
+    .book-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #0f172a;
+      overflow-wrap: anywhere;
+    }
+
+    .book-meta {
+      font-size: 0.82rem;
+      color: #64748b;
+      overflow-wrap: anywhere;
+    }
+
+    .book-action {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .pdf-badge {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #ffffff;
+      background-color: #047857;
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .pages-tag {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: #475569;
+    }
+
+    .articles-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      align-items: start;
+      margin-bottom: 24px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #065f46;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #334155;
+      margin-bottom: 12px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .article-link {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background-color: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .article-link:hover {
+      background-color: #d1fae5;
+      border-color: #059669;
+    }
+
+    .fact-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .fact-list li {
+      font-size: 0.9rem;
+      color: #334155;
+      border-left: 3px solid #0d9488;
+      padding-left: 14px;
+    }
+
+    .fact-list strong {
+      color: #0f172a;
+    }
+
+    .sub-heading {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 14px;
+    }
+
+    .eulogy-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .eulogy-card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-top: 3px solid #1d4ed8;
+      border-radius: 10px;
+      padding: 18px;
+    }
+
+    .eulogy-quote {
+      font-size: 0.92rem;
+      color: #334155;
+      margin-bottom: 10px;
+    }
+
+    .eulogy-author {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .eulogy-source {
+      font-size: 0.78rem;
+      color: #64748b;
+    }
+
+    .footer {
+      border-top: 1px solid #e2e8f0;
+      background-color: #ffffff;
+      padding: 22px 20px;
+      text-align: center;
+      font-size: 0.86rem;
+      color: #64748b;
+    }
+
+    .footer a {
+      color: #047857;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 60;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background-color: #ffffff;
+      border-radius: 14px;
+      max-width: 480px;
+      width: 100%;
+      padding: 24px;
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.25);
+      border: 1px solid #e2e8f0;
+    }
+
+    .modal-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #065f46;
+      margin-bottom: 8px;
+    }
+
+    .modal-text {
+      font-size: 0.92rem;
+      color: #334155;
+      margin-bottom: 12px;
+    }
+
+    .modal-route {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.82rem;
+      background-color: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      padding: 8px 12px;
+      border-radius: 8px;
+      color: #0f172a;
+      margin-bottom: 16px;
+      word-break: break-all;
+      direction: ltr;
+      text-align: left;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .btn {
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      border: 1px solid transparent;
+      min-height: 40px;
+    }
+
+    .btn-primary {
+      background-color: #047857;
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: #065f46;
+    }
+
+    @media (max-width: 960px) {
+      .banner-inner {
+        grid-template-columns: 150px 1fr 150px;
+        gap: 14px;
+      }
+
+      .banner-img-wrap {
+        width: 144px;
+        height: 102px;
+      }
+
+      .articles-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .topbar-inner {
+        padding: 10px 14px;
+      }
+
+      .brand-title {
+        font-size: 1.05rem;
+      }
+
+      .brand-ar {
+        font-size: 0.9rem;
+      }
+
+      .hero-banner {
+        padding: 14px;
+      }
+
+      .banner-inner {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .banner-media {
+        flex-direction: row;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .banner-img-wrap {
+        width: 112px;
+        height: 80px;
+        flex-shrink: 0;
+      }
+
+      .hadith-ar {
+        font-size: 1.2rem;
+      }
+
+      .main-container {
+        padding: 24px 14px 40px;
+      }
+
+      .book-grid,
+      .eulogy-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .book-card {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+      }
+
+      .book-action {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+      }
+
+      .hadith-ar {
+        font-size: 1.12rem;
+      }
+
+      .hadith-trans {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-title">ABAQAT AL-ANWAR</span>
+        <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
+        <span class="brand-badge">Français</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigation">
+        <button type="button" class="nav-home-tab" id="homeTabBtn">← Accueil</button>
+        <a href="#books">Télécharger les livres</a>
+        <a href="#articles">Articles</a>
+        <button type="button" id="backLangBtn">Toutes les langues</button>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" class="hero-banner" aria-label="Featured Hadith Banner">
+    <div class="banner-inner">
+      <div class="banner-media">
+        <div class="banner-img-wrap">
+          <img src="images/abaqat-books.png" alt="Volumes d’Abaqat al-Anwar" />
+        </div>
+        <span class="banner-caption"><em>Abaqat al-Anwar</em><br />Chef-d’œuvre en plusieurs volumes</span>
+      </div>
+
+      <div class="banner-hadith">
+        <span class="hadith-label">Hadith du Prophète Muhammad (PSSL)</span>
+        <p class="hadith-ar">«مَنْ كُنْتُ مَوْلَاهُ فَعَلِيٌّ مَوْلَاهُ»</p>
+        <p class="hadith-trans">« Celui dont je suis le Maître (Mawla), ‘Ali est son Maître (Mawla). »</p>
+        <p class="hadith-ref">Référence : <em>‘Abaqat al-Anwar fi Imamat al-A’immat al-Athar</em> — Hadith al-Ghadeer, Vol. 1, pp. 203–205 (confirmant le Tawatur via Jalal al-Din al-Suyuti)</p>
+      </div>
+
+      <div class="banner-media">
+        <div class="banner-img-wrap">
+          <img src="images/resting-place.png" alt="Lieu de repos d’Allamah Mir Hamid Hussain Lakhnawi à l’Imambara Ghufran Ma’ab, Lucknow" style="transform: scale(1.14);" />
+        </div>
+        <span class="banner-caption">Lieu de repos de<br />Mir Hamid Hussain Lakhnawi</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-container" id="mainContainer">
+    <section id="books" class="section">
+      <div class="section-header">
+        <h1 class="section-title">Télécharger les livres (PDF Google Drive)</h1>
+        <span class="section-subtitle">Résumés des dix hadiths fondamentaux d’Abaqat al-Anwar (issus d’alabaqat.com)</span>
+      </div>
+      <div class="book-controls">
+        <input type="text" id="bookSearch" class="search-input" placeholder="Filtrer les livres par titre de hadith ou auteur du résumé..." aria-label="Filtrer les livres par titre de hadith ou auteur du résumé..." />
+      </div>
+      <div class="book-grid" id="bookGrid"></div>
+      
+    </section>
+
+    <section id="articles" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Articles et hommages des savants</h2>
+        <span class="section-subtitle">Adapté du site officiel alabaqat.com</span>
+      </div>
+      <div class="articles-grid" id="articlesGrid"></div>
+      <h3 class="sub-heading">Hommages des grands savants</h3>
+      <div class="eulogy-grid" id="eulogyGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      <strong>ABAQAT AL-ANWAR — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
+      Ressource officielle: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      Contact: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+    </p>
+  </footer>
+
+  <div class="modal-backdrop" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <h3 class="modal-title" id="modalTitle">Lien PDF Google Drive</h3>
+      <p class="modal-text" id="modalText"></p>
+      <div class="modal-route" id="modalRoute"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="closeModalBtn">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       EASY CONTENT CONFIGURATION
+       1. Add a new book PDF: add an object to BOOKS_DATA
+       2. Add a new article: add an object to ARTICLES_DATA
+       3. Add a new eulogy: add an object to EULOGIES_DATA
+       4. Add a brand-new section: add an object to CUSTOM_SECTIONS_DATA
+       ========================================================================= */
+    const PDF_BADGE_TEXT = "PDF Google Drive ↗";
+    const PAGES_UNIT = "pages";
+
+    const BOOKS_DATA = [
+      {
+            "title": "1. Hadith al-Manzilah",
+            "meta": "Résumé : Somayeh Khalili Ashtiyani",
+            "pages": "59",
+            "gdriveUrl": "https://drive.google.com/file/d/YOUR_GDRIVE_FILE_ID_01/view",
+            "keywords": "hadith manzilah manzelat"
+      },
+      {
+            "title": "2. Hadith al-Ghadeer",
+            "meta": "Résumé : Somayeh Khalili Ashtiyani",
+            "pages": "36",
+            "gdriveUrl": "https://drive.google.com/file/d/YOUR_GDRIVE_FILE_ID_02/view",
+            "keywords": "hadith ghadeer ghadir"
+      },
+      {
+            "title": "3. Hadith al-Tayr",
+            "meta": "Résumé : Somayeh Khalili Ashtiyani",
+            "pages": "27",
+            "gdriveUrl": "https://drive.google.com/file/d/YOUR_GDRIVE_FILE_ID_03/view",
+            "keywords": "hadith tayr tair"
+      },
+      {
+            "title": "4. Hadith Madinat al-‘Ilm",
+            "meta": "Résumé : Somayeh Khalili Ashtiyani",
+            "pages": "31",
+            "gdriveUrl": "https://drive.google.com/file/d/YOUR_GDRIVE_FILE_ID_04/view",
+            "keywords": "hadith madinat ilm"
+      },
+      {
+            "title": "5. Hadith al-Wilayah",
+            "meta": "Résumé : Somayeh Khalili Ashtiyani",
+            "pages": "35",
+            "gdriveUrl": "https://drive.google.com/file/d/YOUR_GDRIVE_FILE_ID_05/view",
+            "keywords": "hadith wilayah"
+      },
+      {
+            "title": "6. Hadith al-Tashbih",
+            "meta": "Résumé : Morteza Naderi",
+            "pages": "32",
+            "gdriveUrl": "https://drive.google.com/file/d/YOUR_GDRIVE_FILE_ID_06/view",
+            "keywords": "hadith tashbih"
+      },
+      {
+            "title": "7. Hadith al-Noor",
+            "meta": "Résumé : Somayeh Khalili Ashtiyani",
+            "pages": "35",
+            "gdriveUrl": "https://drive.google.com/file/d/YOUR_GDRIVE_FILE_ID_07/view",
+            "keywords": "hadith noor"
+      },
+      {
+            "title": "8. Hadith al-Safinah",
+            "meta": "Résumé : Somayeh Khalili Ashtiyani",
+            "pages": "23",
+            "gdriveUrl": "https://drive.google.com/file/d/YOUR_GDRIVE_FILE_ID_08/view",
+            "keywords": "hadith safinah"
+      },
+      {
+            "title": "9. Hadith Ayah al-Wilayah",
+            "meta": "Résumé : Somayeh Khalili Ashtiyani",
+            "pages": "37",
+            "gdriveUrl": "https://drive.google.com/file/d/YOUR_GDRIVE_FILE_ID_09/view",
+            "keywords": "hadith ayah wilayah"
+      },
+      {
+            "title": "10. Hadith al-Thaqalayn",
+            "meta": "Résumé : Somayeh Khalili Ashtiyani",
+            "pages": "27",
+            "gdriveUrl": "https://drive.google.com/file/d/YOUR_GDRIVE_FILE_ID_10/view",
+            "keywords": "hadith thaqalayn saqalain"
+      }
+];
+
+    /* To add a new article HTML file you created, append an object to ARTICLES_DATA like:
+       {
+         title: 'New Article Title',
+         paragraphs: ['Brief summary of the article.'],
+         url: 'articles/new_article.html'
+       }
+    */
+    const ARTICLES_DATA = [
+      {
+            "title": "À propos d’Abaqat al-Anwar",
+            "paragraphs": [
+                  "<strong><em>‘Abaqat al-Anwar fi Imamat al-A’immat al-Athar</em></strong> est largement considéré comme l’un des plus grands chefs-d’œuvre de l’érudition islamique sur le thème de l’Imamat. Rédigé en persan par <strong>Allamah Mir Hamid Hussain Musavi Lakhnawi</strong>, cet ouvrage constitue une réfutation scientifique complète du septième chapitre de <em>Tuhfah-ye Ithna ‘Ashariyyah</em> de Shah ‘Abd al-‘Aziz Dehlavi.",
+                  "Dans son ouvrage, Shah ‘Abd al-‘Aziz contestait les traditions prouvant l’Imamat de l’Imam ‘Ali (AS). En réponse, Allamah Mir Hamid Hussain a établi la transmission ininterrompue (<em>Tawatur</em>) et l’authenticité de ces hadiths prophétiques directement à partir des sources sunnites classiques."
+            ]
+      },
+      {
+            "title": "Biographie d’Allamah Mir Hamid Hussain Lakhnawi",
+            "facts": [
+                  {
+                        "label": "Nom complet",
+                        "value": "Sayyid Mir Hamid Hussain Musavi Kintoori Lakhnawi Nishapuri"
+                  },
+                  {
+                        "label": "Naissance",
+                        "value": "4 Muharram 1246 H (25 juin 1830) à Lucknow, Inde"
+                  },
+                  {
+                        "label": "Lignée et maîtres",
+                        "value": "Fils du Mufti Sayyid Muhammad Quli Musavi ; formé en jurisprudence, théologie (<em>Kalam</em>) et éthique auprès des grands savants de Lucknow"
+                  },
+                  {
+                        "label": "Décès",
+                        "value": "1306 H (1888) à Lucknow, à l’âge de soixante ans"
+                  },
+                  {
+                        "label": "Lieu de repos",
+                        "value": "Imambara Ghufran Ma’ab, Lucknow, Inde"
+                  }
+            ]
+      }
+];
+
+    const EULOGIES_DATA = [
+      {
+            "quote": "« ‘Abaqat al-Anwar est le plus grand ouvrage jamais compilé sur le sujet de l’Imamat, depuis les débuts de l’ère islamique jusqu’à nos jours. »",
+            "author": "Cheikh Aqa Buzurg Tehrani",
+            "source": "<em>Alamus-Shia</em>, Vol. 1, p. 348"
+      },
+      {
+            "quote": "« En l’étudiant, j’y ai découvert une source jaillissante et un fleuve intarissable de savoir, mesurant ainsi l’immensité de l’érudition de son auteur. »",
+            "author": "Sayyid Muhsin Amin ‘Amuli",
+            "source": "<em>A‘yan al-Shia</em>, Vol. 18, p. 371"
+      },
+      {
+            "quote": "« Depuis l’avènement de l’islam jusqu’à aujourd’hui, aucun livre semblable à ‘Abaqat n’a été écrit. Une telle œuvre est impossible sans la grâce divine. »",
+            "author": "Cheikh ‘Abbas Qummi",
+            "source": "<em>Hadiyat al-Ahbab</em>, p. 177 &amp; <em>Fawa’id-e Razaviyya</em>"
+      },
+      {
+            "quote": "« Le doux parfum d’‘Abaqat a embaumé le monde entier et sa renommée s’est répandue de l’Orient à l’Occident. Quiconque l’étudie comprend qu’il s’agit d’un miracle manifeste. »",
+            "author": "Allamah ‘Abd al-Husayn Amini",
+            "source": "<em>Al-Ghadeer</em>, Vol. 1, p. 156"
+      }
+];
+
+    /* Example to add a new section in the future:
+       {
+         id: 'videos',
+         title: 'Lectures & Videos',
+         subtitle: 'Selected talks on Abaqat al-Anwar',
+         showInNav: true,
+         cards: [{ title: 'Introduction Lecture', paragraphs: ['Video description here.'] }]
+       }
+    */
+    const CUSTOM_SECTIONS_DATA = [];
+
+    (function () {
+      const bookGrid = document.getElementById('bookGrid');
+      const articlesGrid = document.getElementById('articlesGrid');
+      const eulogyGrid = document.getElementById('eulogyGrid');
+      const mainContainer = document.getElementById('mainContainer');
+      const navLinks = document.getElementById('navLinks');
+      const bookSearch = document.getElementById('bookSearch');
+      const backLangBtn = document.getElementById('backLangBtn');
+      const homeTabBtn = document.getElementById('homeTabBtn');
+      const infoModal = document.getElementById('infoModal');
+      const modalTitle = document.getElementById('modalTitle');
+      const modalText = document.getElementById('modalText');
+      const modalRoute = document.getElementById('modalRoute');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+
+      function renderBooks() {
+        bookGrid.innerHTML = '';
+        BOOKS_DATA.forEach(function (b) {
+          const a = document.createElement('a');
+          a.className = 'book-card';
+          a.href = b.gdriveUrl;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.setAttribute('data-book', b.title);
+          a.setAttribute('data-search', (b.keywords || '') + ' ' + b.title.toLowerCase() + ' ' + b.meta.toLowerCase());
+          a.innerHTML =
+            '<div class="book-info">' +
+              '<span class="book-title">' + b.title + '</span>' +
+              '<span class="book-meta">' + b.meta + '</span>' +
+            '</div>' +
+            '<div class="book-action">' +
+              '<span class="pdf-badge">' + PDF_BADGE_TEXT + '</span>' +
+              '<span class="pages-tag">' + b.pages + ' ' + PAGES_UNIT + '</span>' +
+            '</div>';
+
+          a.addEventListener('click', function (e) {
+            const href = a.getAttribute('href') || '';
+            if (href.indexOf('YOUR_GDRIVE_FILE_ID') !== -1) {
+              e.preventDefault();
+              modalTitle.textContent = b.title;
+              modalText.textContent = "Pour relier directement ce livre à son fichier PDF sur Google Drive, remplacez l’identifiant provisoire dans BOOKS_DATA par l’identifiant réel de votre fichier Google Drive :";
+              modalRoute.textContent = href;
+              infoModal.classList.add('open');
+            }
+          });
+          bookGrid.appendChild(a);
+        });
+      }
+
+      function renderArticles() {
+        articlesGrid.innerHTML = '';
+        ARTICLES_DATA.forEach(function (art) {
+          const card = document.createElement('article');
+          card.className = 'card';
+          let html = '<h3>' + art.title + '</h3>';
+          if (art.paragraphs) {
+            art.paragraphs.forEach(function (p) { html += '<p>' + p + '</p>'; });
+          }
+          if (art.facts) {
+            html += '<ul class="fact-list">';
+            art.facts.forEach(function (f) { html += '<li><strong>' + f.label + ':</strong> ' + f.value + '</li>'; });
+            html += '</ul>';
+          }
+          if (art.url) {
+            html += '<a class="article-link" href="' + art.url + '">' + (art.linkText || 'Lire l’article') + ' &#8599;</a>';
+          }
+          card.innerHTML = html;
+          articlesGrid.appendChild(card);
+        });
+      }
+
+      function renderEulogies() {
+        eulogyGrid.innerHTML = '';
+        EULOGIES_DATA.forEach(function (eul) {
+          const card = document.createElement('article');
+          card.className = 'eulogy-card';
+          card.innerHTML =
+            '<p class="eulogy-quote">' + eul.quote + '</p>' +
+            '<div class="eulogy-author">' + eul.author + '</div>' +
+            '<div class="eulogy-source">' + eul.source + '</div>';
+          eulogyGrid.appendChild(card);
+        });
+      }
+
+      function renderCustomSections() {
+        CUSTOM_SECTIONS_DATA.forEach(function (sec) {
+          if (sec.showInNav) {
+            const link = document.createElement('a');
+            link.href = '#' + sec.id;
+            link.textContent = sec.title;
+            navLinks.insertBefore(link, backLangBtn);
+          }
+          const sectionEl = document.createElement('section');
+          sectionEl.id = sec.id;
+          sectionEl.className = 'section';
+          let cardsHtml = '';
+          (sec.cards || []).forEach(function (c) {
+            cardsHtml += '<article class="card"><h3>' + c.title + '</h3>';
+            (c.paragraphs || []).forEach(function (p) { cardsHtml += '<p>' + p + '</p>'; });
+            cardsHtml += '</article>';
+          });
+          sectionEl.innerHTML =
+            '<div class="section-header">' +
+              '<h2 class="section-title">' + sec.title + '</h2>' +
+              '<span class="section-subtitle">' + (sec.subtitle || '') + '</span>' +
+            '</div>' +
+            '<div class="articles-grid">' + cardsHtml + '</div>';
+          mainContainer.appendChild(sectionEl);
+        });
+      }
+
+      renderBooks();
+      renderArticles();
+      renderEulogies();
+      renderCustomSections();
+
+      bookSearch.addEventListener('input', function () {
+        const q = bookSearch.value.trim().toLowerCase();
+        const cards = bookGrid.querySelectorAll('.book-card');
+        cards.forEach(function (card) {
+          const text = card.getAttribute('data-search') || '';
+          card.style.display = text.indexOf(q) !== -1 ? 'flex' : 'none';
+        });
+      });
+
+      homeTabBtn.addEventListener('click', function () {
+        backLangBtn.click();
+      });
+
+      backLangBtn.addEventListener('click', function () {
+        window.location.href = 'index.html';
+      });
+
+      closeModalBtn.addEventListener('click', function () {
+        infoModal.classList.remove('open');
+      });
+
+      infoModal.addEventListener('click', function (e) {
+        if (e.target === infoModal) {
+          infoModal.classList.remove('open');
+        }
+      });
+
+      
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && infoModal.classList.contains('open')) {
+          infoModal.classList.remove('open');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

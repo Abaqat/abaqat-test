@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abaqat al-Anwar — عبقات الأنوار في إمامة الأئمة الأطهار</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: #ffffff;
+      color: #1e293b;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Top Navigation Bar */
+    .topbar {
+      background-color: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      text-decoration: none;
+      color: #064e3b;
+      flex-wrap: wrap;
+    }
+
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-ar {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #0f766e;
+      direction: rtl;
+    }
+
+    .nav-tabs {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: #334155;
+      font-size: 0.88rem;
+      font-weight: 600;
+      font-family: inherit;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      background-color: #f1f5f9;
+      color: #065f46;
+    }
+
+    .tab-btn.active {
+      background-color: #ecfdf5;
+      color: #065f46;
+      border-color: #a7f3d0;
+    }
+
+    /* Compact Vibrant Hero Banner */
+    .hero-banner {
+      background: linear-gradient(125deg, #065f46 0%, #0d9488 45%, #1d4ed8 100%);
+      border-bottom: 4px solid #f59e0b;
+      color: #ffffff;
+      padding: 18px 20px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.12);
+    }
+
+    .banner-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 190px 1fr 190px;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .banner-media {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 6px;
+    }
+
+    .banner-img-wrap {
+      width: 180px;
+      height: 124px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 2px solid rgba(251, 191, 36, 0.85);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.28);
+      background-color: #064e3b;
+    }
+
+    .banner-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .banner-caption {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #fef3c7;
+      letter-spacing: 0.01em;
+      line-height: 1.25;
+    }
+
+    .banner-hadith {
+      text-align: center;
+      padding: 10px 14px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 12px;
+      backdrop-filter: blur(4px);
+    }
+
+    .hadith-label {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background-color: #f59e0b;
+      color: #1e293b;
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .hadith-ar {
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.5;
+      color: #ffffff;
+      direction: rtl;
+      margin-bottom: 4px;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    }
+
+    .hadith-en {
+      font-size: 0.98rem;
+      font-weight: 500;
+      font-style: italic;
+      color: #f0fdfa;
+      margin-bottom: 6px;
+    }
+
+    .hadith-ref {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #fde68a;
+    }
+
+    /* Main Content Container on Pure White Background */
+    .main-container {
+      max-width: 1180px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+      background-color: #ffffff;
+      flex: 1;
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #e2e8f0;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .section-subtitle {
+      font-size: 0.9rem;
+      color: #64748b;
+    }
+
+    /* Language Selector Grid */
+    .lang-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .lang-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px 14px;
+      background-color: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+      font-family: inherit;
+      color: #0f172a;
+      min-height: 112px;
+      text-decoration: none;
+    }
+
+    .lang-card:hover,
+    .lang-card:focus-visible {
+      outline: none;
+      transform: translateY(-2px);
+      border-color: #0d9488;
+      background-color: #f0fdfa;
+      box-shadow: 0 8px 18px rgba(13, 148, 136, 0.12);
+    }
+
+    .lang-native {
+      font-size: 1.38rem;
+      font-weight: 700;
+      color: #065f46;
+      margin-bottom: 4px;
+    }
+
+    .lang-english {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #1e293b;
+    }
+
+    .lang-path {
+      margin-top: 6px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #64748b;
+      background-color: #f1f5f9;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .gallery-card {
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #ffffff;
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-2px);
+      border-color: #0d9488;
+      box-shadow: 0 8px 18px rgba(13, 148, 136, 0.1);
+    }
+
+    .gallery-thumb {
+      width: 100%;
+      height: 200px;
+      overflow: hidden;
+      background: #f8fafc;
+    }
+
+    .gallery-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-caption {
+      padding: 12px 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    /* YouTube Section */
+    .yt-subblock {
+      margin-bottom: 32px;
+    }
+
+    .yt-subblock:last-child {
+      margin-bottom: 0;
+    }
+
+    .sub-heading {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #065f46;
+      margin-bottom: 12px;
+    }
+
+    .yt-notice {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      color: #334155;
+      margin-bottom: 16px;
+    }
+
+    .yt-notice code {
+      background: #e2e8f0;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.84rem;
+    }
+
+    .yt-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .yt-card {
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    .yt-frame-wrap {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%;
+      background: #0f172a;
+    }
+
+    .yt-frame-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .yt-card-body {
+      padding: 12px 14px;
+    }
+
+    .yt-card-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 2px;
+    }
+
+    .yt-card-meta {
+      font-size: 0.8rem;
+      color: #64748b;
+    }
+
+    .yt-add-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+      background: #f8fafc;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .input-field {
+      flex: 1;
+      min-width: 190px;
+      padding: 9px 12px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-family: inherit;
+      color: #0f172a;
+      background: #ffffff;
+    }
+
+    .input-field:focus {
+      outline: none;
+      border-color: #0d9488;
+    }
+
+    /* Important Links */
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .link-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 18px 20px;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 12px;
+      background: #ffffff;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .link-card:hover {
+      transform: translateY(-2px);
+      border-color: #0d9488;
+      background: #f0fdfa;
+      box-shadow: 0 8px 18px rgba(13, 148, 136, 0.1);
+    }
+
+    .link-cat {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #065f46;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      padding: 2px 8px;
+      border-radius: 999px;
+      align-self: flex-start;
+    }
+
+    .link-title {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .link-desc {
+      font-size: 0.88rem;
+      color: #475569;
+    }
+
+    .link-url {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #047857;
+      word-break: break-all;
+    }
+
+    /* Contact Us */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 22px;
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #065f46;
+      margin-bottom: 10px;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      font-size: 0.92rem;
+      color: #334155;
+    }
+
+    .contact-list a {
+      color: #047857;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-list a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-form textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid #e2e8f0;
+      background-color: #ffffff;
+      padding: 22px 20px;
+      text-align: center;
+      font-size: 0.86rem;
+      color: #64748b;
+    }
+
+    .footer a {
+      color: #047857;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.6);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 60;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background-color: #ffffff;
+      border-radius: 14px;
+      max-width: 560px;
+      width: 100%;
+      padding: 22px;
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.25);
+      border: 1px solid #e2e8f0;
+    }
+
+    .modal-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #065f46;
+      margin-bottom: 8px;
+    }
+
+    .modal-text {
+      font-size: 0.92rem;
+      color: #334155;
+      margin-bottom: 12px;
+    }
+
+    .modal-route {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.82rem;
+      background-color: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      padding: 8px 12px;
+      border-radius: 8px;
+      color: #0f172a;
+      margin-bottom: 14px;
+      word-break: break-all;
+    }
+
+    .modal-img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: contain;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      display: none;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease;
+      min-height: 40px;
+    }
+
+    .btn-primary {
+      background-color: #047857;
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: #065f46;
+    }
+
+    .btn-secondary {
+      background-color: #f1f5f9;
+      color: #1e293b;
+      border-color: #cbd5e1;
+    }
+
+    .btn-secondary:hover {
+      background-color: #e2e8f0;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .banner-inner {
+        grid-template-columns: 150px 1fr 150px;
+        gap: 14px;
+      }
+
+      .banner-img-wrap {
+        width: 144px;
+        height: 102px;
+      }
+
+      .lang-grid,
+      .gallery-grid,
+      .yt-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .topbar-inner {
+        padding: 10px 14px;
+      }
+
+      .brand-title {
+        font-size: 1.05rem;
+      }
+
+      .brand-ar {
+        font-size: 0.9rem;
+      }
+
+      .hero-banner {
+        padding: 14px;
+      }
+
+      .banner-inner {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .banner-media {
+        flex-direction: row;
+        justify-content: center;
+        gap: 12px;
+        text-align: left;
+      }
+
+      .banner-img-wrap {
+        width: 112px;
+        height: 80px;
+        flex-shrink: 0;
+      }
+
+      .hadith-ar {
+        font-size: 1.2rem;
+      }
+
+      .main-container {
+        padding: 24px 14px 40px;
+      }
+
+      .links-grid,
+      .gallery-grid,
+      .yt-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 440px) {
+      .lang-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .lang-card {
+        min-height: 88px;
+        padding: 16px 14px;
+      }
+
+      .hadith-ar {
+        font-size: 1.12rem;
+      }
+
+      .hadith-en {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation with Tabs -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand" id="brandHomeLink">
+        <span class="brand-title">ABAQAT AL-ANWAR</span>
+        <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
+      </a>
+      <nav class="nav-tabs" aria-label="Main Tabs">
+        <button type="button" class="tab-btn active" data-tab="languages">Languages</button>
+        <button type="button" class="tab-btn" data-tab="gallery">Gallery</button>
+        <button type="button" class="tab-btn" data-tab="youtube">YouTube</button>
+        <button type="button" class="tab-btn" data-tab="links">Important Links</button>
+        <button type="button" class="tab-btn" data-tab="contact">Contact Us</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Compact Vibrant Banner -->
+  <section id="top" class="hero-banner" aria-label="Featured Hadith Banner">
+    <div class="banner-inner">
+      <div class="banner-media">
+        <div class="banner-img-wrap">
+          <img src="images/abaqat-books.png" alt="Volumes of Abaqat al-Anwar" />
+        </div>
+        <span class="banner-caption"><em>Abaqat al-Anwar</em><br />Multivolume Masterpiece</span>
+      </div>
+
+      <div class="banner-hadith">
+        <span class="hadith-label">Hadith of Prophet Muhammad (PBUH)</span>
+        <p class="hadith-ar">«مَنْ كُنْتُ مَوْلَاهُ فَعَلِيٌّ مَوْلَاهُ»</p>
+        <p class="hadith-en">“Of whomsoever I am Master (Mawla), ‘Ali is his Master (Mawla).”</p>
+        <p class="hadith-ref">Reference: <em>‘Abaqat al-Anwar fi Imamat al-A’immat al-Athar</em> — Hadith al-Ghadeer, Vol. 1, pp. 203–205 (confirming Tawatur via Jalal al-Din al-Suyuti)</p>
+      </div>
+
+      <div class="banner-media">
+        <div class="banner-img-wrap">
+          <img src="images/resting-place.png" alt="Resting place of Allamah Mir Hamid Hussain Lakhnawi at Ghufran Ma'ab Imambara, Lucknow" style="transform: scale(1.14);" />
+        </div>
+        <span class="banner-caption">Resting Place of<br />Mir Hamid Hussain Lakhnawi</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Tabs -->
+  <main class="main-container">
+
+    <!-- Tab 1: Languages -->
+    <section id="tab-languages" class="tab-panel active" aria-label="Languages">
+      <div class="section-header">
+        <h1 class="section-title">Select Your Language Portal</h1>
+        <span class="section-subtitle">Choose a language to open its dedicated Abaqat al-Anwar homepage</span>
+      </div>
+      <div class="lang-grid" id="langGrid"></div>
+    </section>
+
+    <!-- Tab 2: Gallery -->
+    <section id="tab-gallery" class="tab-panel" aria-label="Gallery">
+      <div class="section-header">
+        <h2 class="section-title">Gallery</h2>
+        <span class="section-subtitle">Photographs of Abaqat al-Anwar &amp; Ghufran Ma’ab Imambara, Lucknow</span>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <!-- Tab 3: YouTube -->
+    <section id="tab-youtube" class="tab-panel" aria-label="YouTube">
+      <div class="section-header">
+        <h2 class="section-title">YouTube Videos</h2>
+        <span class="section-subtitle">Channel uploads &amp; featured lectures from other YouTube channels</span>
+      </div>
+
+      <div class="yt-subblock">
+        <h3 class="sub-heading">My YouTube Channel Videos</h3>
+        <div id="channelStatus" class="yt-notice"></div>
+        <div id="channelVideoGrid" class="yt-grid"></div>
+      </div>
+
+      <div class="yt-subblock">
+        <h3 class="sub-heading">Featured Videos from Other Channels</h3>
+        <div class="yt-add-bar">
+          <input type="text" id="ytTitleInput" class="input-field" placeholder="Video title (e.g., Hadith al-Ghadeer Lecture)" aria-label="Video title" />
+          <input type="text" id="ytUrlInput" class="input-field" placeholder="Paste any YouTube URL or Video ID..." aria-label="YouTube URL or Video ID" />
+          <button type="button" class="btn btn-primary" id="addOtherYtBtn">Preview Video</button>
+        </div>
+        <div id="otherVideoGrid" class="yt-grid"></div>
+      </div>
+    </section>
+
+    <!-- Tab 4: Important Links -->
+    <section id="tab-links" class="tab-panel" aria-label="Important Links">
+      <div class="section-header">
+        <h2 class="section-title">Important Links</h2>
+        <span class="section-subtitle">Trusted Islamic libraries, research portals, and scholarly resources</span>
+      </div>
+      <div class="links-grid" id="linksGrid"></div>
+    </section>
+
+    <!-- Tab 5: Contact Us -->
+    <section id="tab-contact" class="tab-panel" aria-label="Contact Us">
+      <div class="section-header">
+        <h2 class="section-title">Contact Us</h2>
+        <span class="section-subtitle">Reach out regarding translations, PDFs, or scholarly feedback</span>
+      </div>
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Official Contact Details</h3>
+          <ul class="contact-list">
+            <li><strong>Website:</strong> <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a></li>
+            <li><strong>Email:</strong> <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a></li>
+            <li><strong>Focus:</strong> Preservation, translation, and digital access to <em>‘Abaqat al-Anwar fi Imamat al-A’immat al-Athar</em> by Allamah Mir Hamid Hussain Lakhnawi.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Send a Message</h3>
+          <form class="contact-form" id="contactForm">
+            <input type="text" id="contactName" class="input-field" placeholder="Your Name" required />
+            <input type="text" id="contactSubject" class="input-field" placeholder="Subject (e.g., Translation / PDF Feedback)" required />
+            <textarea id="contactMessage" class="input-field" placeholder="Write your message..." required></textarea>
+            <button type="submit" class="btn btn-primary">Open Email Draft</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>
+      <strong>ABAQAT AL-ANWAR — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
+      Official Resource: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      Contact: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+    </p>
+  </footer>
+
+  <!-- Shared Modal -->
+  <div class="modal-backdrop" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <h3 class="modal-title" id="modalTitle">Info</h3>
+      <img id="modalImg" class="modal-img" src="" alt="" />
+      <p class="modal-text" id="modalText"></p>
+      <div class="modal-route" id="modalRoute"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" id="copyRouteBtn">Copy</button>
+        <button type="button" class="btn btn-primary" id="closeModalBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       EASY CONFIGURATION — Edit these lists to customize your GitHub Pages site!
+       ========================================================================= */
+
+    // 1. Set LIVE_NAVIGATION = true when pushing to GitHub Pages so language cards open directly.
+    const LIVE_NAVIGATION = true;
+
+    const LANGUAGES_DATA = [
+      { lang: 'English',  native: 'English',  dir: 'ltr', subtitle: 'English Edition',    route: 'en_index.html' },
+      { lang: 'Persian',  native: 'فارسی',    dir: 'rtl', subtitle: 'Persian (Original)', route: 'fa_index.html' },
+      { lang: 'Arabic',   native: 'العربية',  dir: 'rtl', subtitle: 'Arabic Edition',     route: 'ar_index.html' },
+      { lang: 'Hindi',    native: 'हिन्दी',    dir: 'ltr', subtitle: 'Hindi Edition',      route: 'hi_index.html' },
+      { lang: 'Urdu',     native: 'اردو',     dir: 'rtl', subtitle: 'Urdu Edition',       route: 'ur_index.html' },
+      { lang: 'Gujarati', native: 'ગુજરાતી',  dir: 'ltr', subtitle: 'Gujarati Edition',   route: 'gu_index.html' },
+      { lang: 'Bengali',  native: 'বাংলা',    dir: 'ltr', subtitle: 'Bengali Edition',    route: 'bn_index.html' },
+      { lang: 'French',   native: 'Français', dir: 'ltr', subtitle: 'French Edition',     route: 'fr_index.html' }
+    ];
+
+    // 2. Add more gallery photos here
+    const GALLERY_DATA = [
+      {
+        src: 'images/abaqat-books.png',
+        caption: 'Abaqat al-Anwar — Multivolume Masterpiece on Imamate'
+      },
+      {
+        src: 'images/resting-place.png',
+        caption: 'Resting Place of Allamah Mir Hamid Hussain Lakhnawi — Ghufran Ma’ab Imambara, Lucknow'
+      }
+    ];
+
+    // 3. Put your YouTube Channel ID (starts with UC...) to auto-load your channel videos in a grid!
+    const YOUTUBE_CONFIG = {
+      channelId: 'YOUR_YOUTUBE_CHANNEL_ID'
+    };
+
+    // 4. Add videos from ANY other YouTube channel here (paste full YouTube URL or video ID)
+    const OTHER_YOUTUBE_VIDEOS = [
+      // Example:
+      // { title: 'Introduction to Abaqat al-Anwar', channelName: 'Scholarly Channel', url: 'https://www.youtube.com/watch?v=VIDEO_ID' }
+    ];
+
+    // 5. Add important external websites here
+    const IMPORTANT_LINKS_DATA = [
+      {
+        category: 'Official Website',
+        title: 'Abaqat al-Anwar (alabaqat.com)',
+        description: 'The official archive of Abaqat al-Anwar summaries, biography, and multilingual resources.',
+        url: 'https://alabaqat.com'
+      },
+      {
+        category: 'Digital Library',
+        title: 'Al-Islam.org — Hadith al-Thaqalayn / Abaqat',
+        description: 'English introduction and detailed overview of the twelve parts of Abaqat al-Anwar.',
+        url: 'https://al-islam.org/hadith-al-thaqalayn/abaqat-al-anwar'
+      },
+      {
+        category: 'Islamic Software',
+        title: 'Noorsoft (Computer Research Center of Islamic Sciences)',
+        description: 'Home of the Noor al-Wilayah digital encyclopedia containing the 23 Persian volumes of Abaqat al-Anwar.',
+        url: 'https://www.noorsoft.org'
+      }
+    ];
+
+    (function () {
+      const tabBtns = document.querySelectorAll('.tab-btn');
+      const tabPanels = document.querySelectorAll('.tab-panel');
+      const brandHomeLink = document.getElementById('brandHomeLink');
+
+      const langGrid = document.getElementById('langGrid');
+      const galleryGrid = document.getElementById('galleryGrid');
+      const linksGrid = document.getElementById('linksGrid');
+
+      const channelStatus = document.getElementById('channelStatus');
+      const channelVideoGrid = document.getElementById('channelVideoGrid');
+      const otherVideoGrid = document.getElementById('otherVideoGrid');
+      const ytTitleInput = document.getElementById('ytTitleInput');
+      const ytUrlInput = document.getElementById('ytUrlInput');
+      const addOtherYtBtn = document.getElementById('addOtherYtBtn');
+
+      const contactForm = document.getElementById('contactForm');
+
+      const infoModal = document.getElementById('infoModal');
+      const modalTitle = document.getElementById('modalTitle');
+      const modalImg = document.getElementById('modalImg');
+      const modalText = document.getElementById('modalText');
+      const modalRoute = document.getElementById('modalRoute');
+      const copyRouteBtn = document.getElementById('copyRouteBtn');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+
+      let activeCopyText = '';
+
+      function switchTab(tabName) {
+        tabBtns.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-tab') === tabName);
+        });
+        tabPanels.forEach(function (p) {
+          p.classList.toggle('active', p.id === 'tab-' + tabName);
+        });
+      }
+
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          switchTab(btn.getAttribute('data-tab'));
+        });
+      });
+
+      brandHomeLink.addEventListener('click', function () {
+        switchTab('languages');
+      });
+
+      function openModal(opts) {
+        modalTitle.textContent = opts.title || '';
+        modalText.textContent = opts.text || '';
+        modalText.style.display = opts.text ? 'block' : 'none';
+        if (opts.imgSrc) {
+          modalImg.src = opts.imgSrc;
+          modalImg.alt = opts.title || '';
+          modalImg.style.display = 'block';
+        } else {
+          modalImg.style.display = 'none';
+        }
+        if (opts.code) {
+          modalRoute.textContent = opts.code;
+          modalRoute.style.display = 'block';
+          activeCopyText = opts.code;
+          copyRouteBtn.style.display = 'inline-block';
+          copyRouteBtn.textContent = 'Copy';
+        } else {
+          modalRoute.style.display = 'none';
+          copyRouteBtn.style.display = 'none';
+        }
+        infoModal.classList.add('open');
+      }
+
+      // Render Languages
+      LANGUAGES_DATA.forEach(function (item) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'lang-card';
+        btn.innerHTML =
+          '<span class="lang-native" dir="' + item.dir + '">' + item.native + '</span>' +
+          '<span class="lang-english">' + item.subtitle + '</span>' +
+          '<span class="lang-path">' + item.route + '</span>';
+
+        btn.addEventListener('click', function () {
+          if (LIVE_NAVIGATION) {
+            window.location.href = item.route;
+          } else {
+            openModal({
+              title: item.native + ' (' + item.lang + ') Portal',
+              text: 'In your GitHub Pages repository, this card navigates directly to:',
+              code: item.route
+            });
+          }
+        });
+        langGrid.appendChild(btn);
+      });
+
+      // Render Gallery
+      GALLERY_DATA.forEach(function (g) {
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.className = 'gallery-card';
+        card.innerHTML =
+          '<div class="gallery-thumb"><img src="' + g.src + '" alt="' + g.caption + '" /></div>' +
+          '<div class="gallery-caption">' + g.caption + '</div>';
+        card.addEventListener('click', function () {
+          openModal({ title: g.caption, imgSrc: g.src });
+        });
+        galleryGrid.appendChild(card);
+      });
+
+      // YouTube Helper
+      function extractYouTubeId(input) {
+        if (!input) return '';
+        const trimmed = input.trim();
+        const m = trimmed.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+        if (m) return m[1];
+        if (/^[A-Za-z0-9_-]{11}$/.test(trimmed)) return trimmed;
+        return '';
+      }
+
+      function createVideoCard(title, meta, embedSrc) {
+        const card = document.createElement('div');
+        card.className = 'yt-card';
+        card.innerHTML =
+          '<div class="yt-frame-wrap">' +
+            '<iframe src="' + embedSrc + '" title="' + title + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>' +
+          '</div>' +
+          '<div class="yt-card-body">' +
+            '<div class="yt-card-title">' + title + '</div>' +
+            '<div class="yt-card-meta">' + meta + '</div>' +
+          '</div>';
+        return card;
+      }
+
+      // Auto-load Channel Videos
+      function loadChannelVideos() {
+        const cid = (YOUTUBE_CONFIG.channelId || '').trim();
+        if (!cid || cid === 'YOUR_YOUTUBE_CHANNEL_ID') {
+          channelStatus.innerHTML = 'To automatically display your YouTube channel videos in a grid, replace <code>YOUR_YOUTUBE_CHANNEL_ID</code> in <code>YOUTUBE_CONFIG</code> inside <code>&lt;script&gt;</code> with your channel ID (starts with <code>UC...</code>).';
+          return;
+        }
+        channelStatus.textContent = 'Loading latest videos from your YouTube channel...';
+        const rssUrl = 'https://www.youtube.com/feeds/videos.xml?channel_id=' + encodeURIComponent(cid);
+        const apiUrl = 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(rssUrl);
+
+        fetch(apiUrl)
+          .then(function (r) { return r.json(); })
+          .then(function (data) {
+            if (data && data.status === 'ok' && Array.isArray(data.items) && data.items.length) {
+              channelStatus.style.display = 'none';
+              data.items.slice(0, 9).forEach(function (item) {
+                const vid = extractYouTubeId(item.link);
+                if (vid) {
+                  channelVideoGrid.appendChild(createVideoCard(item.title, 'Channel Upload', 'https://www.youtube.com/embed/' + vid));
+                }
+              });
+            } else {
+              throw new Error('No RSS items');
+            }
+          })
+          .catch(function () {
+            const uploadsId = cid.indexOf('UC') === 0 ? 'UU' + cid.slice(2) : cid;
+            channelStatus.textContent = 'Showing channel uploads playlist:';
+            channelVideoGrid.appendChild(createVideoCard('Channel Uploads', 'YouTube Playlist', 'https://www.youtube.com/embed/videoseries?list=' + encodeURIComponent(uploadsId)));
+          });
+      }
+
+      function renderOtherVideos() {
+        otherVideoGrid.innerHTML = '';
+        if (!OTHER_YOUTUBE_VIDEOS.length) {
+          const note = document.createElement('p');
+          note.style.color = '#64748b';
+          note.style.fontSize = '0.9rem';
+          note.textContent = 'Use the box above to preview any YouTube video, or add entries to OTHER_YOUTUBE_VIDEOS in <script>.';
+          otherVideoGrid.appendChild(note);
+          return;
+        }
+        OTHER_YOUTUBE_VIDEOS.forEach(function (v) {
+          const vid = extractYouTubeId(v.url);
+          if (vid) {
+            otherVideoGrid.appendChild(createVideoCard(v.title, v.channelName || 'Featured Video', 'https://www.youtube.com/embed/' + vid));
+          }
+        });
+      }
+
+      addOtherYtBtn.addEventListener('click', function () {
+        const title = ytTitleInput.value.trim() || 'Featured Lecture';
+        const vid = extractYouTubeId(ytUrlInput.value);
+        if (!vid) {
+          openModal({ title: 'Invalid YouTube Link', text: 'Please paste a valid YouTube video URL (youtube.com/watch?v=... or youtu.be/...) or 11-character video ID.' });
+          return;
+        }
+        OTHER_YOUTUBE_VIDEOS.push({ title: title, channelName: 'Embedded Video', url: 'https://www.youtube.com/watch?v=' + vid });
+        renderOtherVideos();
+        ytTitleInput.value = '';
+        ytUrlInput.value = '';
+      });
+
+      loadChannelVideos();
+      renderOtherVideos();
+
+      // Render Important Links
+      IMPORTANT_LINKS_DATA.forEach(function (lnk) {
+        const a = document.createElement('a');
+        a.className = 'link-card';
+        a.href = lnk.url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.innerHTML =
+          '<span class="link-cat">' + lnk.category + '</span>' +
+          '<div class="link-title">' + lnk.title + '</div>' +
+          '<div class="link-desc">' + lnk.description + '</div>' +
+          '<div class="link-url">' + lnk.url + ' &#8599;</div>';
+        linksGrid.appendChild(a);
+      });
+
+      // Contact Form -> mailto
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('contactName').value.trim();
+        const subject = document.getElementById('contactSubject').value.trim();
+        const msg = document.getElementById('contactMessage').value.trim();
+        const mailto = 'mailto:abaqaat@gmail.com?subject=' + encodeURIComponent(subject + ' — ' + name) + '&body=' + encodeURIComponent(msg);
+        window.location.href = mailto;
+      });
+
+      // Modal Controls
+      closeModalBtn.addEventListener('click', function () {
+        infoModal.classList.remove('open');
+      });
+
+      infoModal.addEventListener('click', function (e) {
+        if (e.target === infoModal) {
+          infoModal.classList.remove('open');
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && infoModal.classList.contains('open')) {
+          infoModal.classList.remove('open');
+        }
+      });
+
+      copyRouteBtn.addEventListener('click', function () {
+        if (!activeCopyText) return;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(activeCopyText).then(function () {
+            copyRouteBtn.textContent = 'Copied!';
+          }).catch(function () {});
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
