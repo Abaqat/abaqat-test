@@ -65,7 +65,9 @@
             <a href="https://drive.google.com/drive/folders/1icqFVg1yqO8U0wetZG7gNZ0KtpnFvNXS" target="_blank" rel="noopener noreferrer" class="drive-open-link">Open Folder ↗</a>
           </div>
         </div>
-        <iframe id="gdriveLibraryFrame" class="drive-frame" src="https://drive.google.com/embeddedfolderview?id=1icqFVg1yqO8U0wetZG7gNZ0KtpnFvNXS#grid" title="Abaqat al-Anwar English Library on Google Drive" loading="lazy"></iframe>
+        <div class="drive-frame-wrap">
+          <iframe id="gdriveLibraryFrame" class="drive-frame" src="https://drive.google.com/embeddedfolderview?id=1icqFVg1yqO8U0wetZG7gNZ0KtpnFvNXS#grid" title="Abaqat al-Anwar English Library on Google Drive" loading="lazy"></iframe>
+        </div>
       </div>
     </section>
 
@@ -305,11 +307,13 @@
           driveFrame.src = 'https://drive.google.com/embeddedfolderview?id=' + LIBRARY_FOLDER_ID + '#grid';
           driveGridBtn.classList.add('active');
           driveListBtn.classList.remove('active');
+          driveFrame.closest('.drive-box').classList.remove('list-mode');
         });
         driveListBtn.addEventListener('click', function () {
           driveFrame.src = 'https://drive.google.com/embeddedfolderview?id=' + LIBRARY_FOLDER_ID + '#list';
           driveListBtn.classList.add('active');
           driveGridBtn.classList.remove('active');
+          driveFrame.closest('.drive-box').classList.add('list-mode');
         });
       }
 
