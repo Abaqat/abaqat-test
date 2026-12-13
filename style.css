@@ -1,3 +1,12 @@
+@font-face {
+  font-family: 'Jameel Noori Nastaleeq';
+  src: local('Jameel Noori Nastaleeq'),
+       local('JameelNooriNastaleeq'),
+       url('fonts/JameelNooriNastaleeq.woff2') format('woff2'),
+       url('fonts/JameelNooriNastaleeq.ttf') format('truetype');
+  font-display: swap;
+}
+
 /* =========================================================================
    Abaqat al-Anwar — Shared Stylesheet (index.html + all 8 language pages)
    ========================================================================= */
@@ -35,7 +44,7 @@ html[lang="fa"] body {
 }
 
 html[lang="ur"] body {
-  font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Tahoma", Arial, sans-serif;
+  font-family: "Jameel Noori Nastaleeq", "Noto Nastaliq Urdu", "Noto Naskh Arabic", "Tahoma", Arial, sans-serif;
 }
 
 html[lang="hi"] body {
