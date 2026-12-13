@@ -348,7 +348,7 @@ img {
   text-align: center;
   padding: 20px 14px;
   background-color: #ffffff;
-  border: 1.5px solid #cbd5e1;
+  border: 2px solid #475569;
   border-radius: 12px;
   cursor: pointer;
   transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
@@ -398,7 +398,7 @@ img {
 }
 
 .gallery-card {
-  border: 1px solid #e2e8f0;
+  border: 2px solid #475569;
   border-radius: 12px;
   overflow: hidden;
   background: #ffffff;
@@ -453,7 +453,7 @@ img {
 
 .yt-notice {
   background: #f8fafc;
-  border: 1px solid #cbd5e1;
+  border: 1.5px solid #64748b;
   border-radius: 10px;
   padding: 14px 16px;
   font-size: 0.9rem;
@@ -475,7 +475,7 @@ img {
 }
 
 .yt-card {
-  border: 1px solid #e2e8f0;
+  border: 2px solid #475569;
   border-radius: 12px;
   overflow: hidden;
   background: #ffffff;
@@ -520,14 +520,14 @@ img {
   background: #f8fafc;
   padding: 12px 14px;
   border-radius: 10px;
-  border: 1px solid #e2e8f0;
+  border: 1.5px solid #64748b;
 }
 
 .input-field {
   flex: 1;
   min-width: 190px;
   padding: 9px 12px;
-  border: 1.5px solid #cbd5e1;
+  border: 1.5px solid #64748b;
   border-radius: 8px;
   font-size: 0.9rem;
   font-family: inherit;
@@ -553,7 +553,7 @@ img {
   justify-content: space-between;
   gap: 10px;
   padding: 18px 20px;
-  border: 1.5px solid #e2e8f0;
+  border: 2px solid #475569;
   border-radius: 12px;
   background: #ffffff;
   text-decoration: none;
@@ -648,7 +648,7 @@ img {
   min-width: 200px;
   width: 100%;
   padding: 10px 14px;
-  border: 1.5px solid #cbd5e1;
+  border: 1.5px solid #64748b;
   border-radius: 8px;
   font-size: 0.92rem;
   font-family: inherit;
@@ -670,7 +670,7 @@ img {
 
 .book-card {
   text-decoration: none;
-  border: 1.5px solid #e2e8f0;
+  border: 2px solid #475569;
   border-radius: 12px;
   padding: 16px 18px;
   background-color: #ffffff;
@@ -745,9 +745,10 @@ img {
 
 .card {
   background-color: #ffffff;
-  border: 1px solid #e2e8f0;
+  border: 2px solid #475569;
   border-radius: 12px;
   padding: 20px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
 }
 
 .card h3 {
@@ -826,8 +827,8 @@ html[dir="rtl"] .fact-list li {
 
 .eulogy-card {
   background-color: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-top: 3px solid #1d4ed8;
+  border: 2px solid #475569;
+  border-top: 4px solid #1e3a8a;
   border-radius: 10px;
   padding: 18px;
 }
@@ -892,7 +893,7 @@ html[dir="rtl"] .fact-list li {
   width: 100%;
   padding: 24px;
   box-shadow: 0 20px 40px rgba(15, 23, 42, 0.25);
-  border: 1px solid #e2e8f0;
+  border: 2px solid #475569;
 }
 
 .modal-title {
@@ -1087,7 +1088,7 @@ html[dir="rtl"] .fact-list li {
 
 /* Google Drive Library Embed */
 .drive-box {
-  border: 1.5px solid #cbd5e1;
+  border: 2px solid #475569;
   border-radius: 12px;
   overflow: hidden;
   background-color: #ffffff;
@@ -1101,7 +1102,7 @@ html[dir="rtl"] .fact-list li {
   gap: 10px;
   padding: 12px 16px;
   background-color: #f8fafc;
-  border-bottom: 1px solid #e2e8f0;
+  border-bottom: 1.5px solid #64748b;
 }
 
 .drive-title {
@@ -1120,7 +1121,7 @@ html[dir="rtl"] .fact-list li {
 .drive-toggle-btn {
   padding: 5px 12px;
   border-radius: 999px;
-  border: 1px solid #cbd5e1;
+  border: 1.5px solid #64748b;
   background-color: #ffffff;
   color: #334155;
   font-size: 0.8rem;
