@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="English" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Works on ‘Abaqat al-Anwar — Abaqat al-Anwar</title>
+  <title>WORKS ON ABAQAT — Abaqat al-Anwar</title>
   <link rel="stylesheet" href="../style.css" />
   <style>
     .article-shell {
-      max-width: 900px;
+      max-width: 920px;
       margin: 0 auto;
     }
     .article-header {
@@ -47,113 +47,138 @@
     .article-source a:hover {
       text-decoration: underline;
     }
+    .article-body {
+      font-size: 0.98rem;
+      color: #334155;
+      line-height: 1.75;
+    }
+    .article-body h1,
     .article-body h2 {
       font-size: 1.28rem;
       font-weight: 800;
       color: #065f46;
-      margin: 28px 0 12px;
+      margin: 26px 0 12px;
       padding-bottom: 6px;
       border-bottom: 1px solid #e2e8f0;
+      line-height: 1.4;
     }
-    .article-body h3 {
+    .article-body h3,
+    .article-body h4 {
       font-size: 1.08rem;
       font-weight: 700;
       color: #0f172a;
       margin: 20px 0 10px;
+      line-height: 1.4;
     }
     .article-body p {
-      font-size: 0.98rem;
-      color: #334155;
       margin-bottom: 14px;
-      line-height: 1.75;
+      overflow-wrap: anywhere;
     }
     .article-body ul,
     .article-body ol {
       margin: 10px 0 18px 24px;
-      color: #334155;
     }
     .article-body li {
       margin-bottom: 8px;
       line-height: 1.7;
     }
-    .ar-quote {
-      direction: rtl;
-      text-align: right;
-      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
-      font-size: 1.15rem;
-      line-height: 1.9;
+    .article-body blockquote {
       background: #f8fafc;
-      border-right: 4px solid #0d9488;
-      padding: 14px 18px;
+      border-left: 4px solid #0d9488;
+      padding: 12px 16px;
       border-radius: 8px;
       margin: 14px 0;
-      color: #0f172a;
+      color: #1e293b;
     }
-    .callout-box {
-      background: #f0fdfa;
-      border: 1px solid #99f6e4;
-      border-left: 4px solid #0d9488;
-      border-radius: 10px;
-      padding: 16px 18px;
-      margin: 18px 0;
+    .article-body hr.major {
+      border: none;
+      border-top: 1px solid #e2e8f0;
+      margin: 24px 0;
     }
-    .callout-box h3 {
-      margin-top: 0;
+    .article-body a {
+      color: #047857;
+      font-weight: 600;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+    .article-body a:hover {
       color: #065f46;
     }
-    .eulogy-block {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-left: 4px solid #1d4ed8;
+    .article-body img {
+      max-width: 100%;
+      height: auto;
       border-radius: 10px;
-      padding: 18px 20px;
-      margin: 16px 0;
+      margin: 12px 0;
+      border: 1px solid #e2e8f0;
     }
-    .table-scroll {
+    .article-body .image.left {
+      float: left;
+      margin: 4px 20px 14px 0;
+      max-width: 240px;
+    }
+    .article-body .image.right {
+      float: right;
+      margin: 4px 0 14px 20px;
+      max-width: 240px;
+    }
+    .article-body::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    .table-scroll,
+    .table-wrap {
       width: 100%;
       overflow-x: auto;
       margin: 16px 0 22px;
       border: 1px solid #e2e8f0;
       border-radius: 10px;
     }
-    .article-table {
+    .article-body table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.92rem;
       text-align: left;
     }
-    .article-table th {
+    .article-body th {
       background: #ecfdf5;
       color: #065f46;
       font-weight: 700;
-      padding: 12px 14px;
+      padding: 11px 14px;
       border-bottom: 2px solid #a7f3d0;
     }
-    .article-table td {
+    .article-body td {
       padding: 11px 14px;
       border-bottom: 1px solid #e2e8f0;
       color: #334155;
       vertical-align: top;
+      overflow-wrap: anywhere;
     }
-    .article-table tr:last-child td {
+    .article-body tr:last-child td {
       border-bottom: none;
     }
-    .article-table tr:nth-child(even) td {
+    .article-body tr:nth-child(even) td {
       background: #f8fafc;
     }
-    .pdf-btn {
-      display: inline-block;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: #047857;
-      color: #ffffff;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .pdf-btn:hover {
-      background: #065f46;
+    /* Hindi & Arabic blocks from 10.html */
+    .abaqat-content { width: 100%; margin-bottom: 24px; overflow-wrap: anywhere; }
+    .abaqat-content .abaqat-title { font-size: 1.35rem; font-weight: 800; color: #0f172a; margin: 0 0 14px; line-height: 1.5; }
+    .abaqat-content .abaqat-heading { font-size: 1.2rem; font-weight: 800; color: #065f46; margin: 24px 0 12px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0; line-height: 1.5; }
+    .abaqat-content .abaqat-text { line-height: 1.85; margin: 0 0 14px; }
+    .abaqat-content .abaqat-label { margin: 14px 0 6px; line-height: 1.75; }
+    .abaqat-content .abaqat-arabic {
+      direction: rtl;
+      text-align: right;
+      unicode-bidi: plaintext;
+      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
+      font-size: 1.15rem;
+      line-height: 2.1;
+      background: #f8fafc;
+      border-right: 4px solid #0d9488;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 8px 0 16px;
+      color: #0f172a;
     }
     .img-card {
       border: 1px solid #e2e8f0;
@@ -168,6 +193,9 @@
       height: 230px;
       object-fit: cover;
       display: block;
+      margin: 0;
+      border: none;
+      border-radius: 0;
       background: #f8fafc;
     }
     .img-card-footer {
@@ -179,12 +207,7 @@
       border-top: 1px solid #e2e8f0;
     }
     .img-card-footer a {
-      color: #047857;
-      font-weight: 600;
       text-decoration: none;
-    }
-    .img-card-footer a:hover {
-      text-decoration: underline;
     }
     .back-bar {
       margin-top: 34px;
@@ -197,6 +220,14 @@
     .back-bar a {
       text-decoration: none;
     }
+    @media (max-width: 680px) {
+      .article-body .image.left,
+      .article-body .image.right {
+        float: none;
+        margin: 12px auto;
+        max-width: 100%;
+      }
+    }
   </style>
 </head>
 <body>
@@ -204,23 +235,13 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-title">अबक़ातुल अनवार</span>
+        <span class="brand-title">ABAQAT AL-ANWAR</span>
         <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
-        <span class="brand-badge">../en_index.html</span>
+        <span class="brand-badge">English</span>
       </a>
       <nav class="nav-links" aria-label="Navigation">
-        <a href="← Back to English Page" class="nav-home-tab">All Languages</a>
-        <a href="../index.html">        <p>Due to the immense encyclopedic depth and Persian-Arabic style of <em>‘Abaqat al-Anwar</em>, major scholars produced condensed editions and summaries to make its proofs accessible to wider audiences:</p>
-
-        <div class="callout-box">
-          <h3>1. Khulasat ‘Abaqat al-Anwar</h3>
-          <p>Authored by <strong>Sayyid ‘Ali al-Husayni al-Milani</strong>, this is a <strong>10-volume Arabic condensed translation</strong> of <em>‘Abaqat al-Anwar</em>. Volumes 1 and 2 were first published in 1398 AH, and the full 10-part edition was published by Bunyad-e Bi‘that (Tehran), covering key traditions including <em>Hadith al-Thaqalayn</em>, <em>Hadith al-Safinah</em>, <em>Hadith al-Nur</em>, and <em>Hadith al-Ghadeer</em>.</p>
-        </div>
-
-        <div class="callout-box">
-          <h3>2. Faydh al-Ghadeer (Faydh al-Qadeer)</h3>
-          <p>Compiled by the renowned scholar <strong>Sheikh ‘Abbas Qummi</strong> (<em>Faydh al-Qadeer</em>, pp. 174–182), this work summarizes Allamah Mir Hamid Hussain’s monumental research on <em>Hadith al-Ghadeer</em>, organizing the Sunni narrators chronologically from the 2nd to the 13th Hijri century.</p>
-        </div></a>
+        <a href="../en_index.html" class="nav-home-tab">← Back to English Page</a>
+        <a href="../index.html">All Languages</a>
       </nav>
     </div>
   </header>
@@ -229,27 +250,220 @@
     <article class="article-shell">
       <header class="article-header">
         <span class="article-kicker">Secondary Works</span>
-        <h1 class="article-title">Works on ‘Abaqat al-Anwar</h1>
-        <p class="article-source">स्रोत: <a href="en" target="_blank" rel="noopener noreferrer">en</a></p>
+        <h1 class="article-title">WORKS ON ABAQAT</h1>
+        <p class="article-source">Original page: <a href="https://alabaqat.com/4.html" target="_blank" rel="noopener noreferrer">https://alabaqat.com/4.html</a></p>
       </header>
 
       <div class="article-body">
-https://alabaqat.com/4.html
+
+
+
+<p style="text-align: justify"><strong>1</strong><strong>–</strong><em> Khulasat ‘Abaqat al-Anwar</em></p>
+<p style="text-align: justify">Sayyid ‘Ali Milani has published ten volumes of <em>Khulasat ‘Abaqat al-Anwar,</em> which is a condensed translation of the book in Arabic. The first two volumes of his translation, which begins with <em>Hadith al-Thaqalayn, </em>were published in 1398. Bunyad­e Bi’that, Tehran, has published a new edition of the <em>Khulasah, </em>of which ten parts, dealing with <em>Hadith al-Thaqalayn, Hadith al-­Safinah, Hadith al-­Nur </em>and <em>Hadith al-Ghadir, </em>have appeared.</p>
+<p style="text-align: justify">Sayyid ‘Ali al-Husayni al-Milani (may Allah extend his life) (author of Khulasat `Abaqat al-‘Anwar)</p>
+<p style="text-align: justify"><strong>2-</strong><strong> Faydh Al-Ghadeer.</strong></p>
+<p style="text-align: justify"><strong>Sheikh Abbas Qummi:The Great scholar has summarized the Abqat the Volume of Hadith Ghadeer in the name Fsyz-e Ghadeer</strong></p>
+<p style="text-align: justify"><strong>It should be known that those who narrated and recorded the Hadeeth of Al-Ghadeer are a huge number of the prominent Imams, the dignified scientists, the Shuyukh of Islam, the great investigators, the reliable Muhadditheen (i.e. scholars of Hadeeth), the trustworthy researchers, the skilled Huffadh (plural of Hafidh, i.e. a scholar who memorizes the Holy Qur’aan and/or Hadeeth by heart), the well-versed critics, the sources of graciousness and perfection, the investigators in the science of Hadeeth and Rijal, the protectors of the dignity of the sciences of Diraya and Usool, the senior leaders, the great and potent scholars, among whom are the following:</strong></p>
+<p style="text-align: justify"><strong>People of the Second (Islamic/Hijri) century:</strong><br/>
+– Muhammad bin Is’haq<br/>
+– Mo’ammar bin Rashid, Aboo Urwa Al-Azdi.<br/>
+– Isra’eel bin Yunous Al-Subay’i, Aboo Yusuf Al-Koofi.<br/>
+– Shurayk bin Abdullah Al-Qadhi.<br/>
+– Muhammad bin Ja’far Al-Madani, better known as Ghandar.<br/>
+– Al-Wakee’ bin Al-Jarrah bin Mulayh Al-Rawasi.<br/>
+– Abdullah bin Numayr Al-Hamadani.<strong> </strong></p>
+<p style="text-align: justify"><strong>People of the Third (Islamic/Hijri) century:</strong></p>
+<p style="text-align: justify">
+<p style="text-align: justify">– Muhammad bin Abdullah, Aboo Ahmad Al-Zubayri, Al-Habbal.<br/>
+– Yahya bin Adam bin Sulayman Al-Umawi.<br/>
+– Muhammad bin Idrees Al-Shafi’i.<br/>
+– Aswad bin Amir, Shadhan Al-Shami.<br/>
+– Abdul-Razzaq bin Homam Al-Sana’ani<br/>
+– Hussain bin Muhammad Al-Marwazi.<br/>
+– Al-Fadhl bin Dukayn, Aboo Nu’aym Al-Koofi.<br/>
+– Affan bin Muslim Al-Saffar.<br/>
+– Sa’eed bin Mansoor Al-Khorasani.<br/>
+– Ibraheem bin Al-Hajjaj Al-Shami.<br/>
+– Alee bin Hakeem Al-Iwadi.<br/>
+– Alee bin Muhammad Al-Tanfasi.<br/>
+– Hadba bin Khalid Al-Basri<br/>
+– Abdullah bin Muhammad bin Abi Shayba Al-Absi.<br/>
+– Ubaydullah bin Umar Al-Qawareeri.<br/>
+– Is’haq bin Ibraheem Al-Handhali, better known as ibn Rahawayh.<br/>
+– Uthman bin Muhammad, Abul-Hassan bin Abi Shaybah.<br/>
+– Qutaybah bin Sa’eed Al-Balkhi.<br/>
+– Ahmad bin Muhammd bin Hanbal Al-Shaybani.<br/>
+– Haroon bin Abdullah, Aboo Moosa Al-Hammal.<br/>
+– Muhammad bin Bashar Al-Abdi.<br/>
+– Muhammad bin Al-Muthanna, Aboo Moosa Al-Anzi.<br/>
+– Al-Hassan bin Urfa Al-Abdi.<br/>
+– Muhammad bin Yahya Al-Dhuhli.<br/>
+– Hajjaj bin Yusuf Al-Sha’ir Al-Baghdadi.<br/>
+– Isma’eel bin Abdullah Isfahani, nicknamed as Samaweh.<br/>
+– Hassan bin Alee bin Affan Al-Amiri.<br/>
+– Muhammad bin Yazid bin Majah Al-Qazwini.<br/>
+– Ahmad bin Yahya Al-Baladhuri.<br/>
+– Abdullah bin Muslim Al-Dinawari, better known as ibn Qutaybah.<br/>
+– Muhammad bin Isa bin Sura Al-Tirmidhi.<br/>
+– Ahmad bin Amr Al-Shaybani, known as ibn Abi Asim.<br/>
+– Zakariya bin Yahya Al-Khayyat.<br/>
+– Abdullah bin Ahmad bin Muhammad bin Hanbal Al-Shaybani.<br/>
+– Alee bin Muhammad Al-Mosaysi.<br/>
+– Ibraheem bin Yunus Al-Baghdadi, nicknamed as Harami.<br/>
+– Ahmad bin Amr bin Abdul-Khaliq Al-Bazzar.</p>
+<p style="text-align: justify"><strong>People of the Fourth (Islamic/Hijri) century:</strong><br/>
+– Ahmad bin Shu’ayb Al-Nasa’i<br/>
+– Hassan bin Sufyan Al-Nasawi.<br/>
+– Ahmad bin Alee, Aboo Ya’la Al-Mosuli.<br/>
+– Muhammad bin Jareer Al-Tabari.<br/>
+– Abdullah bin Muhammad, Aboo Al-Qassim Al-Baghawi.<br/>
+– Muhammad bin Alee bin Al-Hussain bin Bashir, Aboo Abdullah Al-Zahid Al-Hakeem      Al-Tirmidhi.<br/>
+– Ahmad bin Salama Al-Tahawi.<br/>
+– Ahmad bin Muhammad bin Abd-Rabbeh, Aboo Amr Al-Qurtubi.<br/>
+– Husain bin Isma’il Al-Mahamili.<br/>
+– Ahmad bin Muhammad bin Sa’eed, Aboo Al-Abbas, better known as ibn Uqdah.<br/>
+– Yahya bin Abdullah Al-Ghabari.<br/>
+– Da’laj bin Ahmad Al-Sanjari.<br/>
+– Muhammad bin Abdullah Al-Bazzar Al-Shafi’i.<br/>
+– Muhammad bin Hayyan Al-Basti.<br/>
+– Sulayman bin Ahmad Al-Tabarani.<br/>
+– Ahmad bin Ja’far Al-Qutay’i.<br/>
+– Alee bin Umar Al-Darqutni.<br/>
+– Ubaydullah bin Abdullah, known as ibn Batta.</p>
+<p style="text-align: justify"><strong>People of the Fifth (Islamic/Hijri) century:</strong><br/>
+<strong> </strong>– Muhammad bin Abdullah, Aboo Abdillah Al-Hakim.<br/>
+– Abdul-Malik bin Muhammad bin Ibraheem Al-Kharkooshi.<br/>
+– Ahmad bin Abdul-Rahman bin Ahmad Al-Farisi Al-Shirazi.<br/>
+– Ahmad bin Mousa bin Mardawayh Al-Ispahani.<br/>
+– Ahmad bin Muhammad bin Ya’qoub, Aboo Alee Meskawayh.<br/>
+– Ahmad bin Muhammad bin Ibraheem Al-Tha’labi.<br/>
+– Ahmad bin Abdullah, Aboo Nu’aym Al-Ispahani.<br/>
+– Isma’il bin Alee bin Al-Hussain bin Zanjawayh Al-Razi, known as ibn al-Samman.<br/>
+– Ahmad bin Al-Hussain bin Alee Al-Bayhaqi.<br/>
+– Yusuf bin Abdullah, better known as ibn Abd Al-Barr, Al-Namri Al-Qurtubi.<br/>
+– Ahmad bin Alee, known as al-Khateeb Al-Baghdadi.<br/>
+– Alee bin Ahmad, Aboo Al-Hassan Al-Wahidi.<br/>
+– Mas’oud bin Nasir Al-Sijistani.<br/>
+– Alee bin Muhammad Al-Jilabi, known as ibn Al-Maghazili.<br/>
+– Ubaydullah bin Abdullah, Aboo Al-Qassim Al-Hasakani.<br/>
+– Alee bin Al-Hassan bin Al-Hussain Al-Khal’i.<strong> </strong></p>
+<p style="text-align: justify"><strong>People of the Sixth (Islamic/Hijri) century</strong></p>
+<p style="text-align: justify"><strong> </strong><br/>
+– Muhammad bin Muhammad, Aboo Hamid Al-Ghazali.<br/>
+– Al-Hussain bin Mas’oud Al-Baghawi.<br/>
+– Razeen bin Mu’awiyah Al-Abdari.<br/>
+– Ahmad bin Muhammad Al-Asimi.<br/>
+– Mahmood bin Umar Al-Zamakhshari.<br/>
+– Muhammad bin Alee bin Ibraheem, Aboo Al-Fath Al-Natanzi.<br/>
+– Muwaffaq bin Ahmad, Aboo Al-Mow’ayyad, better known as Akhtab Kharazim.<br/>
+– Umar bin Muhammad bin Khidr Al-Ardabili, known as Al-Mullah.<br/>
+– Alee bin Al-Hassan bin Hibatullah, better known as ibn Asakir Al-Dimashqi.<br/>
+– Muhammad bin Umar bin Ahmad bin Aboo Moosa Al-Madini Al-Ispahani.<br/>
+– Fadhlullah bin Abi Sa’eed, Al-Hassan bin Al-Hassan Al-Toorbeshti.<br/>
+– As’ad bin Mahmood bin Khalaf, Aboo Al-Fath Al-Ijli.</p>
+<p style="text-align: justify"><strong>People of the Seventh (Islamic/Hijri) century:</strong><br/>
+– Muhammad bin Umar Al-Razi.<br/>
+– Mubarak bin Muhammad bin Muhammad, Aboo Al-Sa’adat, better known as ibn Al-Athir.<br/>
+– Alee bin Muhammad bin Muhammad bin Abd al-Karim Al-Jazari, Aboo Al-Hassan, (also) known as ibn Al-Athir.<br/>
+– Muhammad bin Abd Al-Wahid Al-Maqdisi Al-Hanbali.<br/>
+– Muhammad bin Talha Al-Nusaybi.<br/>
+– Yusuf bin Muhammad, Aboo Al-Hajjaj Al-Balawi, known as ibn Al-Shaykh.<br/>
+– Yusuf bin Kazghali, the grandson of ibn Al-Jawzi.<br/>
+– Muhammad bin Yusuf Al-Ganji Al-Shafi’i.<br/>
+– Abdul-Razzaq bin Rizqullah Al-Ras’ani.<br/>
+– Yahya bin Sharaf Al-Nawawi.<br/>
+– Ahmad bin Abdullah, Muhib Al-Din, Al-Tabari Al-Makki.<br/>
+– Ibraheem bin Abdullah Al-Wisabi Al-Yamani Al-Shafi’i.</p>
+<p style="text-align: justify"><strong>People of the Eighth (Islamic/Hijri) century:</strong><br/>
+– Ibraheem bin Muhammad Al-Hamawayni.<br/>
+– Ahmad bin Muhammad bin Ahmad, Ala’ Al-Dawla Al-Simnani.<br/>
+– Yusuf bin Abdul-Rahman Al-Mazzi.<br/>
+– Hassan bin Hussain, Nidham Al-Din Al-A’araj Al-Nishapuri.<br/>
+– Muhammad bin Abdullah, Wali Al-Din Al-Khatib.<br/>
+– Umar bin Mudhaffar bin Umar, Aboo Hafs Al-Ma’ari Al-Halabi, famously known as ibn Al-Wardi.<br/>
+– Ahmad bin Abd al-Qadir bin Maktoom, Taj Al-Din Al-Qaysi Al-Nahwi.<br/>
+– Muhammad bin Yusuf Al-Zarandi.<br/>
+– Muhammad bin Mas’oud Al-Kazeruni.<br/>
+– Abdullah bin As’ad bin Alee Al-Yamani Al-Yafi’i.<br/>
+– Isma’il bin Umar Al-Dimashqi, better known as ibn Kathir.<br/>
+– Umar bin Al-Hassan, Aboo Hafs Al-Maraghi.<br/>
+– Alee bin Shihab Al-Din Al-Hamadani.<br/>
+– Muhammad bin Abdullah bin Ahmad Al-Maqdisi.<br/>
+– Muhammad bin Ahmad Al-Farghani</p>
+<p style="text-align: justify"><strong>People of the Ninth (Islamic/Hijri) century:</strong><br/>
+– Muhammad bin Muhammad, known as Khajeh Parsa.<br/>
+– Muhmmad bin Muhammad, Shams Al-Din Al-Jazari.<br/>
+– Ahmad bin Alee bin Abd Al-Qadir Al-Maqrizi.<br/>
+– Shihab Al-Din bin Shams Al-Din Al-Dawlat Abadi.<br/>
+– Ahmad bin Alee bin Muhammad, known as ibn Hajar Al-Asqalani.<br/>
+– Alee bin Muhammad bin Ahmad, known as ibn Al-Sabbagh Al-Maliki Al-Makki.<br/>
+– Mahmood bin Ahmad Al-Ayni Al-Hanafi.<br/>
+– Hussain bin Mo’een Al-Din Al-Yazdi Al-Maybadhi.<br/>
+– Abdullah bin Abdul-Rahman, famously known as Asil Al-Din Al-Muhaddith.<br/>
+– Fadhlullah bin Roozbehan bin Fadhlullah Al-Khonji Al-Shirazi.<br/>
+<strong> </strong></p>
+<p style="text-align: justify"><strong>People of the Tenth (Islamic/Hijri) century:</strong><br/>
+– Alee bin Abdullah, Nur Al-Din Al-Samhoodi.<br/>
+– Abdul-Rahman bin Abi Bakr, Jalal Al-Din Al-Suyuti.<br/>
+– Ata’ Allah bin Fadhlullah Al-Shirazi, known as Jamal Al-Din Al-Muhaddith.<br/>
+– Abdul-Wahab in Muhammad, Rafi’ Al-Din Ahmad.<br/>
+– Ahmad bin Muhammad bin Alee bin Hajar Al-Haythami Al-Makki.<br/>
+– Alee bin Hussam Al-Din Al-Muttaqi.<br/>
+– Muhammad Tahir Al-Fattuni.<br/>
+– Mirza Makhdoom bin Abd Al-Baqi.</p>
+<p style="text-align: justify"><strong>People of the Eleventh (Islamic/Hijri) century:</strong><br/>
+– Alee bin Sultan Muhammad Al-Harawi, known as Al-Qari.<br/>
+– Muhammad bin Abd Al-Ra’oof bin Taj Al-Arifin Al-Manawi.<br/>
+– Sheikh bin Abdullah Al-Aydaroos Al-Yamani.<br/>
+– Mahmood bin Muhammad bin Alee Al-Shaykhani Al-Qadiri Al-Madani.<br/>
+– Alee bin Ibraheem bin Ahmad bin Alee, Nur Al-Din Al-Halabi.<br/>
+– Ahmad bin Al-Fadhl bin Muhammad, Bakathir Al-Makki.<br/>
+– Abd Al-Haqq bin Sayf Al-Din Al-Bukhari Al-Dehlavi.<br/>
+– Muhammad bin Muhammad Al-Misri.<br/>
+– Muhammad bin Safi Al-Din, Ja’far, called as Mahboob-e Alam.<br/>
+– Salih bin Mahdi Al-Muqbili.</p>
+<p style="text-align: justify"><strong>People of the Twelfth (Islamic/Hijri) century:</strong><br/>
+– Muhammad bin Abd Al-Rasool Al-Barzanji Al-Madani.<br/>
+– Husam Al-Din bin Muhamma Bayazid Al-Saharnpuri.<br/>
+– Mirza Muhammad bin Mu’tamid Khan Al-Badakhshani.<br/>
+– Muhammad Sadr Aalam, the author of Ma’arij Al-Ula.<br/>
+– Waliullah Ahmad bin Abd Al-Rahim Al-Dehlavi.<br/>
+– Muhammad bin Isma’il bin Salah Al-Amir Al-Yamani Al-Sana’ani.<br/>
+– Muhammad bin Alee Al-Sabban.<br/>
+– Ibraheem bin Mor’i bin Atiyyah Al-Shabarkhiti Al-Maliki.<br/>
+– Ahmad bin Abd Al-Qadir Al-Ijli.<br/>
+<strong>People of the Thirteenth (Islamic/Hijri) century:</strong><br/>
+– Rashid Al-Din Khan Al-Dehlavi.<br/>
+– Al-Moulawi Muhammad Mobin Al-Lucknawi.<br/>
+– Muhammad Salim Al-Bukhari Al-Dehlavi.<br/>
+– Al-Moulawi Waliullah Al-Lucknawi.<br/>
+– Al-Moulawi Haydar Alee Al-Faydhabadi.</p>
+<p style="text-align: justify"><strong>Source: Faydh Al-Qadeer. Pg. # 174 – 182.</strong></p>
+<p></p>
+<!--									<hr class="major" />
+
+									<h2>Interdum sed dapibus</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Magna etiam veroeros</h2>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+									<p>Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Lorem aliquam bibendum</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+-->
+</p>
       </div>
 
       <div class="back-bar">
-        <a href="← Back to English Page" class="btn btn-primary">All Languages</a>
-        <a href="../index.html" class="btn btn-secondary">        <p>Due to the immense encyclopedic depth and Persian-Arabic style of <em>‘Abaqat al-Anwar</em>, major scholars produced condensed editions and summaries to make its proofs accessible to wider audiences:</p>
-
-        <div class="callout-box">
-          <h3>1. Khulasat ‘Abaqat al-Anwar</h3>
-          <p>Authored by <strong>Sayyid ‘Ali al-Husayni al-Milani</strong>, this is a <strong>10-volume Arabic condensed translation</strong> of <em>‘Abaqat al-Anwar</em>. Volumes 1 and 2 were first published in 1398 AH, and the full 10-part edition was published by Bunyad-e Bi‘that (Tehran), covering key traditions including <em>Hadith al-Thaqalayn</em>, <em>Hadith al-Safinah</em>, <em>Hadith al-Nur</em>, and <em>Hadith al-Ghadeer</em>.</p>
-        </div>
-
-        <div class="callout-box">
-          <h3>2. Faydh al-Ghadeer (Faydh al-Qadeer)</h3>
-          <p>Compiled by the renowned scholar <strong>Sheikh ‘Abbas Qummi</strong> (<em>Faydh al-Qadeer</em>, pp. 174–182), this work summarizes Allamah Mir Hamid Hussain’s monumental research on <em>Hadith al-Ghadeer</em>, organizing the Sunni narrators chronologically from the 2nd to the 13th Hijri century.</p>
-        </div></a>
+        <a href="../en_index.html" class="btn btn-primary">← Back to English Page</a>
+        <a href="../index.html" class="btn btn-secondary">All Languages</a>
       </div>
     </article>
   </main>
@@ -257,8 +471,8 @@ https://alabaqat.com/4.html
   <footer class="footer">
     <p>
       <strong>ABAQAT AL-ANWAR — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
-      आधिकारिक स्रोत: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
-      संपर्क: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+      Official Resource: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      Contact: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
     </p>
   </footer>
 

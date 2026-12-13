@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="English" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Biography of Allamah Mir Hamid Hussain Lakhnawi — Abaqat al-Anwar</title>
+  <title>Biography Of Author — Abaqat al-Anwar</title>
   <link rel="stylesheet" href="../style.css" />
   <style>
     .article-shell {
-      max-width: 900px;
+      max-width: 920px;
       margin: 0 auto;
     }
     .article-header {
@@ -47,113 +47,138 @@
     .article-source a:hover {
       text-decoration: underline;
     }
+    .article-body {
+      font-size: 0.98rem;
+      color: #334155;
+      line-height: 1.75;
+    }
+    .article-body h1,
     .article-body h2 {
       font-size: 1.28rem;
       font-weight: 800;
       color: #065f46;
-      margin: 28px 0 12px;
+      margin: 26px 0 12px;
       padding-bottom: 6px;
       border-bottom: 1px solid #e2e8f0;
+      line-height: 1.4;
     }
-    .article-body h3 {
+    .article-body h3,
+    .article-body h4 {
       font-size: 1.08rem;
       font-weight: 700;
       color: #0f172a;
       margin: 20px 0 10px;
+      line-height: 1.4;
     }
     .article-body p {
-      font-size: 0.98rem;
-      color: #334155;
       margin-bottom: 14px;
-      line-height: 1.75;
+      overflow-wrap: anywhere;
     }
     .article-body ul,
     .article-body ol {
       margin: 10px 0 18px 24px;
-      color: #334155;
     }
     .article-body li {
       margin-bottom: 8px;
       line-height: 1.7;
     }
-    .ar-quote {
-      direction: rtl;
-      text-align: right;
-      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
-      font-size: 1.15rem;
-      line-height: 1.9;
+    .article-body blockquote {
       background: #f8fafc;
-      border-right: 4px solid #0d9488;
-      padding: 14px 18px;
+      border-left: 4px solid #0d9488;
+      padding: 12px 16px;
       border-radius: 8px;
       margin: 14px 0;
-      color: #0f172a;
+      color: #1e293b;
     }
-    .callout-box {
-      background: #f0fdfa;
-      border: 1px solid #99f6e4;
-      border-left: 4px solid #0d9488;
-      border-radius: 10px;
-      padding: 16px 18px;
-      margin: 18px 0;
+    .article-body hr.major {
+      border: none;
+      border-top: 1px solid #e2e8f0;
+      margin: 24px 0;
     }
-    .callout-box h3 {
-      margin-top: 0;
+    .article-body a {
+      color: #047857;
+      font-weight: 600;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+    .article-body a:hover {
       color: #065f46;
     }
-    .eulogy-block {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-left: 4px solid #1d4ed8;
+    .article-body img {
+      max-width: 100%;
+      height: auto;
       border-radius: 10px;
-      padding: 18px 20px;
-      margin: 16px 0;
+      margin: 12px 0;
+      border: 1px solid #e2e8f0;
     }
-    .table-scroll {
+    .article-body .image.left {
+      float: left;
+      margin: 4px 20px 14px 0;
+      max-width: 240px;
+    }
+    .article-body .image.right {
+      float: right;
+      margin: 4px 0 14px 20px;
+      max-width: 240px;
+    }
+    .article-body::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    .table-scroll,
+    .table-wrap {
       width: 100%;
       overflow-x: auto;
       margin: 16px 0 22px;
       border: 1px solid #e2e8f0;
       border-radius: 10px;
     }
-    .article-table {
+    .article-body table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.92rem;
       text-align: left;
     }
-    .article-table th {
+    .article-body th {
       background: #ecfdf5;
       color: #065f46;
       font-weight: 700;
-      padding: 12px 14px;
+      padding: 11px 14px;
       border-bottom: 2px solid #a7f3d0;
     }
-    .article-table td {
+    .article-body td {
       padding: 11px 14px;
       border-bottom: 1px solid #e2e8f0;
       color: #334155;
       vertical-align: top;
+      overflow-wrap: anywhere;
     }
-    .article-table tr:last-child td {
+    .article-body tr:last-child td {
       border-bottom: none;
     }
-    .article-table tr:nth-child(even) td {
+    .article-body tr:nth-child(even) td {
       background: #f8fafc;
     }
-    .pdf-btn {
-      display: inline-block;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: #047857;
-      color: #ffffff;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .pdf-btn:hover {
-      background: #065f46;
+    /* Hindi & Arabic blocks from 10.html */
+    .abaqat-content { width: 100%; margin-bottom: 24px; overflow-wrap: anywhere; }
+    .abaqat-content .abaqat-title { font-size: 1.35rem; font-weight: 800; color: #0f172a; margin: 0 0 14px; line-height: 1.5; }
+    .abaqat-content .abaqat-heading { font-size: 1.2rem; font-weight: 800; color: #065f46; margin: 24px 0 12px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0; line-height: 1.5; }
+    .abaqat-content .abaqat-text { line-height: 1.85; margin: 0 0 14px; }
+    .abaqat-content .abaqat-label { margin: 14px 0 6px; line-height: 1.75; }
+    .abaqat-content .abaqat-arabic {
+      direction: rtl;
+      text-align: right;
+      unicode-bidi: plaintext;
+      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
+      font-size: 1.15rem;
+      line-height: 2.1;
+      background: #f8fafc;
+      border-right: 4px solid #0d9488;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 8px 0 16px;
+      color: #0f172a;
     }
     .img-card {
       border: 1px solid #e2e8f0;
@@ -168,6 +193,9 @@
       height: 230px;
       object-fit: cover;
       display: block;
+      margin: 0;
+      border: none;
+      border-radius: 0;
       background: #f8fafc;
     }
     .img-card-footer {
@@ -179,12 +207,7 @@
       border-top: 1px solid #e2e8f0;
     }
     .img-card-footer a {
-      color: #047857;
-      font-weight: 600;
       text-decoration: none;
-    }
-    .img-card-footer a:hover {
-      text-decoration: underline;
     }
     .back-bar {
       margin-top: 34px;
@@ -197,6 +220,14 @@
     .back-bar a {
       text-decoration: none;
     }
+    @media (max-width: 680px) {
+      .article-body .image.left,
+      .article-body .image.right {
+        float: none;
+        margin: 12px auto;
+        max-width: 100%;
+      }
+    }
   </style>
 </head>
 <body>
@@ -204,41 +235,13 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-title">अबक़ातुल अनवार</span>
+        <span class="brand-title">ABAQAT AL-ANWAR</span>
         <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
-        <span class="brand-badge">../en_index.html</span>
+        <span class="brand-badge">English</span>
       </a>
       <nav class="nav-links" aria-label="Navigation">
-        <a href="← Back to English Page" class="nav-home-tab">All Languages</a>
-        <a href="../index.html">        <p><strong>Allamah Mir Hamid Hussain Hindi Nayshabouri</strong> (born 1246 AH / 1830 CE in Lucknow; passed away 18 Safar 1306 AH / 25 October 1888 CE) is one of the most celebrated Shi‘i scholars and defenders of Imamate in Islamic history. He was buried in the <strong>Ghufran-Ma’ab Husayniyya</strong> in Lucknow, India.</p>
-
-        <h2>Birth and Family</h2>
-        <ul>
-          <li><strong>Ancestry:</strong> Descended from Sayyed Muhammad Husayn (known as Sayyed Allah-karam Musawi Gunturi Nayshabouri, d. 1288 AH / 1871 CE).</li>
-          <li><strong>Father:</strong> Mufti Sayyed Muhammad Quli Mousawi (b. 1188 AH / 1775 CE, d. 9 Muharram 1260 AH / 1844 CE), a distinguished scholar and author in Lucknow.</li>
-          <li><strong>Brothers:</strong> Senior brother Sayyed Siraj Husayn (d. 1282 AH / 1865 CE) and brother Sayyed Ejaz Husayn (b. 21 Rajab 1240 AH / 1824 CE, d. 17 Shawwal 1286 AH / 1869 CE).</li>
-          <li><strong>Sons:</strong> Sayyed Naser Husayn <em>Shams al-Ulama</em> (b. 1284 AH / 1867 CE, d. 1361 AH / 1942 CE, buried next to Qazi Nurullah Shushtari in Agra) and Sayyed Dhaker Husayn.</li>
-          <li><strong>Grandsons:</strong> Sayyed Muhammad Said (d. 1378 AH / 1958 CE) and Sayyed Muhammad Nasir (buried in Karbala).</li>
-        </ul>
-
-        <h2>Education and Scholarship</h2>
-        <p>Allamah Mir Hamid Hussain studied under the foremost scholars of Lucknow, including:</p>
-        <ol>
-          <li>Shaykh Karam Ali</li>
-          <li>His father, Mufti Sayyed Muhammad Quli Mousawi</li>
-          <li>Mawlawi Sayyed Barakat Ali</li>
-          <li>Mufti Sayyed Muhammad Abbas Tustari</li>
-          <li>Sultan al-Ulama Sayyed Muhammad b. Deldar Ali</li>
-          <li>Sayyed al-Ulama Sayyed Husayn b. Deldar Ali</li>
-          <li>Sayyed Murtaza (<em>Khulasat al-Ulama</em>)</li>
-        </ol>
-        <p>He authored <em>Esteqsa al-Afham fi Naqd Muntaha al-Kalam</em> in just six months, alongside <em>Shawareq al-Nusous</em>, his magnum opus <em>Abaqat al-Anwar fi Imamat al-A’immat al-Athar</em>, and <em>Asfar al-Anwar</em> after performing Hajj in 1282 AH / 1865 CE. Because of incessant writing, his right hand became disabled; he trained himself to write with his left hand, and when that too weakened, he continued dictating his works to scribes.</p>
-
-        <h2>Notable Works &amp; Legacy</h2>
-        <ul>
-          <li><strong>21 Major Writings:</strong> Spanning Imamate, Kalam (theology), Hadith criticism, and refutations of polemical works against Shi‘i Islam.</li>
-          <li><strong>Naseriya Library:</strong> Together with his son <em>Shams al-Ulama</em> Sayyed Naser Husayn, his family preserved the renowned Naseriya Library in Lucknow, housing over <strong>30,000 rare manuscripts</strong>.</li>
-        </ul></a>
+        <a href="../en_index.html" class="nav-home-tab">← Back to English Page</a>
+        <a href="../index.html">All Languages</a>
       </nav>
     </div>
   </header>
@@ -247,45 +250,99 @@
     <article class="article-shell">
       <header class="article-header">
         <span class="article-kicker">Author Biography</span>
-        <h1 class="article-title">Biography of Allamah Mir Hamid Hussain Lakhnawi</h1>
-        <p class="article-source">स्रोत: <a href="en" target="_blank" rel="noopener noreferrer">en</a></p>
+        <h1 class="article-title">Biography Of Author</h1>
+        <p class="article-source">Original page: <a href="https://alabaqat.com/biography.html" target="_blank" rel="noopener noreferrer">https://alabaqat.com/biography.html</a></p>
       </header>
 
       <div class="article-body">
-https://alabaqat.com/biography.html
+
+<header class="major">
+<h2>Biography Of Author</h2>
+</header>
+
+<h3 style="text-align: justify">Allamah Mir Hamed Husayn</h3>
+<h3 style="text-align: justify">Introduction</h3>
+<p style="text-align: justify">The indefatigable struggle in the way of God and raising the flag of monotheism depending on temporal and local circumstances is a great task to which all our valorous leaders have devoted their precious lives. However, it has been for centuries that heroic figures from among great Shia scholars have kept pace with this task and have prevented it from stagnation even for a single day.</p>
+<p style="text-align: justify">One of these indefatigable strugglers, practicing scholars and Shiite glorious figures is Allamah Mir Hamed Husayn who has a constant scholarly struggle in his good track record</p>
+<h3 style="text-align: justify">Birth and Family</h3>
+<p style="text-align: justify">Sayyed Mir Hamed Husayn Hendi Nayshabouri is one of the great Shiite scholars, theologians and figures of honor who was born in Lucknow, India, in 1246 / 1830. He grew up in a family all of whose members were knowledgeable scholars and striving erudite. There also existed scholars committed in serving Islam among his brothers, children and grandchildren. From among this great family, some stars shone in the sky of knowledge and jurisprudence to show the way to the disoriented.</p>
+<p style="text-align: justify"><strong>The following includes some of them:</strong></p>
+<p style="text-align: justify">a. His ancestor: Sayyed Muhammad Husayn known as Sayyed Allah-karam Musawi Gunturi Nayshabouri ( d. 1288 / 1871). He was one of the great jurists and ascetics in the second half of twelfth century, and was endowed with miraculous power. He was really interested in transcribing the Holy Quran and valuable books. The Quran, Haq al-Yaqin, Tuhfat al-Zaer, and Jame Abbasi by his handwriting are available in the Nasiriya Library in Lucknow, India.</p>
+<p style="text-align: justify">b. His father; Mufti Sayyed Muhammad Quli Mousawi Gunturi Nayshabouri was one of the shining expert figures in the first half of the thirteenth century AH in the fields of beliefs and debates.</p>
+<p style="text-align: justify">He (b. 1188 / 1775) was a prominent pupil of Sayyed Deldar Ali Niqvi (a great Shiite scholar in the thirteenth century AH) and a matchless researcher in many branches of knowledge and left precious works. He was also one of most eminent figures in theology and in debating and was unique in research. Sayyed Mohammad Quli died in Muharam 9 th 1260 / 1844 in Lucknow, India.</p>
+<p style="text-align: justify">c. His senior brother: Sayyed Siraj Husayn like his father and brothers was counted among scholars and the cultivated. He studied under his father and Sayyed al-Olama. Most of his compilations are in mathematics including Solution for Algebra Equations and a treatise on curved conic sections. He was also a well-known philosopher and a physician.</p>
+<p style="text-align: justify">Although engaged in Arabic sciences and early branches of knowledge, Sayyed Siraj Husayn was so versed in English language, modern philosophy and mathematics that made great figures in Britain wonder how a Muslim scholar mastered in western philosophy and science. He died in 1282 / 1865.</p>
+<p style="text-align: justify">d. His other brother: Sayyed Ejaz Husayn, the middle child of Sayyed Mohammad Quli was born in Rajab 21 th 1240 / 1824. Similar to his father and brothers, he was one of the Shiite famous scholars in India and left many books as well. He contributed his brother, Mir Hamed Husayn in writing Esteqsa al-Afham in extracting the subjects and infering the purpuses to that extent that it was said: major tasks of the book were done by him but it was published under Mir Hamed Husayns name just because of his reputation. His other compilations include Shodhur al-Aqiyan fi Tarajem al-Ayan and Kashf al-Hujob wa al-Astar an Ahwal al-Kotob wa al-Asfar. After a short life but prosperous, he passed away in Shawwal 17 th 1286 / 1869.</p>
+<p style="text-align: justify">e. His son: Sayyed Naser Husayn under the pseudonym of Shams al-Ulama (b. 1284 / 1867) was considered a follower of his father’s footsteps in knowledge and research, for he contributed in completion of Abaqat and compiled some of its volumes in his father’s style (i. e. made fair copies of his father’s drafts) and published them under his name.</p>
+<p style="text-align: justify">Sayyed Naser Husayn was a proficient scholar, a jurist, a theoretician in law, a traditionist, an expert in Rijal science, a persevering researcher, a Mufti and also a religious authority for his people. He mastered all these branches of knowledge by studying under his great father together with Mufti Sayyed Muhammad Abbas. He died in 1361 / 1942 and according to his testament, was buried next to the tomb of Qazi Shushtari in Agra, India.</p>
+<p style="text-align: justify">f. His other son; Sayyed Dhaker Husayn like his brother was also an erudite scholar, a literary man and a poet of his era and assisted his brother in completion of Abaqat. He left a collection of poems in Arabic and Persian and some glosses on Abaqat.</p>
+<p style="text-align: justify">g. His two grandsons; Sayyed Muhammad Said and Sayyed Muhammad Nasir, the sons of Sayyed Nasser Husayn were also sages and scholars of their time, taught by prominent masters in Najaf, Iraq. Back to India, Muhammad Saied became the religious and scientific leader and left numerous books. He died in India in 1378 / 1958 and was buried next to his great father in the courtyard of Qazi Shushtari. But Sayyed Muhammad Nassir backed to India and chose political jobs to be the representative of the chamber of deputies by support of Shiite people. Passing away in Lucknow, India, his body was transferred to Karbala, Iraq and was buried in the tomb of Mirza-ye Shirazi in the courtyard of Imam Husayn( a. s).</p>
+<h3 style="text-align: justify">His Education</h3>
+<p style="text-align: justify">Mir Hamed Husayn started his education at the age of six in an Islamic traditional school by Shaykh Karam Ali. After a short time, his father undertook educating him and taught him, from then until the age of fourteen, all common primary books. To fulfill his education after his fathers death, he sought other masters when he was fifteen. He studied Maqamat al-Hariri and Diwan of Mutanabbi under Mawlawi Sayyed Barakat Ali and also studied Nahj al-Balageh under Mufti Sayyed Muhammad Abbas Tustari. He studied religious sciences under Sultan al-Ulama Sayyed Muhammad b. Deldar Ali and his brother Sayyed al-Ulama Sayyed Husayn b. Deldar Ali-the two great Shiite jurisprudents in India- and also mastered rational sciences by studying with Sayyed Murtaza Sayyed al-Ulama under the pseudonym of Khulasat al-Ulama.</p>
+<p style="text-align: justify">Then, he studied under his master Sayyed al-Ulama his outstanding book called Manahej al-Tadqiq on which the former added his annotations that show his efficiency in research and criticism. Anyway, after several years education that he set out to research. First, he edited and criticized his fathers works like Fotuhat Haydaria, Resala-ye Taqiyyah, Tashyid al-Mataen and spent lots of his lifetime to edit and collate these books particularly Tashyid al-Mataen- which is a rejection to Tuhfah Ethna Ashariyya.</p>
+<p style="text-align: justify">Having not yet got through with his recent work, a book called Muntaha al-Kalam was published by a Sunni scholar called Mulawi Haydar Ali Faydabadi to reject the Shia with lots of extravagant publicity so that both professionals and the laymen were driven into a corner. On the one hand, the adversaries claimed that the Shiite cannot answer the allegations reported in this book, as its author claimed: The Shia cannot refute my book even if all of them gather. On the other hand, great Shia scholars of India including Sultan al-Ulama, Sayyed al-Ulama, Mufti Sayyed Muhammad Abbas Tustari could not answer because of the serious stance of the government against them and certain other observations. At this time, Mir Hamed Husayn entered the arena and to the surprise of the scholars and even his own masters wrote a rebuttal called Esteqsa al-Afham fi Naqd Muntaha al-Kalam within six months.</p>
+<p style="text-align: justify">The opponents received such a serious blow from the publication of this book that none of them, even the author of Muntaha al-Kalam could rebut it, although they attempted many years, asked for assistance of[ their coreligionist] governors and held different gatherings.</p>
+<p style="text-align: justify">Mir Hamed Husayn then authored Shawareq al-Nusous and later was engaged in authoring the great book Abaqat al-Anwar which took the rest of his life.</p>
+<p style="text-align: justify">In 1282 / 1865, he set out for Hajj pilgrimage and then visited the holy shrines in Iraq. He was not stopped there from doing scholarly activities and researches so that he took notes out of rare books in the libraries of the two holy shrines in Mecca and Medina. During his stay in Iraq he attended scholarly gatherings and was warmly welcomed by Iraqi scholars. On his return, he compiled the book of Asfar al-Anwar an Waqaye Afdal al-Asfar( literally meaning: books of light from the events of best journeys) as a fruit of his scholarly task.</p>
+<p style="text-align: justify">Mir Hamed Husayn was a well-informed scholar and a prolific researcher. He was conversant with traditions and the Islamic-scientific heritage; insofar as he excelled both contemporary and recent scholars, and even many of the early figures. He spent his whole life in researching the mysteries of religious beliefs and safeguarding of Islam and the realms of the true faith and sacrificed his all things in this way. In this regard the author of Reyhanat al-Adab has written:</p>
+<p style="text-align: justify">and he made great efforts in defense of the boundaries of faith and Shariah. He devoted all the moments of his precious life on religious compilations and spared no effort. On the result of so much writing, his right hand became disabled and he inevitably wrote with his left hand during his late life and according to the author of Nujoum al-Sama when his left hand was also disabled he used to dictate his subjects. No barrier could prevent him from scholarly struggle.</p>
+<h3 style="text-align: justify">His Death</h3>
+<p style="text-align: justify">Mir Hamed Husayn died on Safar 18 th 1306 / October 25 th 1888 and was buried in Ghofran-maab Husayniyya. Having been informed of his death, Iraqi people held mourning sessions to pray for his soul. All scholars were stricken with his death and many great scholars from among them elegized on him.</p>
+<h3 style="text-align: justify">His Masters</h3>
+<p style="text-align: justify">1. His father, Sayyed Muhammad Quli Gunturi Nayshabouri( in theology)<br/>
+2. Sayyed Muhamamd b. Sayyed Deldar-ali, Sultan al-Ulama( in fiqh and its principles)<br/>
+3. Sayyed Husayn b. Sayyed Deldar-ali, Sayyed al-Ulama( in fiqh and its principles)<br/>
+4. Sayyed Murtada b. Sayyed Muhammad, Khulasat al-Ulama( in rational sciences)<br/>
+5. Mufti Sayyed Abbas Tustari( in Nahj al-Balaghah)<br/>
+6. Sayyed Brakat-ali Saheb( in literature)</p>
+<h3 style="text-align: justify">His Writings</h3>
+<p style="text-align: justify">1. `Abaqat al-Anwar fi Emamat al-Aemmah al-Athar (30 volumes)<br/>
+2. Esteqsa al-Afham wa Estifa al-Enteqam fi Naqd Muntaha al-Kalam (10 volumes, published in 1315 / 1897<br/>
+3. Shawareq al-Nusous ( 5 volumes)<br/>
+4. Kashf al-Mudalat fi Hall al-Mushkelat<br/>
+5. Al-Adb al-Tabar fi Mabhath Ayat al-Ghar<br/>
+6. Efham Ahl al-Mayn fi Radd Ezalat al-Ghayn<br/>
+7. Al-Najm al-Thaqeb fi Masalat al-Hajeb fi al-Feqh (in three forms of large, medium and small)<br/>
+8. Al-Durar al-Saniyyah fi al-Makatib wa al-Munshaat al-Arabiyyah<br/>
+9. Zayn al-Wasael el Tahqiq al-Masael (including jurisprudential fatwas)<br/>
+10. Asfar al-Anwar an Waqae Afdal al-Asfar( including the adventures of his pilgrimage to hajj and holy shrines of Iraq)<br/>
+11. Al-Dharae fi Sharh al-Sharae fi al-Fiqh (incomplete)<br/>
+12. Al-Shariah al-Gharra (a complete course in fiqh)<br/>
+13. Al-Shulah al-Jawwalah (a discussion about burning the copies of the Quran during the time of Uthman<br/>
+14. Sham al-Majales ( elegies on Imam Husayn, Master of the Martyrs)<br/>
+15. Al-Taref ( a collection of riddles)<br/>
+16. Safhat al-Almas fi Ahkam al-Ertemas( immersion ghusl)<br/>
+17. Al-Asharah al-Kamelah( solution for 10 problems)<br/>
+18. Sham wa Dam( lit. candle and tear, Persian poems)<br/>
+19. Al-Dell al-Mamdoud wa al-Talh al-Mandoud<br/>
+20. Rijal al-Mir Hamed Husayn<br/>
+21. Durrat al-Tahqiq</p>
+<h3 style="text-align: justify">Naseriya Library</h3>
+<p style="text-align: justify">The attempts of Mir Hamed Husayns family to found a library go back to early thirteenth century AH (late 19th century AD). In the course of time the library was completed. Lots of valuable manuscripts were gradually collected in it so that they amounted to 30 thousand copies. It was at the time of Sayyed Naser Husayn that the library was named after him. Later, Sayyed Muhammad Saeed converted it into a public library. From a quantitative aspect the library may have many matches; however, because of the existence of rare manuscripts one can rarely find any matches for it.</p>
+									<hr class="major" />
+
+									<h2>Interdum sed dapibus</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Magna etiam veroeros</h2>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+									<p>Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Lorem aliquam bibendum</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+
+
       </div>
 
       <div class="back-bar">
-        <a href="← Back to English Page" class="btn btn-primary">All Languages</a>
-        <a href="../index.html" class="btn btn-secondary">        <p><strong>Allamah Mir Hamid Hussain Hindi Nayshabouri</strong> (born 1246 AH / 1830 CE in Lucknow; passed away 18 Safar 1306 AH / 25 October 1888 CE) is one of the most celebrated Shi‘i scholars and defenders of Imamate in Islamic history. He was buried in the <strong>Ghufran-Ma’ab Husayniyya</strong> in Lucknow, India.</p>
-
-        <h2>Birth and Family</h2>
-        <ul>
-          <li><strong>Ancestry:</strong> Descended from Sayyed Muhammad Husayn (known as Sayyed Allah-karam Musawi Gunturi Nayshabouri, d. 1288 AH / 1871 CE).</li>
-          <li><strong>Father:</strong> Mufti Sayyed Muhammad Quli Mousawi (b. 1188 AH / 1775 CE, d. 9 Muharram 1260 AH / 1844 CE), a distinguished scholar and author in Lucknow.</li>
-          <li><strong>Brothers:</strong> Senior brother Sayyed Siraj Husayn (d. 1282 AH / 1865 CE) and brother Sayyed Ejaz Husayn (b. 21 Rajab 1240 AH / 1824 CE, d. 17 Shawwal 1286 AH / 1869 CE).</li>
-          <li><strong>Sons:</strong> Sayyed Naser Husayn <em>Shams al-Ulama</em> (b. 1284 AH / 1867 CE, d. 1361 AH / 1942 CE, buried next to Qazi Nurullah Shushtari in Agra) and Sayyed Dhaker Husayn.</li>
-          <li><strong>Grandsons:</strong> Sayyed Muhammad Said (d. 1378 AH / 1958 CE) and Sayyed Muhammad Nasir (buried in Karbala).</li>
-        </ul>
-
-        <h2>Education and Scholarship</h2>
-        <p>Allamah Mir Hamid Hussain studied under the foremost scholars of Lucknow, including:</p>
-        <ol>
-          <li>Shaykh Karam Ali</li>
-          <li>His father, Mufti Sayyed Muhammad Quli Mousawi</li>
-          <li>Mawlawi Sayyed Barakat Ali</li>
-          <li>Mufti Sayyed Muhammad Abbas Tustari</li>
-          <li>Sultan al-Ulama Sayyed Muhammad b. Deldar Ali</li>
-          <li>Sayyed al-Ulama Sayyed Husayn b. Deldar Ali</li>
-          <li>Sayyed Murtaza (<em>Khulasat al-Ulama</em>)</li>
-        </ol>
-        <p>He authored <em>Esteqsa al-Afham fi Naqd Muntaha al-Kalam</em> in just six months, alongside <em>Shawareq al-Nusous</em>, his magnum opus <em>Abaqat al-Anwar fi Imamat al-A’immat al-Athar</em>, and <em>Asfar al-Anwar</em> after performing Hajj in 1282 AH / 1865 CE. Because of incessant writing, his right hand became disabled; he trained himself to write with his left hand, and when that too weakened, he continued dictating his works to scribes.</p>
-
-        <h2>Notable Works &amp; Legacy</h2>
-        <ul>
-          <li><strong>21 Major Writings:</strong> Spanning Imamate, Kalam (theology), Hadith criticism, and refutations of polemical works against Shi‘i Islam.</li>
-          <li><strong>Naseriya Library:</strong> Together with his son <em>Shams al-Ulama</em> Sayyed Naser Husayn, his family preserved the renowned Naseriya Library in Lucknow, housing over <strong>30,000 rare manuscripts</strong>.</li>
-        </ul></a>
+        <a href="../en_index.html" class="btn btn-primary">← Back to English Page</a>
+        <a href="../index.html" class="btn btn-secondary">All Languages</a>
       </div>
     </article>
   </main>
@@ -293,8 +350,8 @@ https://alabaqat.com/biography.html
   <footer class="footer">
     <p>
       <strong>ABAQAT AL-ANWAR — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
-      आधिकारिक स्रोत: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
-      संपर्क: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+      Official Resource: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      Contact: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
     </p>
   </footer>
 

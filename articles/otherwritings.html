@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="English" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Other Writings of Allamah Mir Hamid Hussain — Abaqat al-Anwar</title>
+  <title>Other Writings of Mir Hamid Hussain — Abaqat al-Anwar</title>
   <link rel="stylesheet" href="../style.css" />
   <style>
     .article-shell {
-      max-width: 900px;
+      max-width: 920px;
       margin: 0 auto;
     }
     .article-header {
@@ -47,113 +47,138 @@
     .article-source a:hover {
       text-decoration: underline;
     }
+    .article-body {
+      font-size: 0.98rem;
+      color: #334155;
+      line-height: 1.75;
+    }
+    .article-body h1,
     .article-body h2 {
       font-size: 1.28rem;
       font-weight: 800;
       color: #065f46;
-      margin: 28px 0 12px;
+      margin: 26px 0 12px;
       padding-bottom: 6px;
       border-bottom: 1px solid #e2e8f0;
+      line-height: 1.4;
     }
-    .article-body h3 {
+    .article-body h3,
+    .article-body h4 {
       font-size: 1.08rem;
       font-weight: 700;
       color: #0f172a;
       margin: 20px 0 10px;
+      line-height: 1.4;
     }
     .article-body p {
-      font-size: 0.98rem;
-      color: #334155;
       margin-bottom: 14px;
-      line-height: 1.75;
+      overflow-wrap: anywhere;
     }
     .article-body ul,
     .article-body ol {
       margin: 10px 0 18px 24px;
-      color: #334155;
     }
     .article-body li {
       margin-bottom: 8px;
       line-height: 1.7;
     }
-    .ar-quote {
-      direction: rtl;
-      text-align: right;
-      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
-      font-size: 1.15rem;
-      line-height: 1.9;
+    .article-body blockquote {
       background: #f8fafc;
-      border-right: 4px solid #0d9488;
-      padding: 14px 18px;
+      border-left: 4px solid #0d9488;
+      padding: 12px 16px;
       border-radius: 8px;
       margin: 14px 0;
-      color: #0f172a;
+      color: #1e293b;
     }
-    .callout-box {
-      background: #f0fdfa;
-      border: 1px solid #99f6e4;
-      border-left: 4px solid #0d9488;
-      border-radius: 10px;
-      padding: 16px 18px;
-      margin: 18px 0;
+    .article-body hr.major {
+      border: none;
+      border-top: 1px solid #e2e8f0;
+      margin: 24px 0;
     }
-    .callout-box h3 {
-      margin-top: 0;
+    .article-body a {
+      color: #047857;
+      font-weight: 600;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+    .article-body a:hover {
       color: #065f46;
     }
-    .eulogy-block {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-left: 4px solid #1d4ed8;
+    .article-body img {
+      max-width: 100%;
+      height: auto;
       border-radius: 10px;
-      padding: 18px 20px;
-      margin: 16px 0;
+      margin: 12px 0;
+      border: 1px solid #e2e8f0;
     }
-    .table-scroll {
+    .article-body .image.left {
+      float: left;
+      margin: 4px 20px 14px 0;
+      max-width: 240px;
+    }
+    .article-body .image.right {
+      float: right;
+      margin: 4px 0 14px 20px;
+      max-width: 240px;
+    }
+    .article-body::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    .table-scroll,
+    .table-wrap {
       width: 100%;
       overflow-x: auto;
       margin: 16px 0 22px;
       border: 1px solid #e2e8f0;
       border-radius: 10px;
     }
-    .article-table {
+    .article-body table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.92rem;
       text-align: left;
     }
-    .article-table th {
+    .article-body th {
       background: #ecfdf5;
       color: #065f46;
       font-weight: 700;
-      padding: 12px 14px;
+      padding: 11px 14px;
       border-bottom: 2px solid #a7f3d0;
     }
-    .article-table td {
+    .article-body td {
       padding: 11px 14px;
       border-bottom: 1px solid #e2e8f0;
       color: #334155;
       vertical-align: top;
+      overflow-wrap: anywhere;
     }
-    .article-table tr:last-child td {
+    .article-body tr:last-child td {
       border-bottom: none;
     }
-    .article-table tr:nth-child(even) td {
+    .article-body tr:nth-child(even) td {
       background: #f8fafc;
     }
-    .pdf-btn {
-      display: inline-block;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: #047857;
-      color: #ffffff;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .pdf-btn:hover {
-      background: #065f46;
+    /* Hindi & Arabic blocks from 10.html */
+    .abaqat-content { width: 100%; margin-bottom: 24px; overflow-wrap: anywhere; }
+    .abaqat-content .abaqat-title { font-size: 1.35rem; font-weight: 800; color: #0f172a; margin: 0 0 14px; line-height: 1.5; }
+    .abaqat-content .abaqat-heading { font-size: 1.2rem; font-weight: 800; color: #065f46; margin: 24px 0 12px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0; line-height: 1.5; }
+    .abaqat-content .abaqat-text { line-height: 1.85; margin: 0 0 14px; }
+    .abaqat-content .abaqat-label { margin: 14px 0 6px; line-height: 1.75; }
+    .abaqat-content .abaqat-arabic {
+      direction: rtl;
+      text-align: right;
+      unicode-bidi: plaintext;
+      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
+      font-size: 1.15rem;
+      line-height: 2.1;
+      background: #f8fafc;
+      border-right: 4px solid #0d9488;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 8px 0 16px;
+      color: #0f172a;
     }
     .img-card {
       border: 1px solid #e2e8f0;
@@ -168,6 +193,9 @@
       height: 230px;
       object-fit: cover;
       display: block;
+      margin: 0;
+      border: none;
+      border-radius: 0;
       background: #f8fafc;
     }
     .img-card-footer {
@@ -179,12 +207,7 @@
       border-top: 1px solid #e2e8f0;
     }
     .img-card-footer a {
-      color: #047857;
-      font-weight: 600;
       text-decoration: none;
-    }
-    .img-card-footer a:hover {
-      text-decoration: underline;
     }
     .back-bar {
       margin-top: 34px;
@@ -197,6 +220,14 @@
     .back-bar a {
       text-decoration: none;
     }
+    @media (max-width: 680px) {
+      .article-body .image.left,
+      .article-body .image.right {
+        float: none;
+        margin: 12px auto;
+        max-width: 100%;
+      }
+    }
   </style>
 </head>
 <body>
@@ -204,42 +235,13 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-title">अबक़ातुल अनवार</span>
+        <span class="brand-title">ABAQAT AL-ANWAR</span>
         <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
-        <span class="brand-badge">../en_index.html</span>
+        <span class="brand-badge">English</span>
       </a>
       <nav class="nav-links" aria-label="Navigation">
-        <a href="← Back to English Page" class="nav-home-tab">All Languages</a>
-        <a href="../index.html">        <p>In addition to <em>‘Abaqat al-Anwar</em>, Allamah Mir Hamid Hussain Musavi authored numerous theological, historical, and polemical treatises. Below are digitized editions available from the official archive:</p>
-
-        <div class="table-scroll">
-          <table class="article-table">
-            <thead>
-              <tr>
-                <th>#</th>
-                <th>Title &amp; Language</th>
-                <th>Download</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>1</td>
-                <td><strong>Risala e Taqayyah</strong> (Urdu)</td>
-                <td><a class="pdf-btn" href="https://alabaqat.com/uploads/risalaetaqayyah.pdf" target="_blank" rel="noopener noreferrer">Download PDF ↗</a></td>
-              </tr>
-              <tr>
-                <td>2</td>
-                <td><strong>Shawaariq al-Nusoos Fi Takzeebe Fazaail al-Lusoos</strong> (English)</td>
-                <td><a class="pdf-btn" href="https://alabaqat.com/uploads/shwaraiqnossos.pdf" target="_blank" rel="noopener noreferrer">Download PDF ↗</a></td>
-              </tr>
-              <tr>
-                <td>3</td>
-                <td><strong>Isteqsa al-Ifhaam Wa Istifaa-al-Inteqam fi Muntah al-Kalam</strong> (English)</td>
-                <td><a class="pdf-btn" href="https://alabaqat.com/uploads/istiqsa.pdf" target="_blank" rel="noopener noreferrer">Download PDF ↗</a></td>
-              </tr>
-            </tbody>
-          </table>
-        </div></a>
+        <a href="../en_index.html" class="nav-home-tab">← Back to English Page</a>
+        <a href="../index.html">All Languages</a>
       </nav>
     </div>
   </header>
@@ -248,46 +250,56 @@
     <article class="article-shell">
       <header class="article-header">
         <span class="article-kicker">Scholarly Works</span>
-        <h1 class="article-title">Other Writings of Allamah Mir Hamid Hussain</h1>
-        <p class="article-source">स्रोत: <a href="en" target="_blank" rel="noopener noreferrer">en</a></p>
+        <h1 class="article-title">Other Writings of Mir Hamid Hussain</h1>
+        <p class="article-source">Original page: <a href="https://alabaqat.com/otherwritings.html" target="_blank" rel="noopener noreferrer">https://alabaqat.com/otherwritings.html</a></p>
       </header>
 
       <div class="article-body">
-https://alabaqat.com/otherwritings.html
+
+<header class="major">
+<h2>Other Writings of Mir Hamid Hussain</h2>
+</header>
+
+<div class="table-scroll"><table>
+<tbody>
+<tr>
+<td style="text-align: center" width="295"><a href="https://alabaqat.com/uploads/risalaetaqayyah.pdf" rel="noopener noreferrer" target="_blank">Download</a></td>
+<td style="text-align: center" width="295"><a href="https://alabaqat.com/uploads/risalaetaqayyah.pdf" rel="noopener noreferrer" target="_blank"><strong>Risala e Taqayyah (Urdu)</strong></a></td>
+</tr>
+<tr>
+<td style="text-align: center" width="295"><a href="https://alabaqat.com/uploads/shwaraiqnossos.pdf" rel="noopener noreferrer" target="_blank">Download</a></td>
+<td style="text-align: center" width="295"><a href="https://alabaqat.com/uploads/shwaraiqnossos.pdf" rel="noopener noreferrer" target="_blank"><strong>Shawaariq al-Nusoos Fi Takzeebe Fazaail al-Lusoos (English)</strong></a></td>
+</tr>
+<tr>
+<td style="text-align: center" width="295"><a href="https://alabaqat.com/uploads/istiqsa.pdf" rel="noopener noreferrer" target="_blank">Download</a></td>
+<td style="text-align: center" width="295"><a href="https://alabaqat.com/uploads/istiqsa.pdf" rel="noopener noreferrer" target="_blank"><strong>Isteqsa al-Ifhaam Wa Istifaa-al-Inteqam fi Muntah al-Kalam (English)</strong></a></td>
+</tr>
+</tbody>
+</table></div>
+									<hr class="major" />
+
+									<h2>Interdum sed dapibus</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Magna etiam veroeros</h2>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+									<p>Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Lorem aliquam bibendum</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+
+
       </div>
 
       <div class="back-bar">
-        <a href="← Back to English Page" class="btn btn-primary">All Languages</a>
-        <a href="../index.html" class="btn btn-secondary">        <p>In addition to <em>‘Abaqat al-Anwar</em>, Allamah Mir Hamid Hussain Musavi authored numerous theological, historical, and polemical treatises. Below are digitized editions available from the official archive:</p>
-
-        <div class="table-scroll">
-          <table class="article-table">
-            <thead>
-              <tr>
-                <th>#</th>
-                <th>Title &amp; Language</th>
-                <th>Download</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>1</td>
-                <td><strong>Risala e Taqayyah</strong> (Urdu)</td>
-                <td><a class="pdf-btn" href="https://alabaqat.com/uploads/risalaetaqayyah.pdf" target="_blank" rel="noopener noreferrer">Download PDF ↗</a></td>
-              </tr>
-              <tr>
-                <td>2</td>
-                <td><strong>Shawaariq al-Nusoos Fi Takzeebe Fazaail al-Lusoos</strong> (English)</td>
-                <td><a class="pdf-btn" href="https://alabaqat.com/uploads/shwaraiqnossos.pdf" target="_blank" rel="noopener noreferrer">Download PDF ↗</a></td>
-              </tr>
-              <tr>
-                <td>3</td>
-                <td><strong>Isteqsa al-Ifhaam Wa Istifaa-al-Inteqam fi Muntah al-Kalam</strong> (English)</td>
-                <td><a class="pdf-btn" href="https://alabaqat.com/uploads/istiqsa.pdf" target="_blank" rel="noopener noreferrer">Download PDF ↗</a></td>
-              </tr>
-            </tbody>
-          </table>
-        </div></a>
+        <a href="../en_index.html" class="btn btn-primary">← Back to English Page</a>
+        <a href="../index.html" class="btn btn-secondary">All Languages</a>
       </div>
     </article>
   </main>
@@ -295,8 +307,8 @@ https://alabaqat.com/otherwritings.html
   <footer class="footer">
     <p>
       <strong>ABAQAT AL-ANWAR — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
-      आधिकारिक स्रोत: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
-      संपर्क: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+      Official Resource: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      Contact: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
     </p>
   </footer>
 

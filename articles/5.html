@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="English" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Author’s Approach in ‘Abaqat & Its Sections — Abaqat al-Anwar</title>
+  <title>AUTHOR’S APPROACH IN ABAQAT & IT’S SECTIONS — Abaqat al-Anwar</title>
   <link rel="stylesheet" href="../style.css" />
   <style>
     .article-shell {
-      max-width: 900px;
+      max-width: 920px;
       margin: 0 auto;
     }
     .article-header {
@@ -47,113 +47,138 @@
     .article-source a:hover {
       text-decoration: underline;
     }
+    .article-body {
+      font-size: 0.98rem;
+      color: #334155;
+      line-height: 1.75;
+    }
+    .article-body h1,
     .article-body h2 {
       font-size: 1.28rem;
       font-weight: 800;
       color: #065f46;
-      margin: 28px 0 12px;
+      margin: 26px 0 12px;
       padding-bottom: 6px;
       border-bottom: 1px solid #e2e8f0;
+      line-height: 1.4;
     }
-    .article-body h3 {
+    .article-body h3,
+    .article-body h4 {
       font-size: 1.08rem;
       font-weight: 700;
       color: #0f172a;
       margin: 20px 0 10px;
+      line-height: 1.4;
     }
     .article-body p {
-      font-size: 0.98rem;
-      color: #334155;
       margin-bottom: 14px;
-      line-height: 1.75;
+      overflow-wrap: anywhere;
     }
     .article-body ul,
     .article-body ol {
       margin: 10px 0 18px 24px;
-      color: #334155;
     }
     .article-body li {
       margin-bottom: 8px;
       line-height: 1.7;
     }
-    .ar-quote {
-      direction: rtl;
-      text-align: right;
-      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
-      font-size: 1.15rem;
-      line-height: 1.9;
+    .article-body blockquote {
       background: #f8fafc;
-      border-right: 4px solid #0d9488;
-      padding: 14px 18px;
+      border-left: 4px solid #0d9488;
+      padding: 12px 16px;
       border-radius: 8px;
       margin: 14px 0;
-      color: #0f172a;
+      color: #1e293b;
     }
-    .callout-box {
-      background: #f0fdfa;
-      border: 1px solid #99f6e4;
-      border-left: 4px solid #0d9488;
-      border-radius: 10px;
-      padding: 16px 18px;
-      margin: 18px 0;
+    .article-body hr.major {
+      border: none;
+      border-top: 1px solid #e2e8f0;
+      margin: 24px 0;
     }
-    .callout-box h3 {
-      margin-top: 0;
+    .article-body a {
+      color: #047857;
+      font-weight: 600;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+    .article-body a:hover {
       color: #065f46;
     }
-    .eulogy-block {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-left: 4px solid #1d4ed8;
+    .article-body img {
+      max-width: 100%;
+      height: auto;
       border-radius: 10px;
-      padding: 18px 20px;
-      margin: 16px 0;
+      margin: 12px 0;
+      border: 1px solid #e2e8f0;
     }
-    .table-scroll {
+    .article-body .image.left {
+      float: left;
+      margin: 4px 20px 14px 0;
+      max-width: 240px;
+    }
+    .article-body .image.right {
+      float: right;
+      margin: 4px 0 14px 20px;
+      max-width: 240px;
+    }
+    .article-body::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    .table-scroll,
+    .table-wrap {
       width: 100%;
       overflow-x: auto;
       margin: 16px 0 22px;
       border: 1px solid #e2e8f0;
       border-radius: 10px;
     }
-    .article-table {
+    .article-body table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.92rem;
       text-align: left;
     }
-    .article-table th {
+    .article-body th {
       background: #ecfdf5;
       color: #065f46;
       font-weight: 700;
-      padding: 12px 14px;
+      padding: 11px 14px;
       border-bottom: 2px solid #a7f3d0;
     }
-    .article-table td {
+    .article-body td {
       padding: 11px 14px;
       border-bottom: 1px solid #e2e8f0;
       color: #334155;
       vertical-align: top;
+      overflow-wrap: anywhere;
     }
-    .article-table tr:last-child td {
+    .article-body tr:last-child td {
       border-bottom: none;
     }
-    .article-table tr:nth-child(even) td {
+    .article-body tr:nth-child(even) td {
       background: #f8fafc;
     }
-    .pdf-btn {
-      display: inline-block;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: #047857;
-      color: #ffffff;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .pdf-btn:hover {
-      background: #065f46;
+    /* Hindi & Arabic blocks from 10.html */
+    .abaqat-content { width: 100%; margin-bottom: 24px; overflow-wrap: anywhere; }
+    .abaqat-content .abaqat-title { font-size: 1.35rem; font-weight: 800; color: #0f172a; margin: 0 0 14px; line-height: 1.5; }
+    .abaqat-content .abaqat-heading { font-size: 1.2rem; font-weight: 800; color: #065f46; margin: 24px 0 12px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0; line-height: 1.5; }
+    .abaqat-content .abaqat-text { line-height: 1.85; margin: 0 0 14px; }
+    .abaqat-content .abaqat-label { margin: 14px 0 6px; line-height: 1.75; }
+    .abaqat-content .abaqat-arabic {
+      direction: rtl;
+      text-align: right;
+      unicode-bidi: plaintext;
+      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
+      font-size: 1.15rem;
+      line-height: 2.1;
+      background: #f8fafc;
+      border-right: 4px solid #0d9488;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 8px 0 16px;
+      color: #0f172a;
     }
     .img-card {
       border: 1px solid #e2e8f0;
@@ -168,6 +193,9 @@
       height: 230px;
       object-fit: cover;
       display: block;
+      margin: 0;
+      border: none;
+      border-radius: 0;
       background: #f8fafc;
     }
     .img-card-footer {
@@ -179,12 +207,7 @@
       border-top: 1px solid #e2e8f0;
     }
     .img-card-footer a {
-      color: #047857;
-      font-weight: 600;
       text-decoration: none;
-    }
-    .img-card-footer a:hover {
-      text-decoration: underline;
     }
     .back-bar {
       margin-top: 34px;
@@ -197,6 +220,14 @@
     .back-bar a {
       text-decoration: none;
     }
+    @media (max-width: 680px) {
+      .article-body .image.left,
+      .article-body .image.right {
+        float: none;
+        margin: 12px auto;
+        max-width: 100%;
+      }
+    }
   </style>
 </head>
 <body>
@@ -204,55 +235,13 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-title">अबक़ातुल अनवार</span>
+        <span class="brand-title">ABAQAT AL-ANWAR</span>
         <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
-        <span class="brand-badge">../en_index.html</span>
+        <span class="brand-badge">English</span>
       </a>
       <nav class="nav-links" aria-label="Navigation">
-        <a href="← Back to English Page" class="nav-home-tab">All Languages</a>
-        <a href="../index.html">        <h2>Two Main Divisions of ‘Abaqat al-Anwar</h2>
-        <p>Allamah Mir Hamid Hussain structured <em>‘Abaqat al-Anwar</em> into two overarching divisions:</p>
-        <ol>
-          <li><strong>Qur’anic Verses:</strong> Addressing verses establishing the Imamate of the Ahl al-Bayt (AS) — remained unpublished.</li>
-          <li><strong>Prophetic Traditions (Hadith):</strong> Organized into <strong>12 major parts</strong>, systematically proving both the <em>Isnad</em> (chains of transmission) and <em>Dilalah</em> (explicit meaning) from Sunni primary sources.</li>
-        </ol>
-
-        <h2>The 12 Hadith Parts of ‘Abaqat al-Anwar</h2>
-        <div class="table-scroll">
-          <table class="article-table">
-            <thead>
-              <tr>
-                <th>#</th>
-                <th>Hadith / Section</th>
-                <th>Publication Details</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td>1</td><td><strong>Hadith al-Ghadir</strong></td><td>3 volumes (1293–1294 AH; 1251, 609, and 399 pp.)</td></tr>
-              <tr><td>2</td><td><strong>Hadith al-Manzilah</strong></td><td>1295 AH (977 pp.)</td></tr>
-              <tr><td>3</td><td><strong>Hadith al-Wilayah</strong></td><td>1303 AH (585 pp.)</td></tr>
-              <tr><td>4</td><td><strong>Hadith al-Tayr</strong></td><td>1306 AH, 2 volumes (512 &amp; 224 pp.)</td></tr>
-              <tr><td>5</td><td><strong>Hadith Madinat al-‘Ilm</strong></td><td>1317 / 1327 AH (745 &amp; 600 pp.)</td></tr>
-              <tr><td>6</td><td><strong>Hadith al-Tashbih</strong></td><td>1301 AH (456 &amp; 248 pp.)</td></tr>
-              <tr><td>7</td><td><strong>Hadith al-Munasabah</strong></td><td>Unpublished manuscript</td></tr>
-              <tr><td>8</td><td><strong>Hadith al-Nur</strong></td><td>1303 AH (786 pp.)</td></tr>
-              <tr><td>9</td><td><strong>Hadith al-Rayah</strong></td><td>Unpublished manuscript</td></tr>
-              <tr><td>10</td><td><strong>Hadith <em>al-Haqqu ma‘a ‘Aliyyin</em></strong></td><td>Unpublished manuscript</td></tr>
-              <tr><td>11</td><td><strong>Hadith al-Muqatalah</strong></td><td>Unpublished manuscript</td></tr>
-              <tr><td>12</td><td><strong>Hadith al-Thaqalayn &amp; Hadith al-Safinah</strong></td><td>1314 / 1351 AH (664 &amp; 891 pp.)</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h2>Testimony of ‘Allamah Aqa Buzurg Tehrani</h2>
-        <p>‘Allamah Aqa Buzurg Tehrani praised <em>‘Abaqat al-Anwar</em> as an unmatched scholarly monument on the subject of Imamate from the beginning of Islam to the modern era, highlighting its exhaustive verification of Sunni sources, verbatim quotations, and analytical rigor. Later Iranian reprints preserved these monumental volumes for scholars worldwide.</p>
-
-        <h2>Author’s Research Methodology</h2>
-        <ul>
-          <li><strong>Exclusive Reliance on Sunni Sources:</strong> Every chain of narration and textual variant is cited directly from recognized Sunni Hadith collections, history books, and biographical dictionaries.</li>
-          <li><strong>Verification of Both <em>Isnad</em> and <em>Dilalah</em>:</strong> Each section first establishes the <em>Tawatur</em> and authenticity of the narrators, then refutes linguistic or contextual attempts to weaken the Hadith’s proof for Imamate.</li>
-          <li><strong>Precise Referencing:</strong> Extensive footnotes and bibliographical citations (including 13 core reference frameworks covering Arabic Hadith texts and classical Sunni/Shi‘i authorities) ensure complete scholarly transparency.</li>
-        </ul></a>
+        <a href="../en_index.html" class="nav-home-tab">← Back to English Page</a>
+        <a href="../index.html">All Languages</a>
       </nav>
     </div>
   </header>
@@ -261,59 +250,312 @@
     <article class="article-shell">
       <header class="article-header">
         <span class="article-kicker">Methodology & Structure</span>
-        <h1 class="article-title">Author’s Approach in ‘Abaqat & Its Sections</h1>
-        <p class="article-source">स्रोत: <a href="en" target="_blank" rel="noopener noreferrer">en</a></p>
+        <h1 class="article-title">AUTHOR’S APPROACH IN ABAQAT & IT’S SECTIONS</h1>
+        <p class="article-source">Original page: <a href="https://alabaqat.com/5.html" target="_blank" rel="noopener noreferrer">https://alabaqat.com/5.html</a></p>
       </header>
 
       <div class="article-body">
-https://alabaqat.com/5.html
+
+
+
+<p>In the seventh chapter of the <em>Tuhfe h, </em>where Shah ‘Abd al-Aziz attacks the Shi’i doctrine of Imamate, he claims that the Shi’i claim is based on only six verses of the Qur’an and twelve traditions of the Prophet (S). Accordingly, Sayyid Hamid Husayn wrote his book in two sections,</p>
+<p style="text-align: justify"><strong>The first section concerning the Qur’anic basis of Imamate. It has not been published. </strong></p>
+<p style="text-align: justify"><strong>The second section concerning basis of Imamate in Prophet’s Hadith.</strong></p>
+<p style="text-align: justify">The second section consists of 12 parts, each of which deals with the <em>sanad </em>(chains of transmission) and the meaning <em>(dalalah) </em>of one of the twelve traditions of the Prophet (S) concerning ‘Ali ibn Abi Talib (A) or the Ahlul Bayt (A) rejected by Shah ‘Abd al-Aziz as supporting the doctrine of Imamate.</p>
+<p style="text-align: justify">The <strong>first part</strong> studies the <em>isnad </em>and <em>dalalah </em>of what is called <em>Hadith al-­Ghadir.</em> <a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#f_9803689a_3" rel="noopener noreferrer" target="_blank"><strong><sup>1</sup></strong></a> It is contained in three volumes, of which the first was published in 1293/1876, in 1251 pages and the remaining two, of 609 and 399 pages, in 1294/1877.</p>
+<p style="text-align: justify">The <strong>second part</strong> deals with <em>Hadith al-­Manzilah.</em> <a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#f_31e20e01_4" rel="noopener noreferrer" target="_blank"><strong><sup>2</sup></strong></a><strong><sup> </sup></strong>It appeared in 1295/1878 in 977 pages.</p>
+<p style="text-align: justify">The <strong>third part</strong> deals with <em>Hadith al-­Wilayah.</em> <a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#f_fec0b555_5" rel="noopener noreferrer" target="_blank"><strong><sup>3</sup></strong></a> It was published in 1303/1885 in 585 pages.</p>
+<p style="text-align: justify">The <strong>fourth part</strong> deals with <em>Hadith al-­Tayr.</em> <a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#f_a491d14c_6" rel="noopener noreferrer" target="_blank"><strong><sup>4</sup></strong></a> It was published in 1306/1888 in two volumes of 512 and 224 pages from Matba’ah­ye Bustan, Lucknow.</p>
+<p style="text-align: justify">The <strong>fifth part</strong> deals with <em>Hadith Madinat al-­‘ilm.</em> <a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#f_288a2665_7" rel="noopener noreferrer" target="_blank"><strong><sup>5</sup></strong></a> It consists of two volumes, of which the first, in 745 pages, appeared in 1317/1899 and the second, in 600 pages, in 1327/1909.</p>
+<p style="text-align: justify">The <strong>sixth part</strong> deals with <em>Hadith al-­Tashbih.</em> <a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#f_464950c3_8" rel="noopener noreferrer" target="_blank"><strong><sup>6</sup></strong></a> It was published in 1301/1883 in two volumes of 456 and 248 pages.</p>
+<p style="text-align: justify">The <strong>seventh part</strong>, which deals with <em>Hadith al-­Munasabah</em> <a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#f_a92fb201_9" rel="noopener noreferrer" target="_blank"><strong><sup>7</sup></strong></a> and was completed by Sayyid Muhammad Sa’id ibn Sayyid Nasir Husayn ibn Sayyid Hamid Husayn, has not been published yet.</p>
+<p style="text-align: justify">The <strong>eighth part</strong>, dealing with <em>Hadith al-­Nur,</em> <a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#f_e593e008_10" rel="noopener noreferrer" target="_blank"><strong><sup>8</sup></strong></a> was published in 1303/1885 in 786 pages by Matba’ah­ye Mashriq al-Anwar, Lucknow.</p>
+<p style="text-align: justify">The <strong>ninth part</strong>, dealing with <em>Hadith al-­Rayah,</em> <strong><u><sup>9</sup></u> </strong>has also remained unpublished.</p>
+<p style="text-align: justify">The <strong>tenth part</strong> dealing with the hadith… (<em>al-haqqu ma’a ‘Aliyyin wa ‘Aliyyun ma’al- haqq</em>) <a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#f_0cc08e5a_12" rel="noopener noreferrer" target="_blank"><strong><sup>10</sup></strong></a> also remains unpublished.</p>
+<p style="text-align: justify">الحق مع علي وعلي مع الحق</p>
+<p style="text-align: justify">The <strong>eleventh part</strong> dealing with <em>Hadith al-­Muqatalah</em> <a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#f_333451a6_13" rel="noopener noreferrer" target="_blank"><strong><sup>11</sup></strong></a> <strong><sup> </sup></strong>also remains unpublished.</p>
+<p style="text-align: justify">The <strong>twelfth part</strong> deals with <em>Hadith al-Thaqalayn </em>and <em>Hadith al-­Safinah.</em> <a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#f_bcf053a6_14" rel="noopener noreferrer" target="_blank"><strong><sup>12</sup></strong></a>  .It was published in two big volumes, the first of which in 664 pages appeared in 1314/1896 and the second in 891 pages in 1351/ 1932.</p>
+<p style="text-align: justify">Sayyid Hamid Husayn and his work <em>‘Abaqat </em>have been held in great esteem amongst leading Shi’i scholars and many of them, from Mirza Sayyid Hasan Shirazi, the great <em>marji’ </em>and juristic authority of his days, to contemporary scholars, have extolled the author and his great work. Sayyid ‘Ali Milani, in the first volume of his condensed translation of <em>‘Abaqat </em>into Arabic, quotes the statements of various scholars. Here we will confine ourselves to the opinion expressed by the great scholar ‘Allamah Aqa Buzurg Tehrani, the author of <em>al-­Dhari’ah ila tasanif al-­Shi’ah, </em>about Sayyid Hamid Husayn and his work. He says about the author:</p>
+<p style="text-align: right">من أكابر متكلمي الامامية وأعاظم علماء الشيعة المتبحرين في أوليات هذا القرن ، كان كثير التتبع ، واسع الاطلاع والإحاطة بالآثار والاخبار والتراث الإسلامي ، بلغ في ذلك مبلغا لم يبلغه أحد من معاصريه ولا المتأخرين عنه ، بل ولا كثير من أعلام القرون السابقة ، أفنى عمره الشريف في البحث عن اسرار الديانة والذب عن بيضة الإسلام وحوزة الدين الحنيف ، ولا أعهد في القرون المتأخرة من جاهد جهاده وبذل في سبيل الحقائق الراهنة طارفه وتلاده ، ولم تر عين الزمان في جميع الأمصار والاعصار مضاهيا له في تتبعه وكثرة اطلاعه ودقته وذكائه وشدة حفظه وضبطه.</p>
+<p style="text-align: justify">(He is) one of the greatest of Imami theologians (mutakallimun) and one of the greatest and deeply learned of Shi’i scholars who lived in the early part of this century. He was profoundly learned, and had extensive knowledge and mastery over the Islamic traditions and heritage and attained such a station in it that none of his contemporaries or anyone of those who came after him, or even most of the celebrities of the preceding centuries, have been able to attain. He spent his entire noble life in fathoming the mysteries of religiosity and in the defense of Islam and the realm of sincere religion. I don’t know of anyone in the latter centuries who waged a <em>jihad </em>like him and sacrificed everything in his possession in the way of everlasting truths. The times, in all ages and periods, will never see a compeer of him in his research, his extensive knowledge, his precision, intelligence, and the immensity of his memory and retention.</p>
+<p style="text-align: justify">Aqa Buzurg Tehrani says about the <em>‘Abaqat:</em> “It is the greatest of books compiled on the subject (i.e. Imamate) from the outset of the Islamic era to the present.” And what he says about the author and his book is perfectly representative of the opinion of leading Shi’i scholars on this matter. <strong><u><sup>13</sup></u></strong></p>
+<h4 style="text-align: justify">The Author’s Approach in ‘Abaqat</h4>
+<p style="text-align: justify"><em>‘Abaqat al-Anwar </em>was written in Persian because Shah ‘Abd al-Aziz’s <em>Tuhfah, </em>which it refuted, was also in Persian. As mentioned above, Shah ‘Abd al-Aziz had cited five verses of the Qur’an and twelve traditions of the Prophet (S) as constituting the basis of Shi’i argument concerning the Imamate of the Imams of the Ahlul Bayt (A). This was itself a misrepresentation of the Shi’i case, for there are hundreds of verses and traditions, many of which are scattered throughout the Sunni hadith corpus as well as works in tafsir. Even the verses and traditions that he cites are dismissed summarily by him on, as Sayyid Hamid Husayn shows, flimsy and untenable pretexts.</p>
+<p style="text-align: justify">The published parts of <em>‘Abaqat</em> deal with eight of these traditions, each part dealing with the <em>sanad </em>and doctrinal import of one of them. Sayyid Hamid Husayn’s approach in each of these parts is to show that the hadith is a <em>mutawatir </em>one, having been narrated by Sunni traditionists of every generation from the time of the Companions to the scholars of his own era. He devotes a section to each of the narrators, quotes the tradition as narrated by him, and cites the opinions of biographers and Sunni authorities of ‘ilm al-­rijal regarding his reliability, trustworthiness and his scholarly station.</p>
+<p style="text-align: justify">After discussing the <em>sanad </em>aspect of the tradition, he goes on to deal with its meaning, dealing one by one with all the various arguments that have been advanced by Sunni scholars to refute what the Shi’ah assert to be its doctrinal implications. His treatment is so logical, meticulous, precise, thorough and exhaustive that one cannot but be struck with wonder at his prodigious, or rather miraculous, learning and his encompassing mastery over the entire Islamic heritage of thirteen centuries before him which lies in front of him like an open book.</p>
+<p style="text-align: justify">This sketchy study of <em>‘Abaqat </em>relates to its part concerning the <em>Hadith al-Thaqalayn.</em> At first we will give a list of its narrators belonging to every century of the Hijrah calendar. A brief reference is given under the name of each narrator concerning his standing with Sunni authorities on rijal. We have included the names of other narrators from the appendix <em>(mulhaqat) </em>to <em>‘Abaqat </em>by Sayyid ‘Abd al-Aziz Tabataba’i, which has been included in the condensed Arabic translation by Sayyid ‘Ali Milani.</p>
+<p style="text-align: justify"><strong>Reprints</strong> of most parts of <em>‘Abaqat al-Anwar </em>have appeared in Iran.</p>
+<p style="text-align: justify">The first section of the first part, dealing with the <em>sanad </em>aspect of <em>Hadith al-­Ghadir </em>was published in 1369/1949 in 600 pages from Tehran.</p>
+<p style="text-align: justify">The twelfth part, dealing with <em>Hadith al-Thaqalayn </em>and <em>Hadith al-­Safinah, </em>was published in six parts and three volumes (vol. 1 in 1379, vol. 2 in 1378­79, and vol. 3 in 1381 and 1382) by Mu’assaseh­ye Nashr­e Nafa’is­e Makhtutat, Isfahan.</p>
+<p style="text-align: justify">Madrasat al-Imam al-­Mahdi, Qumm, has published offset reprints of the first Indian lithographed print on the occasion of the author’s first death centenary (vol. 3 on <em>Hadith al-­Wilayah,</em> 1406; vol. 4 on <em>Hadith al-­Tayr, </em>1405; vol. 5 on <em>Hadith Madinat al-­‘ilm,</em> 1406; vol. 6 on <em>Hadith al-­Tashbih, </em>1406; vol. 8 on <em>Hadith al-­Nur,</em> 1406).</p>
+<p style="text-align: justify">Allamah Shaykh Ghulam Rida Burujerdi has prepared a new edition of the book giving all the necessary references. His edition is under print.</p>
+<p style="text-align: justify"><strong>Sayyid ‘Ali Milani has published ten volumes of <em>Khulasat ‘Abaqat al-Anwar,</em> which is a condensed translation of the book in Arabic. The first two volumes of his translation, which begins with <em>Hadith al-Thaqalayn, </em>were published in 1398. Bunyad­e Bi’that, Tehran, has published a new edition of the <em>Khulasah, </em>of which ten parts, dealing with <em>Hadith al-Thaqalayn, Hadith al-­Safinah, Hadith al-­Nur </em>and <em>Hadith al-Ghadir, </em>have appeared.</strong></p>
+<p style="text-align: justify"><strong>REFERENCES</strong></p>
+<ul style="text-align: justify">
+<li><a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#fref_9803689a_3" rel="noopener noreferrer" target="_blank"><strong>1.</strong></a> This is the famous tradition, also mentioned in the narration given by al-Hakim in Mustadrak `ala al-­Sahihayn (vol. III, pp. 109-­110), quoted in the section “On Some Sahih Versions of the Hadith” in the present article, in which the Prophet (S) while returning from his last pilgrimage stopped the entire caravan at Ghadir Khumm and made the announcement:</li>
+</ul>
+<p style="text-align: right">من كنت مولاه فعلي مولاه.</p>
+<p style="text-align: justify">Of whomever I am his master, `Ali also is his master (mawla).</p>
+<p style="text-align: justify">This is also a mutawatir tradition about which al­-Allamah al-Amini wrote his great work al-Ghadir fi al-­Kitab wa al-Sunnah wa al-adab. Among the many Sunni traditionists who have recorded this tradition in their works are:</p>
+<p style="text-align: justify">A-Al-Tirmidhi in his Sahih (Bulaq, 1292), ii, 298;</p>
+<p style="text-align: justify">
+B-Sunan Ibn Majah (Matba`at al-­Faruqi, Delhi), in “bab Fada’il ashab Rasul Allah (S)” from al-­Bara’ ibn `Azib and Sa`d ibn Abi Waqqas;</p>
+<p style="text-align: justify">
+C-Al-Hakim in Mustadrak (Hyderabad, 1313) from Zayd ibn Arqam (iii, 109, 533), Sa`d ibn Malik (iii, 116), from Rifa`ah ibn Ayas al-Dabbi from his father from his grandfather (iii, 371), and from Buraydah al­-Aslami; (iii, 110; ii, 129);</p>
+<p style="text-align: justify">
+D-Imam Ahmad ibn Hanbal in his Musnad, al-­Matba`at al-­Maymaniyyah, Egypt, 1313, from al-­Bara’ ibn `Azib (iv, 281), Buraydah al-Aslami (v, 347, 350, 358), Zayd ibn Arqam (iv, 372, iv, 368, v, 307), Ibn `Abbas (i, 330), Abu al-Tufayl (iv, 270) and `Ali ibn Abi Talib (A) (i, 84, 88, 118, 139, 152, v, 307, 366, 419);
+</p>
+<p style="text-align: justify">E-Abu Nu`aym al-Isfahani; in Hilyat al-awliya’ (Egypt: Matba`at al-­Sa`adah, 1351) iv, 23, v, 26;</p>
+<p style="text-align: justify">F-Fakhr al-Din al-Razi; in al-­Tafsir al-kabir (Dar Tiba`at al-Amirah) under the verse 5:67;</p>
+<p style="text-align: justify">G-Al-Khatib al-Baghdadi, in Ta’rikh Baghdad (Matba`at al-­Sa`adah, 1360), vii, 377, viii, 290, xii, 343, xiv, 236;</p>
+<p style="text-align: justify">H-Al-Nasa’i in Khasa’is (Matba`at al-­Taqaddum al-llmiyyah, Egypt, 1348), pp.4, 21, 22, 23, 25, 26, 40;</p>
+<p style="text-align: justify">I-Al-­Muhibb al-Tabari, in al-­Riyad al-­nadirah (Matba`at al­-Ittihad, Egypt, 1st ed.), ii, 169, 170, 172, 203 and Dhakha’ir al-uqba (Egypt 1356), 86;</p>
+<p style="text-align: justify">J-Ibn Hajar al-Asqalani in al-­Sawa’iq al-­muhriqah (al-­Matba`at al-­Maymaniyyah, Egypt; 1312), pp. 25, 26;</p>
+<p style="text-align: justify">K-`Ali al-Muttaqi al-Hindi in Kanz al-ummal (Hyderabad, 1312), i, 48, vi, 83, 153, 154, 390, 397, 398, 399, 403,405, 406, 407;<br/>
+L-Ibn Hajar al-Asqalani in al-lsabah (Calcutta, 1853 A.D.), i, part one, 57, 319; iii, part one, 29; iv, part one, 14, 16, 61, 143, 169, 182; vi, 223, vii, part one, 78, 156;</p>
+<p style="text-align: justify">M-Ibn al-Athir in Usd al-ghabah (al-­Matba`at al-­Wahbiyyah, Egypt, 1285), i, 308, 367, 368, ii, 307, 233, iii, 92, 93, 321, 374, iv, 28, v, 205, 276, 383;</p>
+<p style="text-align: justify">N-Ibn Qutaybah in al-Imamah wa al-­siyasah (Matba`at al-Futuh al-Adabiyyah, 1331), 93;</p>
+<p style="text-align: justify">O-Al-Tahawi in Mushkil al-athar (Hyderabad, 1333), ii, 307;</p>
+<p style="text-align: justify">P-Al-­Manawi in Fayd al-Qadir (Egypt, 1356), vi, 218, 358 and Kunuz al-­haqa’iq (Istanbul, 1285), 92;</p>
+<p style="text-align: justify">Q-Al-Haythami Majma` al-zawa’id (Egypt, 1352), vii, 17, ix 103, 104, 105, 106,107, 108, 119, 163, 164;</p>
+<p style="text-align: justify">R-`Ali ibn Sultan Muhammad al-Qari in Mirqat al-­mafatih (al-­Matba`at al-­Maymaniyyah, Egypt, 1309), v, 568.</p>
+<ul style="text-align: justify">
+<li><a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#fref_31e20e01_4" rel="noopener noreferrer" target="_blank"><strong>2</strong>.</a> Al-Bukhari in his Sahih (al-­Matba`at al-­Khayriyyah, Egypt, 1320) in “Kitab bad’ al-­khalq”, “Bab manaqib `Ali ibn Abi Talib” and “Bab ghazwat Tabuk,” in two places, records this tradition in which the Prophet (S) is reported to have said to `Ali (A):</li>
+</ul>
+<p style="text-align: right">أما ترضى أن تكون مني بمنزلة هارون من موسى؟</p>
+<p style="text-align: justify">Are you not pleased to have the position (manzilah) in relation to me as that Aaron had in relation to Moses?</p>
+<p style="text-align: justify">Among other traditionists who have recorded this tradition in their works are:</p>
+<p style="text-align: justify">A-Muslim in his Sahih (Matba`at Bulaq, 1290), “Kitab fada’il al-Sahabah,” through three chains;</p>
+<p style="text-align: justify">
+B-al-Tirmidhi, in his Sahih, ii, 301;</p>
+<p style="text-align: justify">
+C-Ibn Majah in his Sunan, p. 12;</p>
+<p style="text-align: justify">
+D-al-Hakim in Mustadrak, ii, 337;</p>
+<p style="text-align: justify">
+E-Imam Ahmad ibn Hanbal in Musnad, i, 29, 170, 173, 174, 175, 177, 179, 182, 184, 185; 230, iii, 338, vi, 369;</p>
+<p style="text-align: justify">
+F-al-Nasa’i in Khasa’is, 4, 14, 15, 16, 17, 19, 32;</p>
+<p style="text-align: justify">
+G-Ibn Sa`d in al-Tabaqat (Leiden 1322) iii, part one, 14, 15;</p>
+<p style="text-align: justify">
+H-Abu Nu`aym in Hilyat al-awliya’, vi, 345, vii, 194, 195, 196, viii, 307;</p>
+<p style="text-align: justify">
+I-al-Khatib in Ta’rikh Baghdad, i, 324, iii, 288, iv, 71, 204, 382, vii, 452, viii, 52, ix, 394, x, 43, xi, 432, xii, 323;</p>
+<p style="text-align: justify">
+J-al-Tabari in his Ta’rikh al-umam wa al-­muluk (Matba`at al-lstiqamah, Cairo, 1357), ii, 368;</p>
+<p style="text-align: justify">
+K-Ibn al-Athir, Usd al-ghabah, v, 8;</p>
+<p style="text-align: justify">
+L-al-Muttaqi al-Hindi, Kanz al-ummal, iii, 154, v, 40, vi, 154, 188, 395, 402, 404, 405, viii, 215;</p>
+<p style="text-align: justify">
+M-al-Haythami, Majma` al-zawa’id, ix, 109, 110, 111, 119;</p>
+<p style="text-align: justify">
+N-al-­Muhibb al-Tabari, in al-­Riyad al-­nadirah, i, 13, ii, 162, 163, 164, 175, 195, 203 and Dhakha’ir al-uqba, 120.</p>
+<ul style="text-align: justify">
+<li><a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#fref_fec0b555_5" rel="noopener noreferrer" target="_blank"><strong>3</strong>.</a> Al-Tirmidhi, in his Sahih, ii, 297, records this tradition of the Prophet (S):</li>
+</ul>
+<p style="text-align: right">إن عليا مني وأنا منه, وهو ولي كل مؤمن بعدي.</p>
+<p style="text-align: justify">Verily, `AIi and I are inseparable, and he is the master (wali) of every believer after me.</p>
+<p style="text-align: justify">Among other traditionists who have recorded it in their books are:</p>
+<p style="text-align: justify">A-Ahmad ibn Hanbal in his Musnad, iv, 437, v, 356;</p>
+<p style="text-align: justify">
+B-Abu Dawud al-­Tayalisi in his Musnad, iii, 111, xi, 360;</p>
+<p style="text-align: justify">
+C-al-Haythami, Majma` al-zawa’id, ix, 109, 127, 128, 199;</p>
+<p style="text-align: justify">
+D-al-Khatib al-Baghdadi, Ta’rikh Baghdad, iv, 339;</p>
+<p style="text-align: justify">
+E-al-­Muhibb al-Tabari, al-­Riyad al-­nadirah, ii, 203, 171;</p>
+<p style="text-align: justify">
+F-al-Muttaqi al-Hindi, Kanz al-ummal, vi, 154, 155, 396, 401;</p>
+<p style="text-align: justify">
+G-Ibn al-Athir in Usd al-ghabah, v, 94;</p>
+<p style="text-align: justify">
+H-Abu Nu`aym in Hilyat al-awliya’, vi, 294;</p>
+<p style="text-align: justify">
+I-al-Nasa’i, Khasa’is, 19, 23;</p>
+<p style="text-align: justify">as well as Ibn Abi Shaybah, al-Tabari, al-Tabarani, al-­Daylami, Ibn Mardawayh, Ibn al­Jawzi, al-­Rafi`i, and Ibn Hajar.</p>
+<ul style="text-align: justify">
+<li><a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#fref_a491d14c_6" rel="noopener noreferrer" target="_blank"><strong>4</strong>.</a> Al-Tirmidhi in his Sahih reports that once when the Prophet (S) sat down to eat a fowl that had been prepared for his dinner, he prayed to God:</li>
+</ul>
+<p style="text-align: right">اللهم إئتني بأحب خلقك إليك يأكل معي هذا الطير فجاء علي عليه السلام فأكل معه</p>
+<p style="text-align: justify">“My God, bring the most beloved of Your creatures, that he may eat this fowl with me.” Then `Ali (A) came and the Prophet ate with him.</p>
+<p style="text-align: justify">Among others who have recorded this tradition in their works are:</p>
+<p style="text-align: justify">A-al-Hakim in Mustadrak, iii, 130, 131;</p>
+<p style="text-align: justify">
+B-Abu Nu`aym in Hilyah, vi, 339;</p>
+<p style="text-align: justify">
+C-al-Khatib in Ta’rikh Baghdad, ii, 171;</p>
+<p style="text-align: justify">
+D-al-­Muhibb al-Tabari in al-­Riyad al-­nadirah, ii, 160, 161, and</p>
+<p style="text-align: justify">E-Dhakha’ir al-uqba, 61;</p>
+<p style="text-align: justify">
+F-al-Haythami in Majma` al-zawa’id, ix, 125, 126;</p>
+<p style="text-align: justify">
+G-al-Muttaqi in Kanz al-ummal, iv, 406;</p>
+<p style="text-align: justify">
+H-Ibn al-Athir in Usd al-ghabah, iv, 30.</p>
+<ul style="text-align: justify">
+<li><a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#fref_288a2665_7" rel="noopener noreferrer" target="_blank"><strong>5</strong>.</a> Al-Hakim records this tradition of the Prophet (S) in his Mustadrak, iii, 126, 127:</li>
+</ul>
+<p style="text-align: right">. أنا مدينة العلم وعلي بابها فمن أراد المدينة فليأت الباب</p>
+<p style="text-align: justify">I am the city of knowledge and `Ali is its gate; whoever intends to enter the city should come to its gate.</p>
+<p style="text-align: justify">Among others who have narrated or recorded it in their works are:</p>
+<p style="text-align: justify">A-al-Khatib in Ta’rikh Baghdad, ii, 348, 377; vii, 172; xi, 48, 49;</p>
+<p style="text-align: justify">
+B-al-­Muhibb al-Tabari in al-­Riyad al-­nadirah, ii, 193;</p>
+<p style="text-align: justify">
+C-al-Muttaqi in Kanz al-ummal, vi, 152, 156, 401;</p>
+<p style="text-align: justify">
+D-Ibn Hajar in al-­Sawa’iq al-­muhriqah, 73;</p>
+<p style="text-align: justify">
+E-Al-­Manawi in Kunuz al-­haqa’iq, 43 and Fayd al-Qadir, iii, 46;</p>
+<p style="text-align: justify">
+F-al-Haythami, Majma` al-zawa’id, ix, 114;</p>
+<p style="text-align: justify">
+G-Ibn al-Athir in Usd al-ghabah, iv, 22 and Tahdhib al-­Tahdhib (Hyderabad, 1325), vi, 152;</p>
+<p style="text-align: justify">as well as al-Uqayli, Ibn `Adi and al-Tabarani.</p>
+<ul style="text-align: justify">
+<li><a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#fref_464950c3_8" rel="noopener noreferrer" target="_blank"><strong>6</strong>.</a> The following is one of its versions:</li>
+</ul>
+<p style="text-align: right">من أراد ان ينظر إلى آدم في علمه وإلى نوح في تقواه وإلى ابراهيم في حلمه وإلى موسى في بطشه وإلى عيسى في عبادته فلينظر إلى علي بن أبي طالب.</p>
+<p style="text-align: justify">Whoever wishes to see Adam in his knowledge, Noah in his piety, Abraham in his forbearance, Moses in his strength, and Jesus in his worship and devotion should look at `Ali ibn Abi Talib.</p>
+<p style="text-align: justify">Among the narrators who have recorded similar traditions in their works are:</p>
+<p style="text-align: justify">A-Al-­Muhibb al-Tabari in al-­Riyad al-­nadirah, ii, 218, 208;</p>
+<p style="text-align: justify">
+B-al-Muttaqi in Kanz al-ummal, i, 226;</p>
+<p style="text-align: justify">
+C-Ibn Abi al-­Hadid, Sharh Nahj al-­balaghah (Egypt, ed. Muhammad Abu al-Fadl), ix, 168;</p>
+<p style="text-align: justify">
+D-Al-Qunduzi, Yanabi` al-mawaddah (Istanbul), p. 214, 312;</p>
+<p style="text-align: justify">
+E-Ibn `Asakir, Ta’rikh Dimashq, “tarjumat al-Imam `Ali ibn Abi Talib,” ii, 280;</p>
+<p style="text-align: justify">
+F-Fakhr al-Razi, Tafsir, ii, 700;</p>
+<p style="text-align: justify">
+G-Ibn al-Maghazili, Manaqib, 212;</p>
+<p style="text-align: justify">
+H-Ibn al-­Sabbagh al-Maliki, al-­Fusul al-­muhimmah, 107.</p>
+<ul style="text-align: justify">
+<li><a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#fref_a92fb201_9" rel="noopener noreferrer" target="_blank"><strong>7</strong>.</a> This is the following tradition:</li>
+</ul>
+<p style="text-align: right">من ناصب عليا الخلافة فهو كافر.</p>
+<p style="text-align: justify">Whoever contests `Ali in regard to the khilafah is an unbeliever.</p>
+<p style="text-align: justify">Among those who have narrated it in their works are:</p>
+<p style="text-align: justify">A-Ibn al-Maghazili in his Manaqib (Tehran), p.45, from Abu Dharr al-Ghifari, and `Allamah `Ayni Hyderabadi in Manaqib Sayyidina `Ali (A`lam Press, Charminar), p.52, from al-Khatib al-Khwarazmi and Ibn al-Maghazili.</p>
+<ul style="text-align: justify">
+<li><a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#fref_e593e008_10" rel="noopener noreferrer" target="_blank"><strong>8</strong>.</a> Al-­Muhibb al-Tabari narrates this tradition on the authority of Salman from the Prophet (S ) in al­Riyad al-­nadirah, ii, 163:</li>
+</ul>
+<p style="text-align: right">كنت أنا وعلي نورا بين يدي الله تعالى قبل ان يخلق آدم عليه السلام بأربعة عشر ألف عام فلما خلق الله آدم عليه السلام قسم ذلك النور جزئين فجزء أنا وجزء علي.</p>
+<p style="text-align: justify">Fourteen thousand years before Adam ­ upon whom be peace ­ was created, I and `Ali were a light in the presence of God. When God created Adam ­ upon whom be peace ­ He divided it into two parts. I am one of the parts and `Ali is the other part.</p>
+<p style="text-align: justify">Among others to have narrated this tradition are:</p>
+<p style="text-align: justify">A-Ahmad ibn Hanbal in al-Fada’il;</p>
+<p style="text-align: justify">
+B-Sibt ibn al-­Jawzi in Tadhkirat al-­khawass, 46;</p>
+<p style="text-align: justify">
+C-Abu Hatim Muhammad ibn Idris al-Razi in Zayn al-­fata fi tafsir Surat Hal ata, MS.;</p>
+<p style="text-align: justify">
+D-`Abd Allah ibn Ahmad ibn Hanbal in Zawa’id manaqib Amir al-­Mu’minin, MS.,</p>
+<p style="text-align: justify">also Ibn Mardawayh, Ibn `Abd al-Barr, al-Khatib al-Baghdadi, Ibn al-Maghazili, al-Asimi, Shiruyah al-­Daylami and others from `Ali (A), Salman, Abu Dharr, Anas ibn Malik, Jabir ibn `Abd Allah and other Companions. See the part of `Abaqat on this tradition, which discusses fifty­five different riwayahs narrated by leading and eminent Sunni and Shi`i traditionists and scholars.</p>
+<h4 style="text-align: justify"><strong>Among Shi`i scholars those who have narrated it are:</strong></h4>
+<p style="text-align: justify">al-­Kulayni in al-­Kafi, from Abu Ja`far al-thani (A) and al-Imam al-Sadiq (A);</p>
+<p style="text-align: justify">Muhammad ibn al-Abbas ibn Mahyar in <em>Ma nazala min al-Qur’an fi Ahlul Bayt,</em> cf., Ghayat al-­maram, 12;</p>
+<p style="text-align: justify">Furat ibn Ibrahim al-Kufi in his Tafsir from Ibn `Abbas;
+</p>
+<p style="text-align: justify">Al-­Saduq in al-­Khisal and ‘Ilal al-­Shara’i` from al-Imam al-­Rida (A),</p>
+<p style="text-align: justify">Mu’adh ibn Jabal and al-Imam al-Sadiq (A) and in Kamal al-Din from al-Imam `Ali ibn al-Husayn (A) and al-­Imam al-Sadiq (A);</p>
+<p style="text-align: justify">al-Sayyid Hashim al-­Bahrani in Ghayat al-­maram, bab 2, pp. 8­13;</p>
+<p style="text-align: justify">al-Shaykh al-­Mufid in al-Ikhtisas;</p>
+<p style="text-align: justify">al-Shaykh al-­Tusi in al-Amali, i, 186, 300­301, 311­312, 320 from al-Imam al-Hadi (A), al-Imam al-Sadiq (A), al-Imam al-Kazim and Anas ibn Malik from the Prophet (S);</p>
+<p style="text-align: justify">Qutb al-Din al-­Rawandi in al-­Khara’ij wa al-­jara’ih from Sa`dan;<br/>
+as well as al-Allamah al-­Hilli, Hasan ibn Muhammad al-­Daylami, Husayn ibn Hamdan al-Hadini, Muhammad ibn `Ali ibn Ahmad al-­Fasi, Sharaf al-Din ibn `Ali al-­Najafi and al­`Allamah al-­Majlisi in their works.</p>
+<ul style="text-align: justify">
+<li><a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#fref_1fef74c7_11" rel="noopener noreferrer" target="_blank"><strong>9</strong>.</a> Al-Bukhari mentions this tradition in his Sahih, “Kitab al-­jihad wa al-­siyar”:</li>
+</ul>
+<p style="text-align: right">عن سهل بن سعد قال: قال النبي صلى الله عليه وسلم يوم خيبر: لأاعطين الراية غدا رجلا يفتح على يديه يحب الله ورسوله ويحبه الله ورسوله يفتح الله على يديه،يحب الله ورسوله ويحبه الله ورسوله, فباتت الناس ليلتهم أيهم يعطي فغدوا كلهم يرجوه فقال: أين علي؟ فقيل يشتكي عينيه فبصق في عينيه ودعا له فبرى كأن لم يكن به وجع، فأعطاه…</p>
+<p style="text-align: justify">Sahl ibn Sa`d said: “The Prophet (S) said on the day of (the victory of) Khaybar: ‘Tomorrow I will give the standard to a man, by whose hand God shall conquer (Khaybar). He loves God and His Messenger, and God and His Messenger love him.’ The people passed the night wondering as to who will receive it and everyone was hopeful of getting it. (The next day) the Prophet (S) declared: ‘Where is `Ali?’ He was told: ‘He is suffering with an eye pain.’ (When `Ali came) the Prophet applied his saliva to his eyes and prayed for him. `Ali recovered as if he had no pain before. Then the Prophet (S) gave it (the standard) to him….</p>
+<p style="text-align: justify">Among others to have recorded this tradition in their books are:</p>
+<p style="text-align: justify">A-Muslim in his Sahih, “Kitab al-jihad wa al-­siyar” and “Kitab fada’il al-Sahabah”;</p>
+<p style="text-align: justify">B-al-Tirmidhi in his Sahih, i, 218;</p>
+<p style="text-align: justify">C-Ibn Majah in Sunan (Matba`at al-­Faruqi, Delhi) “bab fada’il ashab Rasul Allah (S)”;</p>
+<p style="text-align: justify">D-al-Hakim in Mustadrak, iii, 38, 437;<br/>
+E-Imam Ahmad ibn Hanbal in Musnad, i, 99, 133, 185, 320, iv, 51, v, 353;</p>
+<p style="text-align: justify">F-Abu Nu`aym in Hilyat al-awliya’, i, 26, 62;</p>
+<p style="text-align: justify">G-al-Nasa’i in Khasa’is, 4, 5, 7, 8, 32;</p>
+<p style="text-align: justify">H-al-Muttaqi in Kanz al-ummal, v, 283, 285, vi, 394, 395, 405;</p>
+<p style="text-align: justify">I-al-Haythami in Majma` al-zawa’id, vi, 150, 151, ix, 119, 123, 124;</p>
+<p style="text-align: justify">J-Ibn Hajar, Tahdhib al-­Tahdhib, vii, 337, 339;</p>
+<p style="text-align: justify">K-al-Muhibb al-Tabari, al-­Riyad al-nadirah, ii, 185, 187, 203;</p>
+<p style="text-align: justify">L-al-Tabari, Ta’rikh, ii, 300;</p>
+<p style="text-align: justify">M-Ibn Sa`d, al-Tabaqat, ii, part one, 80;<br/>
+N-Ibn `Abd al-Barr, al-Isti`ab (Hyderabad, 1336), ii, 450;</p>
+<p style="text-align: justify">O-al-Bayhaqi in Sunan, vi, 362.</p>
+<ul style="text-align: justify">
+<li><a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#fref_0cc08e5a_12" rel="noopener noreferrer" target="_blank"><strong>10</strong>.</a> Al-Tirmidhi has recorded this tradition of the Prophet (S) in his Sahih, ii, 298:</li>
+</ul>
+<p style="text-align: right">رحم الله عليّا, اللهم ادر الحق معه حيث دار.</p>
+<p style="text-align: justify">May God’s mercy be upon `Ali. My God, keep the haqq (truth, righteousness, justice) always with `Ali.</p>
+<p style="text-align: justify">Among others who have recorded it in their works are:</p>
+<p style="text-align: justify">A-al-Hakim in Mustadrak, iii, 119, 124;</p>
+<p style="text-align: justify">B-al-Khatib in Ta’rikh Baghdad, xiv, 321;</p>
+<p style="text-align: justify">C-al-Haythami in Majma` al-zawa’id, vii, 134, 235; 243; and</p>
+<p style="text-align: justify">D-al-Muttaqi in Kanz al-ummal, vi, 157.</p>
+<ul style="text-align: justify">
+<li><a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#fref_333451a6_13" rel="noopener noreferrer" target="_blank"><strong>11</strong>.</a> Al-Nasa’i in Khasa’is, 40, reports this tradition on the authority of Abu Sa`id al-Khudri:</li>
+</ul>
+<p style="text-align: right">عن أبي سعيد الخدري قال: كنا جلوسا ننتظر رسول الله صلى الله عليه وسلم فخرج إلينا قد انقطع شسع نعله  فرمى به إلى علي رضي الله عنه ، فقال : إن منكم رجلا يقاتل الناس على تأويل القرآن ، كما قاتلت  على تنزيله, قال أبو بكر: أنا؟ قال: لا, قال عمر: أنا؟ قال: لا, ولكن خا صف النعل.</p>
+<p style="text-align: justify">Abu Sa`id al-Khudri reports: “We sat waiting for the Messenger of Allah (S) when he came out to meet us. The strap of his sandal was broken and he tossed it to `Ali. Then he (S) said, ‘A man amongst you will fight the people over the ta’wil (interpretation) of the Qur’an in the same way as I have fought over its tanzil (revelation).’ Thereupon Abu Bakr said, ‘Is that I?’ The Prophet (S) said, ‘No.’ Then `Umar asked him, ‘Is that I?’ ‘No.’ said the Prophet (S). ‘It is the mender of the sandal (i.e. `Ali).'”</p>
+<p style="text-align: justify">Among others who have recorded this tradition in their works are:</p>
+<p style="text-align: justify">A-al-Hakim in Mustadrak, iii, 122;</p>
+<p style="text-align: justify">B-Ahmad ibn Hanbal in his Musnad, iii, 33, 82;</p>
+<p style="text-align: justify">C-Abu Nu`aym in Hilyat al-awliya’, i, 67;</p>
+<p style="text-align: justify">D-Ibn al-Athir in Usd al-ghabah, iii, 282, iv, 33;</p>
+<p style="text-align: justify">E-Ibn Hajar, al-lsabah, i, 22, iv, 152;</p>
+<p style="text-align: justify">F-Ibn `Abd al-Barr, al-lsti`ab, ii, 423;</p>
+<p style="text-align: justify">G-al-Haythami, Majma` al-zawa’id, v, 186;</p>
+<p style="text-align: justify">H-al-Muttaqi, Kanz al-ummal, vi, 155, 390, 391.</p>
+<ul style="text-align: justify">
+<li><a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#fref_bcf053a6_14" rel="noopener noreferrer" target="_blank"><strong>12</strong>.</a> Al-Hakim records this tradition of the Prophet (S) in his Mustadrak, ii, 343, iii, 150:</li>
+</ul>
+<p style="text-align: right">مثل أهل بيتي مثل</p>
+<p style="text-align: right">سفينة نوح من ركبها نجا ومن تخلف عنها غرق</p>
+<p style="text-align: justify">The parable of my Ahlul Bayt is that of the boat of Noah, whoever gets aboard it is saved and whoever stays away from it is drowned.</p>
+<p style="text-align: justify">Among the traditionists who have narrated it are:</p>
+<p style="text-align: justify">A-Abu Nu`aym in Hilyat al-awliya’, iv, 306;</p>
+<p style="text-align: justify">B-al-Khatib in Ta’rikh Baghdad, xii, 19;</p>
+<p style="text-align: justify">C-al-Suyuti in al-Durr al-manthur (al-Matba`at al-­Maymaniyyah, Egypt, 1314), under verse 2:58;</p>
+<p style="text-align: justify">D-al-Muttaqi in Kanz al-ummal, i, 250, vi, 216;</p>
+<p style="text-align: justify">E-al-Haythami in Majma` al-zawa’id, ix, 167, 168;</p>
+<p style="text-align: justify">F-al-Muhibb al-Tabari in Dhakha’ir al-uqba, 20;</p>
+<p style="text-align: justify">G-al-­Manawi in Kunuz al-­haqa’iq, 132.</p>
+<ul>
+<li style="text-align: justify"><a href="http://www.al-islam.org/hadith-al-thaqalayn-a-study-of-its-tawatur/abaqat-al-anwar#fref_8c180e56_15" rel="noopener noreferrer" target="_blank"><strong>13</strong>.</a> See al-Sayyid `Ali al-­Milani, “Al-Sayyid Hamid Husayn (r) wa Kitabuhu al­-Abaqat,” Turathuna, No. 4 (Rabi` 1406 H.) pp. 144­156.</li>
+</ul>
+									<hr class="major" />
+
+									<h2>Interdum sed dapibus</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Magna etiam veroeros</h2>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+									<p>Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Lorem aliquam bibendum</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+
+
       </div>
 
       <div class="back-bar">
-        <a href="← Back to English Page" class="btn btn-primary">All Languages</a>
-        <a href="../index.html" class="btn btn-secondary">        <h2>Two Main Divisions of ‘Abaqat al-Anwar</h2>
-        <p>Allamah Mir Hamid Hussain structured <em>‘Abaqat al-Anwar</em> into two overarching divisions:</p>
-        <ol>
-          <li><strong>Qur’anic Verses:</strong> Addressing verses establishing the Imamate of the Ahl al-Bayt (AS) — remained unpublished.</li>
-          <li><strong>Prophetic Traditions (Hadith):</strong> Organized into <strong>12 major parts</strong>, systematically proving both the <em>Isnad</em> (chains of transmission) and <em>Dilalah</em> (explicit meaning) from Sunni primary sources.</li>
-        </ol>
-
-        <h2>The 12 Hadith Parts of ‘Abaqat al-Anwar</h2>
-        <div class="table-scroll">
-          <table class="article-table">
-            <thead>
-              <tr>
-                <th>#</th>
-                <th>Hadith / Section</th>
-                <th>Publication Details</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td>1</td><td><strong>Hadith al-Ghadir</strong></td><td>3 volumes (1293–1294 AH; 1251, 609, and 399 pp.)</td></tr>
-              <tr><td>2</td><td><strong>Hadith al-Manzilah</strong></td><td>1295 AH (977 pp.)</td></tr>
-              <tr><td>3</td><td><strong>Hadith al-Wilayah</strong></td><td>1303 AH (585 pp.)</td></tr>
-              <tr><td>4</td><td><strong>Hadith al-Tayr</strong></td><td>1306 AH, 2 volumes (512 &amp; 224 pp.)</td></tr>
-              <tr><td>5</td><td><strong>Hadith Madinat al-‘Ilm</strong></td><td>1317 / 1327 AH (745 &amp; 600 pp.)</td></tr>
-              <tr><td>6</td><td><strong>Hadith al-Tashbih</strong></td><td>1301 AH (456 &amp; 248 pp.)</td></tr>
-              <tr><td>7</td><td><strong>Hadith al-Munasabah</strong></td><td>Unpublished manuscript</td></tr>
-              <tr><td>8</td><td><strong>Hadith al-Nur</strong></td><td>1303 AH (786 pp.)</td></tr>
-              <tr><td>9</td><td><strong>Hadith al-Rayah</strong></td><td>Unpublished manuscript</td></tr>
-              <tr><td>10</td><td><strong>Hadith <em>al-Haqqu ma‘a ‘Aliyyin</em></strong></td><td>Unpublished manuscript</td></tr>
-              <tr><td>11</td><td><strong>Hadith al-Muqatalah</strong></td><td>Unpublished manuscript</td></tr>
-              <tr><td>12</td><td><strong>Hadith al-Thaqalayn &amp; Hadith al-Safinah</strong></td><td>1314 / 1351 AH (664 &amp; 891 pp.)</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h2>Testimony of ‘Allamah Aqa Buzurg Tehrani</h2>
-        <p>‘Allamah Aqa Buzurg Tehrani praised <em>‘Abaqat al-Anwar</em> as an unmatched scholarly monument on the subject of Imamate from the beginning of Islam to the modern era, highlighting its exhaustive verification of Sunni sources, verbatim quotations, and analytical rigor. Later Iranian reprints preserved these monumental volumes for scholars worldwide.</p>
-
-        <h2>Author’s Research Methodology</h2>
-        <ul>
-          <li><strong>Exclusive Reliance on Sunni Sources:</strong> Every chain of narration and textual variant is cited directly from recognized Sunni Hadith collections, history books, and biographical dictionaries.</li>
-          <li><strong>Verification of Both <em>Isnad</em> and <em>Dilalah</em>:</strong> Each section first establishes the <em>Tawatur</em> and authenticity of the narrators, then refutes linguistic or contextual attempts to weaken the Hadith’s proof for Imamate.</li>
-          <li><strong>Precise Referencing:</strong> Extensive footnotes and bibliographical citations (including 13 core reference frameworks covering Arabic Hadith texts and classical Sunni/Shi‘i authorities) ensure complete scholarly transparency.</li>
-        </ul></a>
+        <a href="../en_index.html" class="btn btn-primary">← Back to English Page</a>
+        <a href="../index.html" class="btn btn-secondary">All Languages</a>
       </div>
     </article>
   </main>
@@ -321,8 +563,8 @@ https://alabaqat.com/5.html
   <footer class="footer">
     <p>
       <strong>ABAQAT AL-ANWAR — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
-      आधिकारिक स्रोत: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
-      संपर्क: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+      Official Resource: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      Contact: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
     </p>
   </footer>
 

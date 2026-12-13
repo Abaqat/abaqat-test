@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="English" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hadith Ghadeer — Tawatur & Refutation of Tuhfah Ithna Ashariyyah — Abaqat al-Anwar</title>
+  <title>HADITH GHADEER — Abaqat al-Anwar</title>
   <link rel="stylesheet" href="../style.css" />
   <style>
     .article-shell {
-      max-width: 900px;
+      max-width: 920px;
       margin: 0 auto;
     }
     .article-header {
@@ -47,113 +47,138 @@
     .article-source a:hover {
       text-decoration: underline;
     }
+    .article-body {
+      font-size: 0.98rem;
+      color: #334155;
+      line-height: 1.75;
+    }
+    .article-body h1,
     .article-body h2 {
       font-size: 1.28rem;
       font-weight: 800;
       color: #065f46;
-      margin: 28px 0 12px;
+      margin: 26px 0 12px;
       padding-bottom: 6px;
       border-bottom: 1px solid #e2e8f0;
+      line-height: 1.4;
     }
-    .article-body h3 {
+    .article-body h3,
+    .article-body h4 {
       font-size: 1.08rem;
       font-weight: 700;
       color: #0f172a;
       margin: 20px 0 10px;
+      line-height: 1.4;
     }
     .article-body p {
-      font-size: 0.98rem;
-      color: #334155;
       margin-bottom: 14px;
-      line-height: 1.75;
+      overflow-wrap: anywhere;
     }
     .article-body ul,
     .article-body ol {
       margin: 10px 0 18px 24px;
-      color: #334155;
     }
     .article-body li {
       margin-bottom: 8px;
       line-height: 1.7;
     }
-    .ar-quote {
-      direction: rtl;
-      text-align: right;
-      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
-      font-size: 1.15rem;
-      line-height: 1.9;
+    .article-body blockquote {
       background: #f8fafc;
-      border-right: 4px solid #0d9488;
-      padding: 14px 18px;
+      border-left: 4px solid #0d9488;
+      padding: 12px 16px;
       border-radius: 8px;
       margin: 14px 0;
-      color: #0f172a;
+      color: #1e293b;
     }
-    .callout-box {
-      background: #f0fdfa;
-      border: 1px solid #99f6e4;
-      border-left: 4px solid #0d9488;
-      border-radius: 10px;
-      padding: 16px 18px;
-      margin: 18px 0;
+    .article-body hr.major {
+      border: none;
+      border-top: 1px solid #e2e8f0;
+      margin: 24px 0;
     }
-    .callout-box h3 {
-      margin-top: 0;
+    .article-body a {
+      color: #047857;
+      font-weight: 600;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+    .article-body a:hover {
       color: #065f46;
     }
-    .eulogy-block {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-left: 4px solid #1d4ed8;
+    .article-body img {
+      max-width: 100%;
+      height: auto;
       border-radius: 10px;
-      padding: 18px 20px;
-      margin: 16px 0;
+      margin: 12px 0;
+      border: 1px solid #e2e8f0;
     }
-    .table-scroll {
+    .article-body .image.left {
+      float: left;
+      margin: 4px 20px 14px 0;
+      max-width: 240px;
+    }
+    .article-body .image.right {
+      float: right;
+      margin: 4px 0 14px 20px;
+      max-width: 240px;
+    }
+    .article-body::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    .table-scroll,
+    .table-wrap {
       width: 100%;
       overflow-x: auto;
       margin: 16px 0 22px;
       border: 1px solid #e2e8f0;
       border-radius: 10px;
     }
-    .article-table {
+    .article-body table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.92rem;
       text-align: left;
     }
-    .article-table th {
+    .article-body th {
       background: #ecfdf5;
       color: #065f46;
       font-weight: 700;
-      padding: 12px 14px;
+      padding: 11px 14px;
       border-bottom: 2px solid #a7f3d0;
     }
-    .article-table td {
+    .article-body td {
       padding: 11px 14px;
       border-bottom: 1px solid #e2e8f0;
       color: #334155;
       vertical-align: top;
+      overflow-wrap: anywhere;
     }
-    .article-table tr:last-child td {
+    .article-body tr:last-child td {
       border-bottom: none;
     }
-    .article-table tr:nth-child(even) td {
+    .article-body tr:nth-child(even) td {
       background: #f8fafc;
     }
-    .pdf-btn {
-      display: inline-block;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: #047857;
-      color: #ffffff;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .pdf-btn:hover {
-      background: #065f46;
+    /* Hindi & Arabic blocks from 10.html */
+    .abaqat-content { width: 100%; margin-bottom: 24px; overflow-wrap: anywhere; }
+    .abaqat-content .abaqat-title { font-size: 1.35rem; font-weight: 800; color: #0f172a; margin: 0 0 14px; line-height: 1.5; }
+    .abaqat-content .abaqat-heading { font-size: 1.2rem; font-weight: 800; color: #065f46; margin: 24px 0 12px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0; line-height: 1.5; }
+    .abaqat-content .abaqat-text { line-height: 1.85; margin: 0 0 14px; }
+    .abaqat-content .abaqat-label { margin: 14px 0 6px; line-height: 1.75; }
+    .abaqat-content .abaqat-arabic {
+      direction: rtl;
+      text-align: right;
+      unicode-bidi: plaintext;
+      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
+      font-size: 1.15rem;
+      line-height: 2.1;
+      background: #f8fafc;
+      border-right: 4px solid #0d9488;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 8px 0 16px;
+      color: #0f172a;
     }
     .img-card {
       border: 1px solid #e2e8f0;
@@ -168,6 +193,9 @@
       height: 230px;
       object-fit: cover;
       display: block;
+      margin: 0;
+      border: none;
+      border-radius: 0;
       background: #f8fafc;
     }
     .img-card-footer {
@@ -179,12 +207,7 @@
       border-top: 1px solid #e2e8f0;
     }
     .img-card-footer a {
-      color: #047857;
-      font-weight: 600;
       text-decoration: none;
-    }
-    .img-card-footer a:hover {
-      text-decoration: underline;
     }
     .back-bar {
       margin-top: 34px;
@@ -197,6 +220,14 @@
     .back-bar a {
       text-decoration: none;
     }
+    @media (max-width: 680px) {
+      .article-body .image.left,
+      .article-body .image.right {
+        float: none;
+        margin: 12px auto;
+        max-width: 100%;
+      }
+    }
   </style>
 </head>
 <body>
@@ -204,22 +235,13 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-title">अबक़ातुल अनवार</span>
+        <span class="brand-title">ABAQAT AL-ANWAR</span>
         <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
-        <span class="brand-badge">../en_index.html</span>
+        <span class="brand-badge">English</span>
       </a>
       <nav class="nav-links" aria-label="Navigation">
-        <a href="← Back to English Page" class="nav-home-tab">All Languages</a>
-        <a href="../index.html">        <h2>Confirmation of Tawatur via Jalal al-Din al-Suyuti</h2>
-        <p>In <em>‘Abaqat al-Anwar</em> (Vol. 1, pp. 203–205), Allamah Mir Hamid Hussain quotes the eminent Sunni scholar <strong>Jalal al-Din al-Suyuti</strong> from his works <em>Al-Azhar al-Mutanathira fi al-Akhbar al-Mutawatira</em> and its abridgement <em>Al-Fawa’id al-Mutakathira</em>, confirming the uninterrupted continuity (<em>Tawatur</em>) of the Prophetic tradition:</p>
-        <div class="ar-quote">«مَنْ كُنْتُ مَوْلَاهُ فَعَلِيٌّ مَوْلَاهُ»</div>
-        <p><em>“Of whomsoever I am Master (Mawla), ‘Ali is his Master (Mawla).”</em></p>
-
-        <h2>Refutation of Shah ‘Abd al-‘Aziz Dehlavi’s 81st Deception</h2>
-        <p>In <em>Tuhfah Ithna Ashariyyah</em> (p. 148), Shah ‘Abd al-‘Aziz Dehlavi attempted to cast doubt on the chains of Hadith Ghadeer by targeting the famed traditionist <strong>Ibn ‘Uqdah</strong>. In <em>‘Abaqat al-Anwar</em> (Vol. 1, pp. 52–53), Allamah Mir Hamid Hussain dismantles this objection with detailed historical and biographical evidence from Sunni Rijāl authorities, demonstrating that Ibn ‘Uqdah’s integrity and mastery of Hadith were widely acknowledged by Sunni scholars themselves.</p>
-
-        <h2>Faydh al-Qadeer — Sunni Narrators Across Centuries (2nd–13th AH)</h2>
-        <p>Sheikh ‘Abbas Qummi’s celebrated summary <em>Faydh al-Qadeer</em> (pp. 174–182) compiles the continuous chain of Sunni traditionists and historians who narrated or recorded Hadith Ghadeer century by century, from the <strong>2nd Hijri century through the 13th Hijri century</strong>, proving beyond doubt that the tradition remained universally transmitted across every generation of Islamic scholarship.</p></a>
+        <a href="../en_index.html" class="nav-home-tab">← Back to English Page</a>
+        <a href="../index.html">All Languages</a>
       </nav>
     </div>
   </header>
@@ -228,26 +250,244 @@
     <article class="article-shell">
       <header class="article-header">
         <span class="article-kicker">Hadith Studies</span>
-        <h1 class="article-title">Hadith Ghadeer — Tawatur & Refutation of Tuhfah Ithna Ashariyyah</h1>
-        <p class="article-source">स्रोत: <a href="en" target="_blank" rel="noopener noreferrer">en</a></p>
+        <h1 class="article-title">HADITH GHADEER</h1>
+        <p class="article-source">Original page: <a href="https://alabaqat.com/3.html" target="_blank" rel="noopener noreferrer">https://alabaqat.com/3.html</a></p>
       </header>
 
       <div class="article-body">
-https://alabaqat.com/3.html
+
+
+
+<p style="text-align: justify"><strong>Mir Hamid Hussain</strong><strong>  wrote that Jalal Al-Din Al-Suyuti</strong><strong>  (quoted by):</strong></p>
+<p style="text-align: justify"><strong>The well-learned scholar, Jalal Al-Din Al-Suyuti, has also confirmed the Tawatur of that sacred Hadeeth, as in his treatise, Al-Azhar Al-Mutanathira Fi Al-Akhbar Al-Mutawatira, which three copies of it are owned by me, and the introduction of it, he writes the following:</strong></p>
+<p style="text-align: justify">And so, I have compiled a book, and called it, Al-Fawa’id Al-Mutakathira Fi Al-Akhbar Al-Mutawatira, where I have recorded what have been narrated from ten companions or more, and made it comprehensive for each Hadeeth’s chains and its different wordings, so it became a thorough book, which has no alike, but the multitude of the chains recorded there, no one would be concerned to read it, unless he has a high interest and concern in the science of Hadeeth, and those folks are always few, so; I have decided to abridge its contents in that booklet so its benefit become wider, in that way, I mention the Hadeeth and name few of the companions who narrated it, followed by listing some of who recorded it of the prominent Imams, and it would be sufficient for knowledge seekers, and I called it, Al-Azhar Al-Mutanathira Fi Al-Ahadeeth Al-Mutawatira.</p>
+<p style="text-align: justify"><strong>There, he mentioned the Hadeeth of Al-Ghadeer among the Mutawatir Hadeeth, as he says, in the chapter of the Hadeeths of the virtues of his holiness, the Commander of the Faithful (a.s):</strong></p>
+<p style="text-align: justify">The Hadeeth of “Man Kuntu Mawla Fa Aliyyun Mawla”:</p>
+<p style="text-align: justify">– Al-Tirmidhi narrated it from Zayd bin Arqam, Ahmad bin Alee and Aboo Ayub al-Ansari.</p>
+<p style="text-align: justify">– Al-Bazzaz from Aboo Hurayra, Talha, Umara, ibn Abbas and Buraydah.</p>
+<p style="text-align: justify">– Al-Tabarani from ibn Umar, Malik bin Al-Huwayrith, Habshi bin Junadah, Hawshab, Sa’ad bin Abi Waqqas, Abi Sa’eed Al-Khudri and Anas.</p>
+<p style="text-align: justify">– Aboo Nu’aym from Khudayj Al-Ansari.</p>
+<p style="text-align: justify">– Ibn Asakir narrated it from Umar bin Abdul-Aziz, who said: Many (of the companions) informed that they have heard from the Messenger of Allah (saw) saying; Man Kuntu Mawla Fa Aliyyun Mawla.</p>
+<p style="text-align: justify">– Ibn Uqdah, recorded, in Kitab Al-Muwalat, that ibn Hubaysh said: Alee (a.s) asked: “Who are here from the companions of Muhammad?” So, twelve men, among whom are Qays bin Thabit, Habib bin Budayl bin Warqa, and they all testified that they have heard the Messenger of Allah (saw) saying, “Man Kuntu Mawla Fa Aliyyun Mawla.” He also recorded it as narrated by Ya’la bin Murrah, who said: When Alee (a.s) came to Kufa, he asked from people, who have heard the Messenger of Allah (saw) saying, “Man Kuntu Mawla Fa Aliyyun Mawla?” So, came to him ten and few more men, among them are Yazid or Zayd bin Sharhabeel Al-Ansari.</p>
+<p style="text-align: justify">The end of the words of Al-Suyuti.</p>
+<p style="text-align: justify"><strong>It is clear from the above statement that Al-Suyuti, absolutely, verily, surely and definitely believed that the Hadeeth is undoubtedly uttered by the Prophet (saw), and he, indeed, flamed the hearts of the leaders of denial and arrogance (denial of facts and arrogance to accept it) by the sparks of the Tawatur.</strong></p>
+<p style="text-align: justify"><strong>Source: Abaqat Al-Anwar. Vol. 1, Pg. # 203 – 205.</strong></p>
+<p style="text-align: justify"><strong></strong></p>
+<p style="text-align: justify"><strong></strong></p>
+<p style="text-align: justify"><strong></strong></p>
+<p style="text-align: justify"><strong></strong></p>
+<p style="text-align: justify"><strong>Shah Abdul-Aziz Dehlavi:</strong></p>
+<p style="text-align: justify">The 81st way of (Shi’as’ ways of) deception: It is that they narrate narrations which match with their beliefs from books of men who are mistakenly attributed to the Ahl us Sunnah, but in reality they are not, such as ibn Uqdah who was a Jaroudi (a sub-sect of Zaydism) Rafidhi.</p>
+<p style="text-align: justify"><strong>Source: Tohfa Ithna Ashari. Pg. # 148.</strong></p>
+<p style="text-align: justify"><strong>Response One</strong></p>
+<p style="text-align: justify">The reply to Dehlavi and his kinds of extremely prejudiced so-called ‘Sunni’ scholars is that, early Sunni scholars attest ibn Uqdah as a high-ranking Sunni scholar, and the accusation of being Zaydi only occurred by Dehlavi and the later generations of so-called Sunni scholars. Not to mention that Zaydis themselves do not consider ibn Uqdah as one of their scholars. The worst part of it, is that Dehlavi considered Shi’as using the words of ibn Uqda, as one of their ways of plotting and deception against the so-called ‘Ahl us Sunnah!” Whilst it is more worthy that Dehlavi’s denial of ibn Uqda being a Sunni scholar is infact one of his own ways of plotting and deception to escape from the truth.</p>
+<p style="text-align: justify">In the following quotations, we read statements by Sunni scholars who praised ibn Uqdah, and that they hold ibn Uqdah’s views and opinion in high esteem and so quote him in their books.</p>
+<p style="text-align: justify"><strong>Mir Hamid Hussain:</strong></p>
+<p style="text-align: justify"><strong>It is not a hidden fact that ibn Uqdah, according to them (so-called Sunnis) is one of the earliest trustworthy scholars of Hadeeth, and the greatest. And their investigating Imams and their chief leaders transmit his statements here and there in their books, as you have seen examples. Haven’t you heard that ibn Hajar Al-Asqalani in his book, Al-Isabah, used the narrations of ibn Uqdah as proofs to confirm some of the Sahaba being Sahaba, and those Sahaba being mentioned by ibn Uqdah’s book was sufficient for him to confirm them as Sahaba.</strong></p>
+<p style="text-align: justify"><strong>Source: Abaqat Al-Anwar. Vol. 1, Pg. # 52 – 53.</strong></p>
+<p style="text-align: justify"></p>
+<p style="text-align: justify"></p>
+<p style="text-align: justify"><strong>FAYZ-e-QADEER fi ma yata’allaq bi-hadith al-ghadir; </strong></p>
+<p style="text-align: justify"></p>
+<p style="text-align: justify"><strong>Shaikh Abbas Qummi (RA) has summarized Hadith Ghadeer of Abqat-ul Anwar in the Name Fayz Qadeer</strong></p>
+<p style="text-align: justify"><strong>Sheikh Abbas Qummi:</strong></p>
+<p style="text-align: justify">It should be known that those who narrated and recorded the Hadeeth of Al-Ghadeer are a huge number of the prominent Imams, the dignified scientists, the Shuyukh of Islam, the great investigators, the reliable Muhadditheen (i.e. scholars of Hadeeth), the trustworthy researchers, the skilled Huffadh (plural of Hafidh, i.e. a scholar who memorizes the Holy Qur’aan and/or Hadeeth by heart), the well-versed critics, the sources of graciousness and perfection, the investigators in the science of Hadeeth and Rijal, the protectors of the dignity of the sciences of Diraya and Usool, the senior leaders, the great and potent scholars, among whom are the following:</p>
+<p style="text-align: justify"><strong>People of the Second (Islamic/Hijri) century:</strong></p>
+<p style="text-align: justify">– Muhammad bin Is’haq</p>
+<p style="text-align: justify">– Mo’ammar bin Rashid, Aboo Urwa Al-Azdi.</p>
+<p style="text-align: justify">– Isra’eel bin Yunous Al-Subay’i, Aboo Yusuf Al-Koofi.</p>
+<p style="text-align: justify">– Shurayk bin Abdullah Al-Qadhi.</p>
+<p style="text-align: justify">– Muhammad bin Ja’far Al-Madani, better known as Ghandar.</p>
+<p style="text-align: justify">– Al-Wakee’ bin Al-Jarrah bin Mulayh Al-Rawasi.</p>
+<p style="text-align: justify">– Abdullah bin Numayr Al-Hamadani.</p>
+<p style="text-align: justify"><strong>People of the Third (Islamic/Hijri) century:</strong></p>
+<p style="text-align: justify">– Muhammad bin Abdullah, Aboo Ahmad Al-Zubayri, Al-Habbal.</p>
+<p style="text-align: justify">– Yahya bin Adam bin Sulayman Al-Umawi.</p>
+<p style="text-align: justify">– Muhammad bin Idrees Al-Shafi’i.</p>
+<p style="text-align: justify">– Aswad bin Amir, Shadhan Al-Shami.</p>
+<p style="text-align: justify">– Abdul-Razzaq bin Homam Al-Sana’ani</p>
+<p style="text-align: justify">– Hussain bin Muhammad Al-Marwazi.</p>
+<p style="text-align: justify">– Al-Fadhl bin Dukayn, Aboo Nu’aym Al-Koofi.</p>
+<p style="text-align: justify">– Affan bin Muslim Al-Saffar.</p>
+<p style="text-align: justify">– Sa’eed bin Mansoor Al-Khorasani.</p>
+<p style="text-align: justify">– Ibraheem bin Al-Hajjaj Al-Shami.</p>
+<p style="text-align: justify">– Alee bin Hakeem Al-Iwadi.</p>
+<p style="text-align: justify">– Alee bin Muhammad Al-Tanfasi.</p>
+<p style="text-align: justify">– Hadba bin Khalid Al-Basri</p>
+<p style="text-align: justify">– Abdullah bin Muhammad bin Abi Shayba Al-Absi.</p>
+<p style="text-align: justify">– Ubaydullah bin Umar Al-Qawareeri.</p>
+<p style="text-align: justify">– Is’haq bin Ibraheem Al-Handhali, better known as ibn Rahawayh.</p>
+<p style="text-align: justify">– Uthman bin Muhammad, Abul-Hassan bin Abi Shaybah.</p>
+<p style="text-align: justify">– Qutaybah bin Sa’eed Al-Balkhi.</p>
+<p style="text-align: justify">– Ahmad bin Muhammd bin Hanbal Al-Shaybani.</p>
+<p style="text-align: justify">– Haroon bin Abdullah, Aboo Moosa Al-Hammal.</p>
+<p style="text-align: justify">– Muhammad bin Bashar Al-Abdi.</p>
+<p style="text-align: justify">– Muhammad bin Al-Muthanna, Aboo Moosa Al-Anzi.</p>
+<p style="text-align: justify">– Al-Hassan bin Urfa Al-Abdi.</p>
+<p style="text-align: justify">– Muhammad bin Yahya Al-Dhuhli.</p>
+<p style="text-align: justify">– Hajjaj bin Yusuf Al-Sha’ir Al-Baghdadi.</p>
+<p style="text-align: justify">– Isma’eel bin Abdullah Isfahani, nicknamed as Samaweh.</p>
+<p style="text-align: justify">– Hassan bin Alee bin Affan Al-Amiri.</p>
+<p style="text-align: justify">– Muhammad bin Yazid bin Majah Al-Qazwini.</p>
+<p style="text-align: justify">– Ahmad bin Yahya Al-Baladhuri.</p>
+<p style="text-align: justify">– Abdullah bin Muslim Al-Dinawari, better known as ibn Qutaybah.</p>
+<p style="text-align: justify">– Muhammad bin Isa bin Sura Al-Tirmidhi.</p>
+<p style="text-align: justify">– Ahmad bin Amr Al-Shaybani, known as ibn Abi Asim.</p>
+<p style="text-align: justify">– Zakariya bin Yahya Al-Khayyat.</p>
+<p style="text-align: justify">– Abdullah bin Ahmad bin Muhammad bin Hanbal Al-Shaybani.</p>
+<p style="text-align: justify">– Alee bin Muhammad Al-Mosaysi.</p>
+<p style="text-align: justify">– Ibraheem bin Yunus Al-Baghdadi, nicknamed as Harami.</p>
+<p style="text-align: justify">– Ahmad bin Amr bin Abdul-Khaliq Al-Bazzar.</p>
+<p style="text-align: justify"><strong>People of the Fourth (Islamic/Hijri) century:</strong></p>
+<p style="text-align: justify">– Ahmad bin Shu’ayb Al-Nasa’i</p>
+<p style="text-align: justify">– Hassan bin Sufyan Al-Nasawi.</p>
+<p style="text-align: justify">– Ahmad bin Alee, Aboo Ya’la Al-Mosuli.</p>
+<p style="text-align: justify">– Muhammad bin Jareer Al-Tabari.</p>
+<p style="text-align: justify">– Abdullah bin Muhammad, Aboo Al-Qassim Al-Baghawi.</p>
+<p style="text-align: justify">– Muhammad bin Alee bin Al-Hussain bin Bashir, Aboo Abdullah Al-Zahid Al-Hakeem      Al-Tirmidhi.</p>
+<p style="text-align: justify">– Ahmad bin Salama Al-Tahawi.</p>
+<p style="text-align: justify">– Ahmad bin Muhammad bin Abd-Rabbeh, Aboo Amr Al-Qurtubi.</p>
+<p style="text-align: justify">– Husain bin Isma’il Al-Mahamili.</p>
+<p style="text-align: justify">– Ahmad bin Muhammad bin Sa’eed, Aboo Al-Abbas, better known as ibn Uqdah.</p>
+<p style="text-align: justify">– Yahya bin Abdullah Al-Ghabari.</p>
+<p style="text-align: justify">– Da’laj bin Ahmad Al-Sanjari.</p>
+<p style="text-align: justify">– Muhammad bin Abdullah Al-Bazzar Al-Shafi’i.</p>
+<p style="text-align: justify">– Muhammad bin Hayyan Al-Basti.</p>
+<p style="text-align: justify">– Sulayman bin Ahmad Al-Tabarani.</p>
+<p style="text-align: justify">– Ahmad bin Ja’far Al-Qutay’i.</p>
+<p style="text-align: justify">– Alee bin Umar Al-Darqutni.</p>
+<p style="text-align: justify">– Ubaydullah bin Abdullah, known as ibn Batta.</p>
+<p style="text-align: justify"><strong>People of the Fifth (Islamic/Hijri) century:</strong></p>
+<p style="text-align: justify"> – Muhammad bin Abdullah, Aboo Abdillah Al-Hakim.</p>
+<p style="text-align: justify">– Abdul-Malik bin Muhammad bin Ibraheem Al-Kharkooshi.</p>
+<p style="text-align: justify">– Ahmad bin Abdul-Rahman bin Ahmad Al-Farisi Al-Shirazi.</p>
+<p style="text-align: justify">– Ahmad bin Mousa bin Mardawayh Al-Ispahani.</p>
+<p style="text-align: justify">– Ahmad bin Muhammad bin Ya’qoub, Aboo Alee Meskawayh.</p>
+<p style="text-align: justify">– Ahmad bin Muhammad bin Ibraheem Al-Tha’labi.</p>
+<p style="text-align: justify">– Ahmad bin Abdullah, Aboo Nu’aym Al-Ispahani.</p>
+<p style="text-align: justify">– Isma’il bin Alee bin Al-Hussain bin Zanjawayh Al-Razi, known as ibn al-Samman.</p>
+<p style="text-align: justify">– Ahmad bin Al-Hussain bin Alee Al-Bayhaqi.</p>
+<p style="text-align: justify">– Yusuf bin Abdullah, better known as ibn Abd Al-Barr, Al-Namri Al-Qurtubi.</p>
+<p style="text-align: justify">– Ahmad bin Alee, known as al-Khateeb Al-Baghdadi.</p>
+<p style="text-align: justify">– Alee bin Ahmad, Aboo Al-Hassan Al-Wahidi.</p>
+<p style="text-align: justify">– Mas’oud bin Nasir Al-Sijistani.</p>
+<p style="text-align: justify">– Alee bin Muhammad Al-Jilabi, known as ibn Al-Maghazili.</p>
+<p style="text-align: justify">– Ubaydullah bin Abdullah, Aboo Al-Qassim Al-Hasakani.</p>
+<p style="text-align: justify">– Alee bin Al-Hassan bin Al-Hussain Al-Khal’i.</p>
+<p style="text-align: justify"><strong>People of the Sixth (Islamic/Hijri) century</strong></p>
+<p style="text-align: justify"> – Muhammad bin Muhammad, Aboo Hamid Al-Ghazali.</p>
+<p style="text-align: justify">– Al-Hussain bin Mas’oud Al-Baghawi.</p>
+<p style="text-align: justify">– Razeen bin Mu’awiyah Al-Abdari.</p>
+<p style="text-align: justify">– Ahmad bin Muhammad Al-Asimi.</p>
+<p style="text-align: justify">– Mahmood bin Umar Al-Zamakhshari.</p>
+<p style="text-align: justify">– Muhammad bin Alee bin Ibraheem, Aboo Al-Fath Al-Natanzi.</p>
+<p style="text-align: justify">– Muwaffaq bin Ahmad, Aboo Al-Mow’ayyad, better known as Akhtab Kharazim.</p>
+<p style="text-align: justify">– Umar bin Muhammad bin Khidr Al-Ardabili, known as Al-Mullah.</p>
+<p style="text-align: justify">– Alee bin Al-Hassan bin Hibatullah, better known as ibn Asakir Al-Dimashqi.</p>
+<p style="text-align: justify">– Muhammad bin Umar bin Ahmad bin Aboo Moosa Al-Madini Al-Ispahani.</p>
+<p style="text-align: justify">– Fadhlullah bin Abi Sa’eed, Al-Hassan bin Al-Hassan Al-Toorbeshti.</p>
+<p style="text-align: justify">– As’ad bin Mahmood bin Khalaf, Aboo Al-Fath Al-Ijli.</p>
+<p style="text-align: justify"><strong>People of the Seventh (Islamic/Hijri) century:</strong></p>
+<p style="text-align: justify">– Muhammad bin Umar Al-Razi.</p>
+<p style="text-align: justify">– Mubarak bin Muhammad bin Muhammad, Aboo Al-Sa’adat, better known as ibn Al-Athir.</p>
+<p style="text-align: justify">– Alee bin Muhammad bin Muhammad bin Abd al-Karim Al-Jazari, Aboo Al-Hassan, (also) known as ibn Al-Athir.</p>
+<p style="text-align: justify">– Muhammad bin Abd Al-Wahid Al-Maqdisi Al-Hanbali.</p>
+<p style="text-align: justify">– Muhammad bin Talha Al-Nusaybi.</p>
+<p style="text-align: justify">– Yusuf bin Muhammad, Aboo Al-Hajjaj Al-Balawi, known as ibn Al-Shaykh.</p>
+<p style="text-align: justify">– Yusuf bin Kazghali, the grandson of ibn Al-Jawzi.</p>
+<p style="text-align: justify">– Muhammad bin Yusuf Al-Ganji Al-Shafi’i.</p>
+<p style="text-align: justify">– Abdul-Razzaq bin Rizqullah Al-Ras’ani.</p>
+<p style="text-align: justify">– Yahya bin Sharaf Al-Nawawi.</p>
+<p style="text-align: justify">– Ahmad bin Abdullah, Muhib Al-Din, Al-Tabari Al-Makki.</p>
+<p style="text-align: justify">– Ibraheem bin Abdullah Al-Wisabi Al-Yamani Al-Shafi’i.</p>
+<p style="text-align: justify"><strong>People of the Eighth (Islamic/Hijri) century:</strong></p>
+<p style="text-align: justify">– Ibraheem bin Muhammad Al-Hamawayni.</p>
+<p style="text-align: justify">– Ahmad bin Muhammad bin Ahmad, Ala’ Al-Dawla Al-Simnani.</p>
+<p style="text-align: justify">– Yusuf bin Abdul-Rahman Al-Mazzi.</p>
+<p style="text-align: justify">– Hassan bin Hussain, Nidham Al-Din Al-A’araj Al-Nishapuri.</p>
+<p style="text-align: justify">– Muhammad bin Abdullah, Wali Al-Din Al-Khatib.</p>
+<p style="text-align: justify">– Umar bin Mudhaffar bin Umar, Aboo Hafs Al-Ma’ari Al-Halabi, famously known as ibn Al-Wardi.</p>
+<p style="text-align: justify">– Ahmad bin Abd al-Qadir bin Maktoom, Taj Al-Din Al-Qaysi Al-Nahwi.</p>
+<p style="text-align: justify">– Muhammad bin Yusuf Al-Zarandi.</p>
+<p style="text-align: justify">– Muhammad bin Mas’oud Al-Kazeruni.</p>
+<p style="text-align: justify">– Abdullah bin As’ad bin Alee Al-Yamani Al-Yafi’i.</p>
+<p style="text-align: justify">– Isma’il bin Umar Al-Dimashqi, better known as ibn Kathir.</p>
+<p style="text-align: justify">– Umar bin Al-Hassan, Aboo Hafs Al-Maraghi.</p>
+<p style="text-align: justify">– Alee bin Shihab Al-Din Al-Hamadani.</p>
+<p style="text-align: justify">– Muhammad bin Abdullah bin Ahmad Al-Maqdisi.</p>
+<p style="text-align: justify">– Muhammad bin Ahmad Al-Farghani</p>
+<p style="text-align: justify"><strong>People of the Ninth (Islamic/Hijri) century:</strong></p>
+<p style="text-align: justify">– Muhammad bin Muhammad, known as Khajeh Parsa.</p>
+<p style="text-align: justify">– Muhmmad bin Muhammad, Shams Al-Din Al-Jazari.</p>
+<p style="text-align: justify">– Ahmad bin Alee bin Abd Al-Qadir Al-Maqrizi.</p>
+<p style="text-align: justify">– Shihab Al-Din bin Shams Al-Din Al-Dawlat Abadi.</p>
+<p style="text-align: justify">– Ahmad bin Alee bin Muhammad, known as ibn Hajar Al-Asqalani.</p>
+<p style="text-align: justify">– Alee bin Muhammad bin Ahmad, known as ibn Al-Sabbagh Al-Maliki Al-Makki.</p>
+<p style="text-align: justify">– Mahmood bin Ahmad Al-Ayni Al-Hanafi.</p>
+<p style="text-align: justify">– Hussain bin Mo’een Al-Din Al-Yazdi Al-Maybadhi.</p>
+<p style="text-align: justify">– Abdullah bin Abdul-Rahman, famously known as Asil Al-Din Al-Muhaddith.</p>
+<p style="text-align: justify">– Fadhlullah bin Roozbehan bin Fadhlullah Al-Khonji Al-Shirazi.</p>
+<p style="text-align: justify"> <strong>People of the Tenth (Islamic/Hijri) century:</strong></p>
+<p style="text-align: justify">– Alee bin Abdullah, Nur Al-Din Al-Samhoodi.</p>
+<p style="text-align: justify">– Abdul-Rahman bin Abi Bakr, Jalal Al-Din Al-Suyuti.</p>
+<p style="text-align: justify">– Ata’ Allah bin Fadhlullah Al-Shirazi, known as Jamal Al-Din Al-Muhaddith.</p>
+<p style="text-align: justify">– Abdul-Wahab in Muhammad, Rafi’ Al-Din Ahmad.</p>
+<p style="text-align: justify">– Ahmad bin Muhammad bin Alee bin Hajar Al-Haythami Al-Makki.</p>
+<p style="text-align: justify">– Alee bin Hussam Al-Din Al-Muttaqi.</p>
+<p style="text-align: justify">– Muhammad Tahir Al-Fattuni.</p>
+<p style="text-align: justify">– Mirza Makhdoom bin Abd Al-Baqi.</p>
+<p style="text-align: justify"><strong>People of the Eleventh (Islamic/Hijri) century:</strong></p>
+<p style="text-align: justify">– Alee bin Sultan Muhammad Al-Harawi, known as Al-Qari.</p>
+<p style="text-align: justify">– Muhammad bin Abd Al-Ra’oof bin Taj Al-Arifin Al-Manawi.</p>
+<p style="text-align: justify">– Sheikh bin Abdullah Al-Aydaroos Al-Yamani.</p>
+<p style="text-align: justify">– Mahmood bin Muhammad bin Alee Al-Shaykhani Al-Qadiri Al-Madani.</p>
+<p style="text-align: justify">– Alee bin Ibraheem bin Ahmad bin Alee, Nur Al-Din Al-Halabi.</p>
+<p style="text-align: justify">– Ahmad bin Al-Fadhl bin Muhammad, Bakathir Al-Makki.</p>
+<p style="text-align: justify">– Abd Al-Haqq bin Sayf Al-Din Al-Bukhari Al-Dehlavi.</p>
+<p style="text-align: justify">– Muhammad bin Muhammad Al-Misri.</p>
+<p style="text-align: justify">– Muhammad bin Safi Al-Din, Ja’far, called as Mahboob-e Alam.</p>
+<p style="text-align: justify">– Salih bin Mahdi Al-Muqbili.</p>
+<p style="text-align: justify"><strong>People of the Twelfth (Islamic/Hijri) century:</strong></p>
+<p style="text-align: justify">– Muhammad bin Abd Al-Rasool Al-Barzanji Al-Madani.</p>
+<p style="text-align: justify">– Husam Al-Din bin Muhamma Bayazid Al-Saharnpuri.</p>
+<p style="text-align: justify">– Mirza Muhammad bin Mu’tamid Khan Al-Badakhshani.</p>
+<p style="text-align: justify">– Muhammad Sadr Aalam, the author of Ma’arij Al-Ula.</p>
+<p style="text-align: justify">– Waliullah Ahmad bin Abd Al-Rahim Al-Dehlavi.</p>
+<p style="text-align: justify">– Muhammad bin Isma’il bin Salah Al-Amir Al-Yamani Al-Sana’ani.</p>
+<p style="text-align: justify">– Muhammad bin Alee Al-Sabban.</p>
+<p style="text-align: justify">– Ibraheem bin Mor’i bin Atiyyah Al-Shabarkhiti Al-Maliki.</p>
+<p style="text-align: justify">– Ahmad bin Abd Al-Qadir Al-Ijli.</p>
+<p style="text-align: justify"><strong> People of the Thirteenth (Islamic/Hijri) century:</strong></p>
+<p style="text-align: justify">– Rashid Al-Din Khan Al-Dehlavi.</p>
+<p style="text-align: justify">– Al-Moulawi Muhammad Mobin Al-Lucknawi.</p>
+<p style="text-align: justify">– Muhammad Salim Al-Bukhari Al-Dehlavi.</p>
+<p style="text-align: justify">– Al-Moulawi Waliullah Al-Lucknawi.</p>
+<p style="text-align: justify">– Al-Moulawi Haydar Alee Al-Faydhabadi.</p>
+<p style="text-align: justify"><strong>Source: Faydh Al-Qadeer. Pg. # 174 – 182.</strong></p>
+									<hr class="major" />
+
+									<h2>Interdum sed dapibus</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Magna etiam veroeros</h2>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+									<p>Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Lorem aliquam bibendum</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+
+
       </div>
 
       <div class="back-bar">
-        <a href="← Back to English Page" class="btn btn-primary">All Languages</a>
-        <a href="../index.html" class="btn btn-secondary">        <h2>Confirmation of Tawatur via Jalal al-Din al-Suyuti</h2>
-        <p>In <em>‘Abaqat al-Anwar</em> (Vol. 1, pp. 203–205), Allamah Mir Hamid Hussain quotes the eminent Sunni scholar <strong>Jalal al-Din al-Suyuti</strong> from his works <em>Al-Azhar al-Mutanathira fi al-Akhbar al-Mutawatira</em> and its abridgement <em>Al-Fawa’id al-Mutakathira</em>, confirming the uninterrupted continuity (<em>Tawatur</em>) of the Prophetic tradition:</p>
-        <div class="ar-quote">«مَنْ كُنْتُ مَوْلَاهُ فَعَلِيٌّ مَوْلَاهُ»</div>
-        <p><em>“Of whomsoever I am Master (Mawla), ‘Ali is his Master (Mawla).”</em></p>
-
-        <h2>Refutation of Shah ‘Abd al-‘Aziz Dehlavi’s 81st Deception</h2>
-        <p>In <em>Tuhfah Ithna Ashariyyah</em> (p. 148), Shah ‘Abd al-‘Aziz Dehlavi attempted to cast doubt on the chains of Hadith Ghadeer by targeting the famed traditionist <strong>Ibn ‘Uqdah</strong>. In <em>‘Abaqat al-Anwar</em> (Vol. 1, pp. 52–53), Allamah Mir Hamid Hussain dismantles this objection with detailed historical and biographical evidence from Sunni Rijāl authorities, demonstrating that Ibn ‘Uqdah’s integrity and mastery of Hadith were widely acknowledged by Sunni scholars themselves.</p>
-
-        <h2>Faydh al-Qadeer — Sunni Narrators Across Centuries (2nd–13th AH)</h2>
-        <p>Sheikh ‘Abbas Qummi’s celebrated summary <em>Faydh al-Qadeer</em> (pp. 174–182) compiles the continuous chain of Sunni traditionists and historians who narrated or recorded Hadith Ghadeer century by century, from the <strong>2nd Hijri century through the 13th Hijri century</strong>, proving beyond doubt that the tradition remained universally transmitted across every generation of Islamic scholarship.</p></a>
+        <a href="../en_index.html" class="btn btn-primary">← Back to English Page</a>
+        <a href="../index.html" class="btn btn-secondary">All Languages</a>
       </div>
     </article>
   </main>
@@ -255,8 +495,8 @@ https://alabaqat.com/3.html
   <footer class="footer">
     <p>
       <strong>ABAQAT AL-ANWAR — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
-      आधिकारिक स्रोत: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
-      संपर्क: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+      Official Resource: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      Contact: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
     </p>
   </footer>
 

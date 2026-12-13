@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="English" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Eulogies by Contemporary & Classical Scholars — Abaqat al-Anwar</title>
+  <title>Eulogies — Abaqat al-Anwar</title>
   <link rel="stylesheet" href="../style.css" />
   <style>
     .article-shell {
-      max-width: 900px;
+      max-width: 920px;
       margin: 0 auto;
     }
     .article-header {
@@ -47,113 +47,138 @@
     .article-source a:hover {
       text-decoration: underline;
     }
+    .article-body {
+      font-size: 0.98rem;
+      color: #334155;
+      line-height: 1.75;
+    }
+    .article-body h1,
     .article-body h2 {
       font-size: 1.28rem;
       font-weight: 800;
       color: #065f46;
-      margin: 28px 0 12px;
+      margin: 26px 0 12px;
       padding-bottom: 6px;
       border-bottom: 1px solid #e2e8f0;
+      line-height: 1.4;
     }
-    .article-body h3 {
+    .article-body h3,
+    .article-body h4 {
       font-size: 1.08rem;
       font-weight: 700;
       color: #0f172a;
       margin: 20px 0 10px;
+      line-height: 1.4;
     }
     .article-body p {
-      font-size: 0.98rem;
-      color: #334155;
       margin-bottom: 14px;
-      line-height: 1.75;
+      overflow-wrap: anywhere;
     }
     .article-body ul,
     .article-body ol {
       margin: 10px 0 18px 24px;
-      color: #334155;
     }
     .article-body li {
       margin-bottom: 8px;
       line-height: 1.7;
     }
-    .ar-quote {
-      direction: rtl;
-      text-align: right;
-      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
-      font-size: 1.15rem;
-      line-height: 1.9;
+    .article-body blockquote {
       background: #f8fafc;
-      border-right: 4px solid #0d9488;
-      padding: 14px 18px;
+      border-left: 4px solid #0d9488;
+      padding: 12px 16px;
       border-radius: 8px;
       margin: 14px 0;
-      color: #0f172a;
+      color: #1e293b;
     }
-    .callout-box {
-      background: #f0fdfa;
-      border: 1px solid #99f6e4;
-      border-left: 4px solid #0d9488;
-      border-radius: 10px;
-      padding: 16px 18px;
-      margin: 18px 0;
+    .article-body hr.major {
+      border: none;
+      border-top: 1px solid #e2e8f0;
+      margin: 24px 0;
     }
-    .callout-box h3 {
-      margin-top: 0;
+    .article-body a {
+      color: #047857;
+      font-weight: 600;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+    .article-body a:hover {
       color: #065f46;
     }
-    .eulogy-block {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-left: 4px solid #1d4ed8;
+    .article-body img {
+      max-width: 100%;
+      height: auto;
       border-radius: 10px;
-      padding: 18px 20px;
-      margin: 16px 0;
+      margin: 12px 0;
+      border: 1px solid #e2e8f0;
     }
-    .table-scroll {
+    .article-body .image.left {
+      float: left;
+      margin: 4px 20px 14px 0;
+      max-width: 240px;
+    }
+    .article-body .image.right {
+      float: right;
+      margin: 4px 0 14px 20px;
+      max-width: 240px;
+    }
+    .article-body::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    .table-scroll,
+    .table-wrap {
       width: 100%;
       overflow-x: auto;
       margin: 16px 0 22px;
       border: 1px solid #e2e8f0;
       border-radius: 10px;
     }
-    .article-table {
+    .article-body table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.92rem;
       text-align: left;
     }
-    .article-table th {
+    .article-body th {
       background: #ecfdf5;
       color: #065f46;
       font-weight: 700;
-      padding: 12px 14px;
+      padding: 11px 14px;
       border-bottom: 2px solid #a7f3d0;
     }
-    .article-table td {
+    .article-body td {
       padding: 11px 14px;
       border-bottom: 1px solid #e2e8f0;
       color: #334155;
       vertical-align: top;
+      overflow-wrap: anywhere;
     }
-    .article-table tr:last-child td {
+    .article-body tr:last-child td {
       border-bottom: none;
     }
-    .article-table tr:nth-child(even) td {
+    .article-body tr:nth-child(even) td {
       background: #f8fafc;
     }
-    .pdf-btn {
-      display: inline-block;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: #047857;
-      color: #ffffff;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .pdf-btn:hover {
-      background: #065f46;
+    /* Hindi & Arabic blocks from 10.html */
+    .abaqat-content { width: 100%; margin-bottom: 24px; overflow-wrap: anywhere; }
+    .abaqat-content .abaqat-title { font-size: 1.35rem; font-weight: 800; color: #0f172a; margin: 0 0 14px; line-height: 1.5; }
+    .abaqat-content .abaqat-heading { font-size: 1.2rem; font-weight: 800; color: #065f46; margin: 24px 0 12px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0; line-height: 1.5; }
+    .abaqat-content .abaqat-text { line-height: 1.85; margin: 0 0 14px; }
+    .abaqat-content .abaqat-label { margin: 14px 0 6px; line-height: 1.75; }
+    .abaqat-content .abaqat-arabic {
+      direction: rtl;
+      text-align: right;
+      unicode-bidi: plaintext;
+      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
+      font-size: 1.15rem;
+      line-height: 2.1;
+      background: #f8fafc;
+      border-right: 4px solid #0d9488;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 8px 0 16px;
+      color: #0f172a;
     }
     .img-card {
       border: 1px solid #e2e8f0;
@@ -168,6 +193,9 @@
       height: 230px;
       object-fit: cover;
       display: block;
+      margin: 0;
+      border: none;
+      border-radius: 0;
       background: #f8fafc;
     }
     .img-card-footer {
@@ -179,12 +207,7 @@
       border-top: 1px solid #e2e8f0;
     }
     .img-card-footer a {
-      color: #047857;
-      font-weight: 600;
       text-decoration: none;
-    }
-    .img-card-footer a:hover {
-      text-decoration: underline;
     }
     .back-bar {
       margin-top: 34px;
@@ -197,6 +220,14 @@
     .back-bar a {
       text-decoration: none;
     }
+    @media (max-width: 680px) {
+      .article-body .image.left,
+      .article-body .image.right {
+        float: none;
+        margin: 12px auto;
+        max-width: 100%;
+      }
+    }
   </style>
 </head>
 <body>
@@ -204,22 +235,13 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-title">अबक़ातुल अनवार</span>
+        <span class="brand-title">ABAQAT AL-ANWAR</span>
         <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
-        <span class="brand-badge">../en_index.html</span>
+        <span class="brand-badge">English</span>
       </a>
       <nav class="nav-links" aria-label="Navigation">
-        <a href="← Back to English Page" class="nav-home-tab">All Languages</a>
-        <a href="../index.html">        <div class="eulogy-block">
-          <h3>Ayatullah al-Uzma Nasir Makarim Shirazi</h3>
-          <p>Delivered at Qum Hawzah ‘Ilmiyyah in Muharram 1422 AH, Ayatullah Nasir Makarim Shirazi praised <em>‘Abaqat al-Anwar</em> as an extraordinary achievement in Islamic scholarship. He specifically commended <strong>Ayatullah Sayyid ‘Ali al-Milani’s</strong> 19-volume Arabic work <em>Nafahat al-Azhar fi Khulasat ‘Abaqat al-Anwar</em> as well as <strong>Hujjat al-Islam Shuja‘at Hindi’s</strong> Urdu translation, which brought Allamah Mir Hamid Hussain’s proofs to new generations of readers.</p>
-        </div>
-
-        <div class="eulogy-block">
-          <h3>Allamah Sayyid Saeed Akhtar Rizvi (RA)</h3>
-          <p>Founder of the Bilal Muslim Mission of Tanzania, Allamah Sayyid Saeed Akhtar Rizvi documented how Shi‘i scholars systematically refuted every single one of the <strong>12 chapters</strong> of Shah ‘Abd al-‘Aziz Dehlavi’s <em>Tuhfah Ithna Ashariyyah</em>, with Allamah Mir Hamid Hussain’s <em>‘Abaqat al-Anwar</em> standing as the crowning refutation of the critical seventh chapter on Imamate.</p>
-          <p>He also noted <strong>Mirza Muhammad Hadi Ruswa’s</strong> monumental 15-volume Urdu work <em>Tuhfah Sunnah</em> among the broader scholarly responses to <em>Tuhfah Ithna Ashariyyah</em>.</p>
-        </div></a>
+        <a href="../en_index.html" class="nav-home-tab">← Back to English Page</a>
+        <a href="../index.html">All Languages</a>
       </nav>
     </div>
   </header>
@@ -228,26 +250,89 @@
     <article class="article-shell">
       <header class="article-header">
         <span class="article-kicker">Scholarly Tributes</span>
-        <h1 class="article-title">Eulogies by Contemporary & Classical Scholars</h1>
-        <p class="article-source">स्रोत: <a href="en" target="_blank" rel="noopener noreferrer">en</a></p>
+        <h1 class="article-title">Eulogies</h1>
+        <p class="article-source">Original page: <a href="https://alabaqat.com/6.html" target="_blank" rel="noopener noreferrer">https://alabaqat.com/6.html</a></p>
       </header>
 
       <div class="article-body">
-https://alabaqat.com/6.html
+
+
+
+<p>The Eulogy by Great Marja and Interpreter of Quran Hazrat Ayatullah Al Uzma “Nasir Makarim Shirazi “(May Allah increase his life span)</p>
+<p>The great researcher and scholar “Late Mir Hamid Hussain Hindi” was a noble and a great propagator and Mujahid of spreading the Knowledge of Ahlul Bayt (AS) of his time. In his blessed life of 60 years he has left behind, in relation with Ahlul Bayt (AS) a great sign of himself.</p>
+<p>Abqat ul Anwar his one of his great knowledgeable work. It is such a comprehensive book written on the topic of Wilayat from different Islamic sources especially from Ahle Sunnat‘s famous and well known sources that before and after him  there is no one who has written such a comprehensive and vast book on the topic of Wilayat. He was an extremely hard working a Scholar and researcher. He was constantly day and night involved in writing. He wrote so excessively that his right hand fingers gave up, he continued writing with his left hand till the end of his life. His knowledge was vast, memory strong and methodology of research unique. The great libraries of India were well within his reach and he took complete advantage of this bounty of Allah and took the responsibility of writing ABAQAT .He completed his work in 10 volumes. When this great work of him was published and reached Najaf, the great scholars of the time like Mirza Shirazi and Shaikh Zainul Abedeen Mazandarani and other great scholars of the time wrote absolute important Eulogy on his work and praised his work. To the effect that likes of great religious scholars like Shaikh Abbas Hindi sherwani wrote a special book in the name of  Sawateh anwar fi taqrezzat Abaqat Anwar .In these books it is mentioned that within a year of publication of this blessed  book   a number of people accepted Maktab-e-Ahlul Bayt.</p>
+<p>Due to the vastness and comprehensive of this book it was not possible for all the levels of the people to derive benefit from this book, therefore Some of the researcher were of the opinion that the summary of this great book must be published in this regard the name of Ayatullah Milani (may Allah increase his life span) emerged out. He wrote Nafhatul Azhar fi khulasatul Abaqt ul Anwar in 19 volumes.</p>
+<p>Abaqat ‘s language is mixed Persian and Arabic naturally for Urdu speaking people it was not possible for them to take full advantage from Abaqat as it should be. Hence respected Hujjat ul Islam janab Shujaat Hindi translated it in Urdu which resulted in benefit of Muslims of Indian subcontinent. This translation work is gaining momentum and the first work has been published in Urdu. This publication will become a cause of happiness for the lovers of Ahlul Bayt. We hope that the Urdu speaking people will study this book especially the youths will be inclined for its study. May Allah tabaraka wa taala accept his services and consider ourselves as the servant of  khandan-e- Risalat.</p>
+<p>Qum Houzeh Ilmiya<br/>
+<strong>Nasir Makarim Shirazi</strong><br/>
+Moharram 1422.</p>
+<p><strong>Eulogy By: Teacher of Islam and Translator of Tafseer Al Mizan “Allameh Sayed Saeed Akhtar Rizvi (RA)”.</strong></p>
+<p>Founder: Bilal Muslim Mission Tanzania</p>
+<p>Shah Abdul Aziz Dehlavi wrote his book Tuhfeh¬ Isna Ashariya opened the door for discussion and debate amongst the Muslims of Indian subcontinent. Tuhfeh was published in 1204 AH (1780-1790) and was immediately spead. Maulvi Aslam Madrasi (d.1272 AH, 1755-1756 AD) translated it into Arabic and son of Nawab Ali Mohammed walajah sent it to Middle East countries. A short summary was published in Egypt. Sir Sayed Ahmed Khan Aligarh translated the 10th and 12th chapter of Tuhfeh into Urdu and published in the name of Taufeh Hasan in the year 1260 AH (1844 AD)</p>
+<p>The refutation of Tuhfeh was written in the year 1206 AH. (1792 AD) just within two years of its publication by fourth Martyr Mirza Mohammed Kamil Kashmiri Dehlavi, Nazhayah Isna ashriyah in 12 volumes. Every chapter was refutation of one chapter of Tuhfeh. The first, third, fourth, fifth and ninth volume are already published, the whereabouts of other volumes are not known. Mirza Mohammed kamil was poisoned by the relatives of the second Akbar Shah in 1235 AH. (1819 to 1820 AD)</p>
+<p>According to Kashf ul Hujub The refutation of the First and second chapter of Theft was by Mirza Mohammed Akbari Nishapuri (Marytdom:1233AH, 1817-1818AD) in the name of Saif Maslool.Because there were voices  raised from Sunni quarters that Tuhfeh Isna ashari is still not answered therefore it will be very beneficial to quote some of the books written as answer to Tuhfeh.</p>
+<p><strong>1-    The answers of the First chapter of Tuhfeh (The beginning of Shia Faith and its branches)</strong><br/>
+A-Saif Maslool (Mirza Mohammed Akhbari Nishapuri)<br/>
+B-Nazhiyah Asna ashriya (Mirza Mohammed Kamil) First Volume Printed in Lucknow.<br/>
+C- al-Sayf al-nasiri (Mufti Mohammed Quli) I am aware about two hand written copies out of which one is in my personal library Kitab Khan-e- Riyaze Maarif.</p>
+<p><strong>2-    The answers of the second chapter of Tuhfeh (The beliefs of Shias)</strong><br/>
+A-Saif Maslool (Mirza Mohammed Akhbari Nishapuri)<br/>
+B- Taqlid al-¬maka’id (Mufti Mohammed Quli) Printed in Delhi</p>
+<p><strong>3-    The answers of the third chapter of Tuhfeh (Shia Ulema and their books)</strong><br/>
+A-    Nazhiyah Asna ashriya (Mirza Mohammed Kamil) Volume 3, the hand written copy of this is available in India Office Library in Delhi Persian collection. Now the India Office library is amalgamated with British Library.</p>
+<p><strong>4-    The answers of the fourth chapter of Tuhfeh (Shia Ahadith and their narrators)</strong><br/>
+A-Nazhiyah Asna ashriya (Mirza Mohammed Kamil) Fourth Volume Printed in Ludhiana (1279 AH, 1862-1863AD)</p>
+<p><strong>5-    The answers of the fifth chapter of Tuhfeh (Ilahiyat)</strong><br/>
+A-Nazhiyah Asna ashriya (Mirza Mohammed Kamil) Volume 5<br/>
+B-Swarim ul Ilahiyah (Sayed Dildar Ali Gufran Maab) printed in Calcutta (1218 AH, 1803-04 AD)</p>
+<p><strong>6-    The answers of the Sixth chapter of Tuhfeh (Nabuwaat)</strong><br/>
+A-Hasam-ul-Islam (Sayed Dildar Ali Gufran Maab) printed in Calcutta (1218 AH, 1803-04)</p>
+<p><strong>7-    The answers of the Seventh chapter of Tuhfeh (Imamat)</strong><br/>
+A-Risaleh Gaibat (Sayed Dildar Ali Gufran Maab) printed in Calcutta (1218 AH, 1803-04 AD)<br/>
+B- Al-¬Bawariq al-¬mubiqah (Sultan ul Ulema Sayed Mohammed bin Gufran Maab)<br/>
+C-Al-Jawahir al-Abqariyyah (Mufti Sayed Mohammed Abbas Sushtari) Printed in Lucknow( 1271 AH, 1854-55 AD)<br/>
+D- Burhan al-¬sa’adah (Mufti Mohammed Quli ) Hand written copy Reza Library Rampur<br/>
+E-Abqat-ul Anwar (Mir Sayed Hamid Hussain Musavi) A detailed discussion of this book will come later.</p>
+<p><strong>8-    The answers of the Eight chapter of Tuhfeh (Maad)</strong><br/>
+A-Ahya-ul Sunnat (Sayed Dildar Ali Gufran Maab) printed in Calcutta and Ludhiana(1281 AH, 1864-1865)</p>
+<p><strong>9-    The answers of the Ninth chapter of Tuhfeh (Masail Fiqh)</strong><br/>
+A-Nazhiyah Asna ashriya (Mirza Mohammed Kamil) Hand written copy Reza Library Rampur<br/>
+B-    Mahajjat al-¬Burhan (Sayed Jafar Abu Ali) Hand written copy Reza Library Rampur</p>
+<p><strong>10-    The answers of the Tenth chapter of Tuhfeh (Maataein)</strong><br/>
+A-    Ta’n al-¬rimah (Sultanul Ulema Sayed Mohammed) Printed in Lucknow (1238 AH, 1822-23 AD)<br/>
+B-    Tashyid al-¬mata’in li kashf al-¬dagha’in (Mufti Mohammed Quli) Volume 1 pages 1910, Volume 2 pages 442 printed Ludhiana (1283 AH, 1866-67 AD) Recently it has been offset printed in Qum<br/>
+C-    Baarqah Zaigamiyah Dar Mouzih Muta( Sultan ul Ulema Sayed Mohammed)<br/>
+D-    Taksir al-¬sanamayn (Sayed Jafar Abu Ali)</p>
+<p><strong>11-    The answers of the Eleventh chapter of Tuhfeh (Characteristic of Shia Faith)</strong><br/>
+A-    Masari’ al-¬afham li qal’ al-awham. (Mufti Mohammed Quli) Hand written copy: Nasariyah library Lucknow</p>
+<p><strong>12-    The answers of the Twelfth chapter of Tuhfeh (Tawalla wa Tabarra)</strong><br/>
+A-Zulfikar (Sayed Dildar Ali Gufran Maab) printed in Ludhiana (1281 AH, 1864-65 AD)<br/>
+B-Tardul Manadeen ( Sultan ul Ulema Sayed Mohammed)<br/>
+Tauhfa was written in Persian therefore these answers were also in Persian. Famous Adeeb Mirza Mohammed Hadi Ruswa (d. 1250 AH, 1931-32 AD) answered Tuhfeh in Urdu in 15 volumes in the name Tuhfeh Sunnah which according to the report of Matlaeh Anwari is available in the library of Madrast ul Waizeen.</p>
+									<hr class="major" />
+
+									<h2>Interdum sed dapibus</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Magna etiam veroeros</h2>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+									<p>Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Lorem aliquam bibendum</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+
+
       </div>
 
       <div class="back-bar">
-        <a href="← Back to English Page" class="btn btn-primary">All Languages</a>
-        <a href="../index.html" class="btn btn-secondary">        <div class="eulogy-block">
-          <h3>Ayatullah al-Uzma Nasir Makarim Shirazi</h3>
-          <p>Delivered at Qum Hawzah ‘Ilmiyyah in Muharram 1422 AH, Ayatullah Nasir Makarim Shirazi praised <em>‘Abaqat al-Anwar</em> as an extraordinary achievement in Islamic scholarship. He specifically commended <strong>Ayatullah Sayyid ‘Ali al-Milani’s</strong> 19-volume Arabic work <em>Nafahat al-Azhar fi Khulasat ‘Abaqat al-Anwar</em> as well as <strong>Hujjat al-Islam Shuja‘at Hindi’s</strong> Urdu translation, which brought Allamah Mir Hamid Hussain’s proofs to new generations of readers.</p>
-        </div>
-
-        <div class="eulogy-block">
-          <h3>Allamah Sayyid Saeed Akhtar Rizvi (RA)</h3>
-          <p>Founder of the Bilal Muslim Mission of Tanzania, Allamah Sayyid Saeed Akhtar Rizvi documented how Shi‘i scholars systematically refuted every single one of the <strong>12 chapters</strong> of Shah ‘Abd al-‘Aziz Dehlavi’s <em>Tuhfah Ithna Ashariyyah</em>, with Allamah Mir Hamid Hussain’s <em>‘Abaqat al-Anwar</em> standing as the crowning refutation of the critical seventh chapter on Imamate.</p>
-          <p>He also noted <strong>Mirza Muhammad Hadi Ruswa’s</strong> monumental 15-volume Urdu work <em>Tuhfah Sunnah</em> among the broader scholarly responses to <em>Tuhfah Ithna Ashariyyah</em>.</p>
-        </div></a>
+        <a href="../en_index.html" class="btn btn-primary">← Back to English Page</a>
+        <a href="../index.html" class="btn btn-secondary">All Languages</a>
       </div>
     </article>
   </main>
@@ -255,8 +340,8 @@ https://alabaqat.com/6.html
   <footer class="footer">
     <p>
       <strong>ABAQAT AL-ANWAR — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
-      आधिकारिक स्रोत: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
-      संपर्क: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+      Official Resource: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      Contact: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
     </p>
   </footer>
 

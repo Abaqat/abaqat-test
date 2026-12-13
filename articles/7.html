@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="English" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Why ‘Abaqat al-Anwar Was Written — Abaqat al-Anwar</title>
+  <title>Why Abaqat al Anwar was written — Abaqat al-Anwar</title>
   <link rel="stylesheet" href="../style.css" />
   <style>
     .article-shell {
-      max-width: 900px;
+      max-width: 920px;
       margin: 0 auto;
     }
     .article-header {
@@ -47,113 +47,138 @@
     .article-source a:hover {
       text-decoration: underline;
     }
+    .article-body {
+      font-size: 0.98rem;
+      color: #334155;
+      line-height: 1.75;
+    }
+    .article-body h1,
     .article-body h2 {
       font-size: 1.28rem;
       font-weight: 800;
       color: #065f46;
-      margin: 28px 0 12px;
+      margin: 26px 0 12px;
       padding-bottom: 6px;
       border-bottom: 1px solid #e2e8f0;
+      line-height: 1.4;
     }
-    .article-body h3 {
+    .article-body h3,
+    .article-body h4 {
       font-size: 1.08rem;
       font-weight: 700;
       color: #0f172a;
       margin: 20px 0 10px;
+      line-height: 1.4;
     }
     .article-body p {
-      font-size: 0.98rem;
-      color: #334155;
       margin-bottom: 14px;
-      line-height: 1.75;
+      overflow-wrap: anywhere;
     }
     .article-body ul,
     .article-body ol {
       margin: 10px 0 18px 24px;
-      color: #334155;
     }
     .article-body li {
       margin-bottom: 8px;
       line-height: 1.7;
     }
-    .ar-quote {
-      direction: rtl;
-      text-align: right;
-      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
-      font-size: 1.15rem;
-      line-height: 1.9;
+    .article-body blockquote {
       background: #f8fafc;
-      border-right: 4px solid #0d9488;
-      padding: 14px 18px;
+      border-left: 4px solid #0d9488;
+      padding: 12px 16px;
       border-radius: 8px;
       margin: 14px 0;
-      color: #0f172a;
+      color: #1e293b;
     }
-    .callout-box {
-      background: #f0fdfa;
-      border: 1px solid #99f6e4;
-      border-left: 4px solid #0d9488;
-      border-radius: 10px;
-      padding: 16px 18px;
-      margin: 18px 0;
+    .article-body hr.major {
+      border: none;
+      border-top: 1px solid #e2e8f0;
+      margin: 24px 0;
     }
-    .callout-box h3 {
-      margin-top: 0;
+    .article-body a {
+      color: #047857;
+      font-weight: 600;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+    .article-body a:hover {
       color: #065f46;
     }
-    .eulogy-block {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-left: 4px solid #1d4ed8;
+    .article-body img {
+      max-width: 100%;
+      height: auto;
       border-radius: 10px;
-      padding: 18px 20px;
-      margin: 16px 0;
+      margin: 12px 0;
+      border: 1px solid #e2e8f0;
     }
-    .table-scroll {
+    .article-body .image.left {
+      float: left;
+      margin: 4px 20px 14px 0;
+      max-width: 240px;
+    }
+    .article-body .image.right {
+      float: right;
+      margin: 4px 0 14px 20px;
+      max-width: 240px;
+    }
+    .article-body::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    .table-scroll,
+    .table-wrap {
       width: 100%;
       overflow-x: auto;
       margin: 16px 0 22px;
       border: 1px solid #e2e8f0;
       border-radius: 10px;
     }
-    .article-table {
+    .article-body table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.92rem;
       text-align: left;
     }
-    .article-table th {
+    .article-body th {
       background: #ecfdf5;
       color: #065f46;
       font-weight: 700;
-      padding: 12px 14px;
+      padding: 11px 14px;
       border-bottom: 2px solid #a7f3d0;
     }
-    .article-table td {
+    .article-body td {
       padding: 11px 14px;
       border-bottom: 1px solid #e2e8f0;
       color: #334155;
       vertical-align: top;
+      overflow-wrap: anywhere;
     }
-    .article-table tr:last-child td {
+    .article-body tr:last-child td {
       border-bottom: none;
     }
-    .article-table tr:nth-child(even) td {
+    .article-body tr:nth-child(even) td {
       background: #f8fafc;
     }
-    .pdf-btn {
-      display: inline-block;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: #047857;
-      color: #ffffff;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .pdf-btn:hover {
-      background: #065f46;
+    /* Hindi & Arabic blocks from 10.html */
+    .abaqat-content { width: 100%; margin-bottom: 24px; overflow-wrap: anywhere; }
+    .abaqat-content .abaqat-title { font-size: 1.35rem; font-weight: 800; color: #0f172a; margin: 0 0 14px; line-height: 1.5; }
+    .abaqat-content .abaqat-heading { font-size: 1.2rem; font-weight: 800; color: #065f46; margin: 24px 0 12px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0; line-height: 1.5; }
+    .abaqat-content .abaqat-text { line-height: 1.85; margin: 0 0 14px; }
+    .abaqat-content .abaqat-label { margin: 14px 0 6px; line-height: 1.75; }
+    .abaqat-content .abaqat-arabic {
+      direction: rtl;
+      text-align: right;
+      unicode-bidi: plaintext;
+      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
+      font-size: 1.15rem;
+      line-height: 2.1;
+      background: #f8fafc;
+      border-right: 4px solid #0d9488;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 8px 0 16px;
+      color: #0f172a;
     }
     .img-card {
       border: 1px solid #e2e8f0;
@@ -168,6 +193,9 @@
       height: 230px;
       object-fit: cover;
       display: block;
+      margin: 0;
+      border: none;
+      border-radius: 0;
       background: #f8fafc;
     }
     .img-card-footer {
@@ -179,12 +207,7 @@
       border-top: 1px solid #e2e8f0;
     }
     .img-card-footer a {
-      color: #047857;
-      font-weight: 600;
       text-decoration: none;
-    }
-    .img-card-footer a:hover {
-      text-decoration: underline;
     }
     .back-bar {
       margin-top: 34px;
@@ -197,6 +220,14 @@
     .back-bar a {
       text-decoration: none;
     }
+    @media (max-width: 680px) {
+      .article-body .image.left,
+      .article-body .image.right {
+        float: none;
+        margin: 12px auto;
+        max-width: 100%;
+      }
+    }
   </style>
 </head>
 <body>
@@ -204,23 +235,13 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-title">अबक़ातुल अनवार</span>
+        <span class="brand-title">ABAQAT AL-ANWAR</span>
         <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
-        <span class="brand-badge">../en_index.html</span>
+        <span class="brand-badge">English</span>
       </a>
       <nav class="nav-links" aria-label="Navigation">
-        <a href="← Back to English Page" class="nav-home-tab">All Languages</a>
-        <a href="../index.html">        <h2>Historical Background</h2>
-        <p>In late 18th-century India, as Shi‘i scholarship flourished in Awadh under the leadership of <strong>Ghufran Ma’ab Sayyid Dildar ‘Ali</strong> (1166–1235 AH / 1752–1819 CE), Shah ‘Abd al-‘Aziz al-Dehlawi wrote <em>Tuhfah-ye Ithna ‘Ashariyyah</em>—drawing heavily upon Nasr Allah al-Kabuli’s <em>al-Sawa‘iq al-Mubiqah</em>—to challenge Shi‘i beliefs, particularly the doctrine of Imamate.</p>
-
-        <h2>Eleven Refutations Compiled by ‘Allamah ‘Abd al-‘Aziz Tabataba’i</h2>
-        <p>Shi‘i scholars across India and Iraq responded with comprehensive, chapter-by-chapter refutations. ‘Allamah ‘Abd al-‘Aziz Tabataba’i catalogued 11 major refutations and authors, culminating in <em>‘Abaqat al-Anwar</em>:</p>
-        <ol>
-          <li>Works by Ghufran Ma’ab Sayyid Dildar ‘Ali and early Lucknow scholars addressing foundational chapters of <em>Tuhfah</em>.</li>
-          <li>Refutations by Mufti Sayyid Muhammad Quli Musavi (father of Allamah Mir Hamid Hussain), including works on Nubuwwah, Imamate, and Ma‘ad.</li>
-          <li>Treatises by Sultan al-Ulama Sayyid Muhammad b. Deldar Ali and Sayyed al-Ulama Sayyid Husayn b. Deldar Ali.</li>
-          <li>Subsequent scholarly refutations across the 19th century culminating in <strong>#11: <em>‘Abaqat al-Anwar</em></strong> by Allamah Mir Hamid Hussain Musavi, which permanently answered the seventh chapter of <em>Tuhfah</em> on Imamate.</li>
-        </ol></a>
+        <a href="../en_index.html" class="nav-home-tab">← Back to English Page</a>
+        <a href="../index.html">All Languages</a>
       </nav>
     </div>
   </header>
@@ -229,27 +250,100 @@
     <article class="article-shell">
       <header class="article-header">
         <span class="article-kicker">Historical Context</span>
-        <h1 class="article-title">Why ‘Abaqat al-Anwar Was Written</h1>
-        <p class="article-source">स्रोत: <a href="en" target="_blank" rel="noopener noreferrer">en</a></p>
+        <h1 class="article-title">Why Abaqat al Anwar was written</h1>
+        <p class="article-source">Original page: <a href="https://alabaqat.com/7.html" target="_blank" rel="noopener noreferrer">https://alabaqat.com/7.html</a></p>
       </header>
 
       <div class="article-body">
-https://alabaqat.com/7.html
+
+
+
+<p>Al-Imam Sayyid Hamid Husayn Lakhnowi quddisa sirruh wrote his great work ‘Abaqat al-Anwar fi imamat al- ‘A’immat al-athar. in Persian as a refutation of the seventh chapter of Tuhfehye ithna ‘ashariyyah of Shah ‘Abd al-Aziz al-Dehlawi (1159 1239/1746 1823). In twelve chapters of this work, which is said to be a plagiary in Persian of al-Sawa’iq al-mubiqah by an obscure writer Nasr Allah al-Kabuli, Shah ‘Abd al-Aziz severely attacked Shi’i doctrines, beliefs and practices. Shah ‘Abd al-Aziz’s book was an effort to check the expanding influence of Shi’ism, which had begun to flourish under the patronage of the Shi’i kingdom of Awadh and under the religious leadership of the great Shi’i scholar and mujtahid Sayyid Dildar ‘Ali ibn Muhammad Mu’in al-Naqawi al-Nasirabadi (116 1235/1752 1819), known as Ghufran Ma’ab.</p>
+<p>Shah ‘Abd al-Aziz’s attack and accusations drew a massive response from Shi’i scholars. ‘Allamah ‘Abd al-Aziz Tabataba’i mentions the following authors who wrote refutations of Tuhfehye ithna ‘ashariyyah:</p>
+<ol>
+<li><strong> Sayyid Dildar ‘Ali al-Naqawi al-Nasirabadi</strong></li>
+</ol>
+<p>who wrote five books refuting various chapters of the Tuhfah:</p>
+<ul>
+<li>A-al-Sawarim al-ilahiyyat fi qat’ shubuhat ‘abid al-Uzza wa al-Lat (1215/1800), a refutation of the fifth chapter of the Tuhfah regarding theological issues;</li>
+<li>B-Khatimat al-Sawarim, a refutation of the seventh chapter concerning the Shi’i doctrine of Imamate;</li>
+<li>C-Husam al-Islam wa siham al-malam (Calcutta, 1215/1800), a refutation of the sixth chapter of the Tuhfah concerning prophet hood;</li>
+<li>D-Ihya’ al-Sunnah wa imatat al-bid’ah bi ta’n al-asinnah (1281/1864), a refutation of the eighth chapter of the Tuhfah;</li>
+<li>E-al-Zulfiqar, a refutation of the twelfth chapter.</li>
+</ul>
+<ol>
+<li><strong> Shaykh Jamal al-Din Abu Ahmad Mirza Muhammad ibn ‘Abd al-Nabi Akbarabadi (d. 1232/1816)</strong></li>
+</ol>
+<p>who wrote : Sayf Allah al-maslul ‘ala mukharribi Din al-Rasul, in six big volumes, as refutation of all the chapters of the Tuhfah.</p>
+<ol start="3">
+<li><strong> ‘Allamah Mirza Muhammad ibn ‘Inayat Ahmad Khan Kashmiri Dehlawi (d. 1235/1820)</strong></li>
+</ol>
+<p>He wrote: Nuzhat al-Ithna ‘Ashariyyah fi al-radd ‘ala al-Tuhfat al-ithna ‘ashariyyah in twelve volumes, of which the first, third, fourth, fifth and seventh volumes were published (1255/ 1839) and others remained incomplete.</p>
+<ol start="4">
+<li><strong> Mawlawi Hasan ibn Aman Allah Dehlawi ‘Azimabadi (d. c. 1260/ 1844)</strong></li>
+</ol>
+<p>He wrote Tajhiz al-jaysh li kasr sanamay Quraysh, as a refutation of all the chapters of the Tuhfah.</p>
+<ol start="5">
+<li><strong> ‘Allamah Sayyid Muhammad Quli ibn Sayyid Muhammad Husayn Lackhnowi Kanturi (d. 1260/1844)</strong></li>
+</ol>
+<p>He is father of Sayyid Hamid Husayn, who wrote five books in refutation of different chapters of the Tuhfah:</p>
+<ul>
+<li>A-    al-Sayf al-nasiri on the first chapter,</li>
+<li>B-    Taqlid al-maka’id (Calcutta, 1262/1846) on the second chapter,</li>
+<li>C-    Burhan al-sa’adah on the seventh chapter,</li>
+<li>D-    Tashyid al-mata’in li kashf al-dagha’in in two volumes (1283/1866) on the tenth chapter,</li>
+<li>E-     and Masari’ al-afham li qal’ al-awham.</li>
+</ul>
+<ol start="6">
+<li><strong> Mawlawi Khayr al-Din Muhammad Allahabadi</strong></li>
+</ol>
+<p>He wrote: Hidayat al-Aziz (or Hadiyyat al-Aziz) as a refutation of the fourth chapter of the Tuhfah about usul al-hadith and rijal.</p>
+<ol start="7">
+<li><strong> ‘Allamah Sayyid Muhammad ibn Sayyid Dildar ‘Ali (d. 1284/ 1867) known as Sultan al-‘Ulama’</strong></li>
+</ol>
+<p>He wrote two books, one in Persian and the other in Arabic, in refutation of the seventh chapter of the Tuhfah concerning Imamate, of which the former was entitled al-Bawariq al-mubiqah. He also wrote Ta’n al-rimah in refutation of the tenth chapter.</p>
+<ol start="8">
+<li><strong> Sayyid Ja’far Abu ‘Ali Khan ibn Ghulam ‘Ali Musawi Banarasi</strong></li>
+</ol>
+<p>He wrote :</p>
+<ul>
+<li>A-Burhan al-sadiqin and Mahajjat al-Burhan (a condensation of the former) in refutation of the seventh chapter</li>
+<li>B-and Taksir al-sanamayn in refutation of the tenth chapter.</li>
+</ul>
+<ol start="9">
+<li><strong> ‘Allamah Sayyid Mufti Muhammad ‘Abbas Musawi Tustari Jaza’iri (d. 1306/1888)</strong></li>
+</ol>
+<p>He wrote :al-Jawahir al-Abqariyyah in refutation of the Tuhfah’s seventh chapter.</p>
+<ol start="10">
+<li><strong> Al-Shaykh Ahmad ibn ‘Ali Kirmanshahi (d. 1235/1819)</strong></li>
+</ol>
+<p>He wrote : Kashf al-shubhah ‘an hilyat al-mut’ah (MS dated 1227 H. in the National Museum, Karachi), in refutation of the ninth chapter.</p>
+<h2>11.<strong> Abaqat al-Anwar</strong></h2>
+<p>However, the most important work that was written as a refutation of the seventh chapter of the Tuhfah concerning the Shi’i doctrine of Imamate was ‘Abaqat al-Anwar, which was destined to take its place not only as the greatest work on Imamate ever written but also perhaps as one of the greatest masterpieces of scholarship ever compiled on a doctrinal issue anywhere in the history of religion.</p>
+									<hr class="major" />
+
+									<h2>Interdum sed dapibus</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Magna etiam veroeros</h2>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+									<p>Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Lorem aliquam bibendum</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+
+
       </div>
 
       <div class="back-bar">
-        <a href="← Back to English Page" class="btn btn-primary">All Languages</a>
-        <a href="../index.html" class="btn btn-secondary">        <h2>Historical Background</h2>
-        <p>In late 18th-century India, as Shi‘i scholarship flourished in Awadh under the leadership of <strong>Ghufran Ma’ab Sayyid Dildar ‘Ali</strong> (1166–1235 AH / 1752–1819 CE), Shah ‘Abd al-‘Aziz al-Dehlawi wrote <em>Tuhfah-ye Ithna ‘Ashariyyah</em>—drawing heavily upon Nasr Allah al-Kabuli’s <em>al-Sawa‘iq al-Mubiqah</em>—to challenge Shi‘i beliefs, particularly the doctrine of Imamate.</p>
-
-        <h2>Eleven Refutations Compiled by ‘Allamah ‘Abd al-‘Aziz Tabataba’i</h2>
-        <p>Shi‘i scholars across India and Iraq responded with comprehensive, chapter-by-chapter refutations. ‘Allamah ‘Abd al-‘Aziz Tabataba’i catalogued 11 major refutations and authors, culminating in <em>‘Abaqat al-Anwar</em>:</p>
-        <ol>
-          <li>Works by Ghufran Ma’ab Sayyid Dildar ‘Ali and early Lucknow scholars addressing foundational chapters of <em>Tuhfah</em>.</li>
-          <li>Refutations by Mufti Sayyid Muhammad Quli Musavi (father of Allamah Mir Hamid Hussain), including works on Nubuwwah, Imamate, and Ma‘ad.</li>
-          <li>Treatises by Sultan al-Ulama Sayyid Muhammad b. Deldar Ali and Sayyed al-Ulama Sayyid Husayn b. Deldar Ali.</li>
-          <li>Subsequent scholarly refutations across the 19th century culminating in <strong>#11: <em>‘Abaqat al-Anwar</em></strong> by Allamah Mir Hamid Hussain Musavi, which permanently answered the seventh chapter of <em>Tuhfah</em> on Imamate.</li>
-        </ol></a>
+        <a href="../en_index.html" class="btn btn-primary">← Back to English Page</a>
+        <a href="../index.html" class="btn btn-secondary">All Languages</a>
       </div>
     </article>
   </main>
@@ -257,8 +351,8 @@ https://alabaqat.com/7.html
   <footer class="footer">
     <p>
       <strong>ABAQAT AL-ANWAR — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
-      आधिकारिक स्रोत: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
-      संपर्क: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+      Official Resource: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      Contact: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
     </p>
   </footer>
 

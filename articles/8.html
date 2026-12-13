@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="English" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tuhfah-e-Ithna Ashariyyah and ‘Abaqat al-Anwar — Abaqat al-Anwar</title>
+  <title>Tohfa -e- Ithna Ashariyya and Abaqat al Anwar — Abaqat al-Anwar</title>
   <link rel="stylesheet" href="../style.css" />
   <style>
     .article-shell {
-      max-width: 900px;
+      max-width: 920px;
       margin: 0 auto;
     }
     .article-header {
@@ -47,113 +47,138 @@
     .article-source a:hover {
       text-decoration: underline;
     }
+    .article-body {
+      font-size: 0.98rem;
+      color: #334155;
+      line-height: 1.75;
+    }
+    .article-body h1,
     .article-body h2 {
       font-size: 1.28rem;
       font-weight: 800;
       color: #065f46;
-      margin: 28px 0 12px;
+      margin: 26px 0 12px;
       padding-bottom: 6px;
       border-bottom: 1px solid #e2e8f0;
+      line-height: 1.4;
     }
-    .article-body h3 {
+    .article-body h3,
+    .article-body h4 {
       font-size: 1.08rem;
       font-weight: 700;
       color: #0f172a;
       margin: 20px 0 10px;
+      line-height: 1.4;
     }
     .article-body p {
-      font-size: 0.98rem;
-      color: #334155;
       margin-bottom: 14px;
-      line-height: 1.75;
+      overflow-wrap: anywhere;
     }
     .article-body ul,
     .article-body ol {
       margin: 10px 0 18px 24px;
-      color: #334155;
     }
     .article-body li {
       margin-bottom: 8px;
       line-height: 1.7;
     }
-    .ar-quote {
-      direction: rtl;
-      text-align: right;
-      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
-      font-size: 1.15rem;
-      line-height: 1.9;
+    .article-body blockquote {
       background: #f8fafc;
-      border-right: 4px solid #0d9488;
-      padding: 14px 18px;
+      border-left: 4px solid #0d9488;
+      padding: 12px 16px;
       border-radius: 8px;
       margin: 14px 0;
-      color: #0f172a;
+      color: #1e293b;
     }
-    .callout-box {
-      background: #f0fdfa;
-      border: 1px solid #99f6e4;
-      border-left: 4px solid #0d9488;
-      border-radius: 10px;
-      padding: 16px 18px;
-      margin: 18px 0;
+    .article-body hr.major {
+      border: none;
+      border-top: 1px solid #e2e8f0;
+      margin: 24px 0;
     }
-    .callout-box h3 {
-      margin-top: 0;
+    .article-body a {
+      color: #047857;
+      font-weight: 600;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+    .article-body a:hover {
       color: #065f46;
     }
-    .eulogy-block {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-left: 4px solid #1d4ed8;
+    .article-body img {
+      max-width: 100%;
+      height: auto;
       border-radius: 10px;
-      padding: 18px 20px;
-      margin: 16px 0;
+      margin: 12px 0;
+      border: 1px solid #e2e8f0;
     }
-    .table-scroll {
+    .article-body .image.left {
+      float: left;
+      margin: 4px 20px 14px 0;
+      max-width: 240px;
+    }
+    .article-body .image.right {
+      float: right;
+      margin: 4px 0 14px 20px;
+      max-width: 240px;
+    }
+    .article-body::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    .table-scroll,
+    .table-wrap {
       width: 100%;
       overflow-x: auto;
       margin: 16px 0 22px;
       border: 1px solid #e2e8f0;
       border-radius: 10px;
     }
-    .article-table {
+    .article-body table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.92rem;
       text-align: left;
     }
-    .article-table th {
+    .article-body th {
       background: #ecfdf5;
       color: #065f46;
       font-weight: 700;
-      padding: 12px 14px;
+      padding: 11px 14px;
       border-bottom: 2px solid #a7f3d0;
     }
-    .article-table td {
+    .article-body td {
       padding: 11px 14px;
       border-bottom: 1px solid #e2e8f0;
       color: #334155;
       vertical-align: top;
+      overflow-wrap: anywhere;
     }
-    .article-table tr:last-child td {
+    .article-body tr:last-child td {
       border-bottom: none;
     }
-    .article-table tr:nth-child(even) td {
+    .article-body tr:nth-child(even) td {
       background: #f8fafc;
     }
-    .pdf-btn {
-      display: inline-block;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: #047857;
-      color: #ffffff;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .pdf-btn:hover {
-      background: #065f46;
+    /* Hindi & Arabic blocks from 10.html */
+    .abaqat-content { width: 100%; margin-bottom: 24px; overflow-wrap: anywhere; }
+    .abaqat-content .abaqat-title { font-size: 1.35rem; font-weight: 800; color: #0f172a; margin: 0 0 14px; line-height: 1.5; }
+    .abaqat-content .abaqat-heading { font-size: 1.2rem; font-weight: 800; color: #065f46; margin: 24px 0 12px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0; line-height: 1.5; }
+    .abaqat-content .abaqat-text { line-height: 1.85; margin: 0 0 14px; }
+    .abaqat-content .abaqat-label { margin: 14px 0 6px; line-height: 1.75; }
+    .abaqat-content .abaqat-arabic {
+      direction: rtl;
+      text-align: right;
+      unicode-bidi: plaintext;
+      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
+      font-size: 1.15rem;
+      line-height: 2.1;
+      background: #f8fafc;
+      border-right: 4px solid #0d9488;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 8px 0 16px;
+      color: #0f172a;
     }
     .img-card {
       border: 1px solid #e2e8f0;
@@ -168,6 +193,9 @@
       height: 230px;
       object-fit: cover;
       display: block;
+      margin: 0;
+      border: none;
+      border-radius: 0;
       background: #f8fafc;
     }
     .img-card-footer {
@@ -179,12 +207,7 @@
       border-top: 1px solid #e2e8f0;
     }
     .img-card-footer a {
-      color: #047857;
-      font-weight: 600;
       text-decoration: none;
-    }
-    .img-card-footer a:hover {
-      text-decoration: underline;
     }
     .back-bar {
       margin-top: 34px;
@@ -197,6 +220,14 @@
     .back-bar a {
       text-decoration: none;
     }
+    @media (max-width: 680px) {
+      .article-body .image.left,
+      .article-body .image.right {
+        float: none;
+        margin: 12px auto;
+        max-width: 100%;
+      }
+    }
   </style>
 </head>
 <body>
@@ -204,39 +235,13 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-title">अबक़ातुल अनवार</span>
+        <span class="brand-title">ABAQAT AL-ANWAR</span>
         <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
-        <span class="brand-badge">../en_index.html</span>
+        <span class="brand-badge">English</span>
       </a>
       <nav class="nav-links" aria-label="Navigation">
-        <a href="← Back to English Page" class="nav-home-tab">All Languages</a>
-        <a href="../index.html">        <h2>Background of Shah ‘Abd al-‘Aziz Dehlavi’s Work</h2>
-        <p>Muhaddis Shah ‘Abd al-‘Aziz Dehlavi (1159–1239 AH) initially published <em>Tuhfah-ye Ithna ‘Ashariyyah</em> under the pen name <strong>Ghulam Halim</strong>. In its seventh chapter, he denied the authenticity and continuity of the Prophetic traditions cited by Shi‘i scholars for the Imamate of Imam ‘Ali (AS). Allamah Mir Hamid Hussain systematically exposed these claims in <em>‘Abaqat al-Anwar</em>.</p>
-
-        <h2>Key Refutations on Hadith al-Thaqalayn &amp; Hadith al-Safinah</h2>
-        <div class="table-scroll">
-          <table class="article-table">
-            <thead>
-              <tr>
-                <th>Topic / Claim in Tuhfah</th>
-                <th>Refutation in ‘Abaqat al-Anwar</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Hadith al-Thaqalayn</strong> (citing Sibt ibn al-Jawzi)</td>
-                <td>Refuted by Allamah Mir Hamid Hussain with <strong>156 distinct scholarly reasons and proofs</strong>.</td>
-              </tr>
-              <tr>
-                <td><strong>Hadith al-Safinah</strong> (relying on Ibn Taymiyyah’s dismissal)</td>
-                <td>Refuted by documenting <strong>92 independent Sunni narrators and authorities</strong> who transmitted the tradition.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h2>Eight False Claims &amp; Misattributions Unveiled</h2>
-        <p>Across the volumes of <em>‘Abaqat al-Anwar</em>, Allamah Mir Hamid Hussain exposed <strong>eight major categories of false attributions and misrepresentations</strong> made in <em>Tuhfah-ye Ithna ‘Ashariyyah</em>—demonstrating misquoted chains, omitted narrators, fabricated criticisms of trustworthy scholars, and selective readings of classical Sunni texts.</p></a>
+        <a href="../en_index.html" class="nav-home-tab">← Back to English Page</a>
+        <a href="../index.html">All Languages</a>
       </nav>
     </div>
   </header>
@@ -245,43 +250,126 @@
     <article class="article-shell">
       <header class="article-header">
         <span class="article-kicker">Comparative Analysis</span>
-        <h1 class="article-title">Tuhfah-e-Ithna Ashariyyah and ‘Abaqat al-Anwar</h1>
-        <p class="article-source">स्रोत: <a href="en" target="_blank" rel="noopener noreferrer">en</a></p>
+        <h1 class="article-title">Tohfa -e- Ithna Ashariyya and Abaqat al Anwar</h1>
+        <p class="article-source">Original page: <a href="https://alabaqat.com/8.html" target="_blank" rel="noopener noreferrer">https://alabaqat.com/8.html</a></p>
       </header>
 
       <div class="article-body">
-https://alabaqat.com/8.html
+
+
+
+<p>Mohaddis Abdul Aziz Bin Waliullah Dehlavi‘s linage ends at Umar Ibn Khattab. He was born in 1159 AH and died in 1239 AH. His famous book is <em>Tuhfeh </em>which was written with the purpose of curtailing the influence and mission of Sayed Dildar Ali Gufran Maab. This was the precise reason that the first one to refute <em>Tuhfeh</em> was Gufan Maab himself.</p>
+<p><em>Tuhfeh</em> was published in the beginning of the 13 century Hijri in Persian by author’s name Gulam Haleem but in its second edition the name was changed to Abdul Aziz Mohaddis Dehlavi. In this book Mohaddis Dehlavi has discussed about the Shia believes of <em>Tauheed, Nabuwaat, Imamat,</em> and <em>Maad</em> etc. The sole purpose of writing the book was to sow the seeds of discord amongst the Muslims. Mohaddis Dehlavi in the beginning of the book emphasized that only those topics will be discussed which are acceptable to both the parties but whoever studies his book will realize that he did not do justice with his claim and the book is far from the truth and reality. Especially on the subject of <em>Imamate. H</em>e denied all the verses of Quran and Ahadith which proves the Imamate of Ali Ibn Abi Talib (AS).He did it with such deceit that no example can be found elsewhere.</p>
+<p>This is also important that <em>Tuhfeh</em> is plagiary of Nasrullah Kabuli’s book As <em>Sawaiq</em> which he translated into Persian with a little addition from his side. This book consists of 12 chapters. The list of refutations written by the scholar’s chapter wise has been mentioned by Sayed Saeed Akhtar Rizvi in his eulogy.</p>
+<p>Mir Hamid Hussain following the footsteps of earlier Shia Ulema first have narrated the sayings of Mohandas Dehlavi and others, then answered every objection sentence by sentence rather those objections which Dehlavi could not raised, he answered them too.</p>
+<p><strong>For example: </strong></p>
+<div class="table-scroll"><table>
+<tbody>
+<tr>
+<td>No.</td>
+<td><strong>Sayings of Mohaddis Dehlavi</strong></td>
+<td><strong>Refutation by Mir Hamid Hussain</strong></td>
+</tr>
+<tr>
+<td>1</td>
+<td>Sibte Ibn Jauzi after quoting <strong><em>Hadith Saqlain</em></strong> in <strong><em>Al Ilal Mutanihiyate Fil Ahadith Al wahiyate</em></strong> said this Hadith is not correct</td>
+<td>Mir Hamid Hussain has refuted the saying of Ibn Jauzi by <strong>156</strong> reasons.
+<p> </p></td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong><em>Hadith Safeena</em></strong> that it does not proof the Imamate of Ali (AS), surprisingly he did not object on sanad of <strong><em>Hadith Safeena</em></strong> but Ibn Taimiyah did saying that the sanad of <strong><em>Hadith Safeena</em></strong> is not mentioned in any of the reliable books.
+<p> </p></td>
+<td>Mir Hamid Hussain has first mentioned <strong>92</strong> people who have narrated this Hadith .The first amongst them is Shafeii, Then Ahmed, Then Muslim then continued till his own time (i.e. fourteen century). He mentioned there exact statement because discussion of Narrators is preferred over discussion of <em>dalalah</em>. This way he destroyed the foundation of statement of Mohaddis Dehlavi as well as Ibn Taiymiyyah.
+<p> </p></td>
+</tr>
+</tbody>
+</table></div>
+<p> </p>
+<p>Mir Hamid Hussain has unveiled many of the truths while investigating the sayings of his opponents has reached to their roots. Mir Hamid proved that Mohaddis Dehlavi has not said something new but just the repetitions of his seniors which have been answered and refuted hundreds of time. He proved that <em>Tuhfeh</em> is plagiary of Nasrullah Kabuli’s book <em>As-Sawaiq</em> with addition from his father and Hesamudden Saharanpuri. Also Mohaddis Dehlavi <em>Bustanul Mohaddaseen</em> is a plagiary of Tajudden dahan’s <em>Kifayatul Mattalleh</em>.</p>
+<p>While refuting Tuhfeh Mir Hamid has unveiled many unfounded claims Example:</p>
+<div class="table-scroll"><table>
+<tbody>
+<tr>
+<td><strong>No.</strong></td>
+<td><strong>Sayings of Mohaddis Dehlavi</strong></td>
+<td><strong>Unveiling the false claim by Mir Hamid Hussain</strong></td>
+</tr>
+<tr>
+<td>1</td>
+<td>A group says that Ibn Jauzi has considered <strong><em>Hadith Tair</em></strong> amongst fabricated traditions</td>
+<td>This is false attribution towards Ibn Jauzi he has not done so.
+<p>.</p>
+<p> </p></td>
+</tr>
+<tr>
+<td>2</td>
+<td>It is said about Hafiz Yahya bin Moeen that in the context of Hadith <em>Ana Madinatul Ilm</em> that it is devoid of reality</td>
+<td>It is absolutely false saying about Hafiz Yahya bin Moeen. He never said it.
+<p> </p></td>
+</tr>
+<tr>
+<td>3</td>
+<td>About Tirmidhi it is said that he considered <strong><em>Hadith Madina</em></strong> amongst rare hadith</td>
+<td>Tirmidhi has said nothing like it.
+<p> </p></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Shamsuddeen Ibn Jauzi it is said that He does not accept <strong><em>Hadith Madina</em></strong></td>
+<td>It is wrongly attributed to him</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Ibn Taimiyah has reasoned from a Hadith and said that it is found in Sahih Bukhari and Sahih Muslim The Hadith is:<em>”Once Prohet (S) asked Abu Bakr and Umar regarding Isra .Abu Bakr said Fidiaa should be taken from him and Umar said he should killed after listening Prophet (S) said regarding Abu Bakr he is like Hazrat Ibraheem and Hazrat Eisa and Umar like Hazrat Nooh “.</em>
+<p> </p></td>
+<td>The Hadith is   found neither in <em>Sahih Bukhari</em> nor <em>Sahih Muslim</em>.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Allameh Hilli after narrating <strong><em>Hadith Ishbah</em></strong> (<em>Whoever wants to see Ilm of Adam, piety of Nooh…….should look at Ali (AS)</em>) from <em>Baihaqi</em> .Then he has done istedlal with it.But some people have denied the narration from Bahaiqi.</td>
+<td>Mir Hamid has done a lengthy discussion on it and said This is wrong attribute towards Baihaqui</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Imam Razi has claimed that Ibn Ishaq has not narrated <strong><em>Hadith Ghadeer</em></strong> which proves it to be a weak tradition</td>
+<td>This claim is false and Ibn Ishaq has narrated <strong><em>Hadith Ghadeer</em></strong>, in fact he is amongst one of the Narrators and a group of people have narrated <strong><em>Hadith Ghadeer</em></strong> from Ibn Ishaq himself.
+<p> </p></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Shaikh Ali Qari and Waliullah Dehlavi related the fabricated tradition <em>“Do follow after me the two, means Abu Bakr and Umar</em>”. To <em>Sahih Bukhari</em> and <em>Sahih Muslim.</em></td>
+<td>This is wrong and Hakim Nishapuri in his book “<em>Mustadrak ala Shaiyaeen</em>” after narrating the hadith clarified that it is not mentioned in <em>Sahih Bukhari</em> and <em>Sahih Muslim</em>.
+<p> </p></td>
+</tr>
+</tbody>
+</table></div>
+<p>Mir Hamid has also discussed in details about various alteration and changes in number of Ahadith.</p>
+<p>For the same reason the opponents till today could not answer Abaqat .Therefore there is consensus amongst Shia Ulema that in past and present there is no book written like Abaqat.</p>
+									<hr class="major" />
+
+									<h2>Interdum sed dapibus</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Magna etiam veroeros</h2>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+									<p>Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Lorem aliquam bibendum</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+
+
       </div>
 
       <div class="back-bar">
-        <a href="← Back to English Page" class="btn btn-primary">All Languages</a>
-        <a href="../index.html" class="btn btn-secondary">        <h2>Background of Shah ‘Abd al-‘Aziz Dehlavi’s Work</h2>
-        <p>Muhaddis Shah ‘Abd al-‘Aziz Dehlavi (1159–1239 AH) initially published <em>Tuhfah-ye Ithna ‘Ashariyyah</em> under the pen name <strong>Ghulam Halim</strong>. In its seventh chapter, he denied the authenticity and continuity of the Prophetic traditions cited by Shi‘i scholars for the Imamate of Imam ‘Ali (AS). Allamah Mir Hamid Hussain systematically exposed these claims in <em>‘Abaqat al-Anwar</em>.</p>
-
-        <h2>Key Refutations on Hadith al-Thaqalayn &amp; Hadith al-Safinah</h2>
-        <div class="table-scroll">
-          <table class="article-table">
-            <thead>
-              <tr>
-                <th>Topic / Claim in Tuhfah</th>
-                <th>Refutation in ‘Abaqat al-Anwar</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Hadith al-Thaqalayn</strong> (citing Sibt ibn al-Jawzi)</td>
-                <td>Refuted by Allamah Mir Hamid Hussain with <strong>156 distinct scholarly reasons and proofs</strong>.</td>
-              </tr>
-              <tr>
-                <td><strong>Hadith al-Safinah</strong> (relying on Ibn Taymiyyah’s dismissal)</td>
-                <td>Refuted by documenting <strong>92 independent Sunni narrators and authorities</strong> who transmitted the tradition.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h2>Eight False Claims &amp; Misattributions Unveiled</h2>
-        <p>Across the volumes of <em>‘Abaqat al-Anwar</em>, Allamah Mir Hamid Hussain exposed <strong>eight major categories of false attributions and misrepresentations</strong> made in <em>Tuhfah-ye Ithna ‘Ashariyyah</em>—demonstrating misquoted chains, omitted narrators, fabricated criticisms of trustworthy scholars, and selective readings of classical Sunni texts.</p></a>
+        <a href="../en_index.html" class="btn btn-primary">← Back to English Page</a>
+        <a href="../index.html" class="btn btn-secondary">All Languages</a>
       </div>
     </article>
   </main>
@@ -289,8 +377,8 @@ https://alabaqat.com/8.html
   <footer class="footer">
     <p>
       <strong>ABAQAT AL-ANWAR — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
-      आधिकारिक स्रोत: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
-      संपर्क: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+      Official Resource: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      Contact: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
     </p>
   </footer>
 

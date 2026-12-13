@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="English" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>‘Abaqat al-Anwar — The Empirical Book of Shia Islam — Abaqat al-Anwar</title>
+  <title>Abaqat al-Anwar – The Empirical Book of Shia Islam — Abaqat al-Anwar</title>
   <link rel="stylesheet" href="../style.css" />
   <style>
     .article-shell {
-      max-width: 900px;
+      max-width: 920px;
       margin: 0 auto;
     }
     .article-header {
@@ -47,113 +47,138 @@
     .article-source a:hover {
       text-decoration: underline;
     }
+    .article-body {
+      font-size: 0.98rem;
+      color: #334155;
+      line-height: 1.75;
+    }
+    .article-body h1,
     .article-body h2 {
       font-size: 1.28rem;
       font-weight: 800;
       color: #065f46;
-      margin: 28px 0 12px;
+      margin: 26px 0 12px;
       padding-bottom: 6px;
       border-bottom: 1px solid #e2e8f0;
+      line-height: 1.4;
     }
-    .article-body h3 {
+    .article-body h3,
+    .article-body h4 {
       font-size: 1.08rem;
       font-weight: 700;
       color: #0f172a;
       margin: 20px 0 10px;
+      line-height: 1.4;
     }
     .article-body p {
-      font-size: 0.98rem;
-      color: #334155;
       margin-bottom: 14px;
-      line-height: 1.75;
+      overflow-wrap: anywhere;
     }
     .article-body ul,
     .article-body ol {
       margin: 10px 0 18px 24px;
-      color: #334155;
     }
     .article-body li {
       margin-bottom: 8px;
       line-height: 1.7;
     }
-    .ar-quote {
-      direction: rtl;
-      text-align: right;
-      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
-      font-size: 1.15rem;
-      line-height: 1.9;
+    .article-body blockquote {
       background: #f8fafc;
-      border-right: 4px solid #0d9488;
-      padding: 14px 18px;
+      border-left: 4px solid #0d9488;
+      padding: 12px 16px;
       border-radius: 8px;
       margin: 14px 0;
-      color: #0f172a;
+      color: #1e293b;
     }
-    .callout-box {
-      background: #f0fdfa;
-      border: 1px solid #99f6e4;
-      border-left: 4px solid #0d9488;
-      border-radius: 10px;
-      padding: 16px 18px;
-      margin: 18px 0;
+    .article-body hr.major {
+      border: none;
+      border-top: 1px solid #e2e8f0;
+      margin: 24px 0;
     }
-    .callout-box h3 {
-      margin-top: 0;
+    .article-body a {
+      color: #047857;
+      font-weight: 600;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+    .article-body a:hover {
       color: #065f46;
     }
-    .eulogy-block {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-left: 4px solid #1d4ed8;
+    .article-body img {
+      max-width: 100%;
+      height: auto;
       border-radius: 10px;
-      padding: 18px 20px;
-      margin: 16px 0;
+      margin: 12px 0;
+      border: 1px solid #e2e8f0;
     }
-    .table-scroll {
+    .article-body .image.left {
+      float: left;
+      margin: 4px 20px 14px 0;
+      max-width: 240px;
+    }
+    .article-body .image.right {
+      float: right;
+      margin: 4px 0 14px 20px;
+      max-width: 240px;
+    }
+    .article-body::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    .table-scroll,
+    .table-wrap {
       width: 100%;
       overflow-x: auto;
       margin: 16px 0 22px;
       border: 1px solid #e2e8f0;
       border-radius: 10px;
     }
-    .article-table {
+    .article-body table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.92rem;
       text-align: left;
     }
-    .article-table th {
+    .article-body th {
       background: #ecfdf5;
       color: #065f46;
       font-weight: 700;
-      padding: 12px 14px;
+      padding: 11px 14px;
       border-bottom: 2px solid #a7f3d0;
     }
-    .article-table td {
+    .article-body td {
       padding: 11px 14px;
       border-bottom: 1px solid #e2e8f0;
       color: #334155;
       vertical-align: top;
+      overflow-wrap: anywhere;
     }
-    .article-table tr:last-child td {
+    .article-body tr:last-child td {
       border-bottom: none;
     }
-    .article-table tr:nth-child(even) td {
+    .article-body tr:nth-child(even) td {
       background: #f8fafc;
     }
-    .pdf-btn {
-      display: inline-block;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: #047857;
-      color: #ffffff;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .pdf-btn:hover {
-      background: #065f46;
+    /* Hindi & Arabic blocks from 10.html */
+    .abaqat-content { width: 100%; margin-bottom: 24px; overflow-wrap: anywhere; }
+    .abaqat-content .abaqat-title { font-size: 1.35rem; font-weight: 800; color: #0f172a; margin: 0 0 14px; line-height: 1.5; }
+    .abaqat-content .abaqat-heading { font-size: 1.2rem; font-weight: 800; color: #065f46; margin: 24px 0 12px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0; line-height: 1.5; }
+    .abaqat-content .abaqat-text { line-height: 1.85; margin: 0 0 14px; }
+    .abaqat-content .abaqat-label { margin: 14px 0 6px; line-height: 1.75; }
+    .abaqat-content .abaqat-arabic {
+      direction: rtl;
+      text-align: right;
+      unicode-bidi: plaintext;
+      font-family: "Amiri", "Tahoma", "Segoe UI", Arial, sans-serif;
+      font-size: 1.15rem;
+      line-height: 2.1;
+      background: #f8fafc;
+      border-right: 4px solid #0d9488;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 8px 0 16px;
+      color: #0f172a;
     }
     .img-card {
       border: 1px solid #e2e8f0;
@@ -168,6 +193,9 @@
       height: 230px;
       object-fit: cover;
       display: block;
+      margin: 0;
+      border: none;
+      border-radius: 0;
       background: #f8fafc;
     }
     .img-card-footer {
@@ -179,12 +207,7 @@
       border-top: 1px solid #e2e8f0;
     }
     .img-card-footer a {
-      color: #047857;
-      font-weight: 600;
       text-decoration: none;
-    }
-    .img-card-footer a:hover {
-      text-decoration: underline;
     }
     .back-bar {
       margin-top: 34px;
@@ -197,6 +220,14 @@
     .back-bar a {
       text-decoration: none;
     }
+    @media (max-width: 680px) {
+      .article-body .image.left,
+      .article-body .image.right {
+        float: none;
+        margin: 12px auto;
+        max-width: 100%;
+      }
+    }
   </style>
 </head>
 <body>
@@ -204,23 +235,13 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-title">अबक़ातुल अनवार</span>
+        <span class="brand-title">ABAQAT AL-ANWAR</span>
         <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
-        <span class="brand-badge">../en_index.html</span>
+        <span class="brand-badge">English</span>
       </a>
       <nav class="nav-links" aria-label="Navigation">
-        <a href="← Back to English Page" class="nav-home-tab">All Languages</a>
-        <a href="../index.html">        <p>Below are seven classic scholarly eulogies testifying to the unmatched stature of <em>‘Abaqat al-Anwar</em>:</p>
-
-        <ol>
-          <li><strong>Mirza Abul Fazl</strong> (<em>Safa al-Sudur</em>, pp. 99–100): Praised the author’s extraordinary command of Sunni Hadith literature and precision in refutation.</li>
-          <li><strong>Sayyid Muhsin Amin ‘Amuli</strong> (<em>A‘yan al-Shi‘ah</em>, Vol. 18, p. 371): Described <em>‘Abaqat</em> as “a bursting spring and free-flowing river of knowledge” revealing the vast erudition of its author.</li>
-          <li><strong>Shaikh Aqa Buzurg Tehrani</strong> (<em>Alamus-Shi‘ah</em>, Vol. 1, p. 348 &amp; <em>Musaffa al-Maqal</em>, p. 149): Declared it “the greatest of books compiled on the subject of Imamate from the outset of the Islamic era to the present.”</li>
-          <li><strong>Sheikh ‘Abbas Qummi</strong> (<em>Hadiyat al-Ahbab</em>, p. 177 &amp; <em>Fawa’id-e Razaviyyah</em>): Stated that since the advent of Islam, no book like <em>‘Abaqat</em> had been written, and such an achievement is impossible without divine <em>Tawfiq</em> and grace.</li>
-          <li><strong>Shaikh Muhammad ‘Ali Tabrizi</strong> (<em>Rayhanat al-Adab / Ahbab</em>): Highlighted the author’s unmatched mastery of Islamic bibliography and polemical rigor.</li>
-          <li><strong>Allamah ‘Abd al-Husayn Amini</strong> (<em>Al-Ghadeer</em>, Vol. 1, p. 156): Wrote that “the sweet fragrance of <em>‘Abaqat</em> has engulfed the whole world” and that anyone who studies it realizes “it is an open miracle.”</li>
-          <li><strong>Imam Ruhullah al-Khomeini</strong> (<em>Kashf al-Asrar</em>, p. 142): Commended Allamah Mir Hamid Hussain’s monumental contribution to defending the Imamate of the Ahl al-Bayt (AS).</li>
-        </ol></a>
+        <a href="../en_index.html" class="nav-home-tab">← Back to English Page</a>
+        <a href="../index.html">All Languages</a>
       </nav>
     </div>
   </header>
@@ -229,27 +250,63 @@
     <article class="article-shell">
       <header class="article-header">
         <span class="article-kicker">Scholarly Evaluation</span>
-        <h1 class="article-title">‘Abaqat al-Anwar — The Empirical Book of Shia Islam</h1>
-        <p class="article-source">स्रोत: <a href="en" target="_blank" rel="noopener noreferrer">en</a></p>
+        <h1 class="article-title">Abaqat al-Anwar – The Empirical Book of Shia Islam</h1>
+        <p class="article-source">Original page: <a href="https://alabaqat.com/9.html" target="_blank" rel="noopener noreferrer">https://alabaqat.com/9.html</a></p>
       </header>
 
       <div class="article-body">
-https://alabaqat.com/9.html
+
+
+
+<p></p><p>Abaqat al-Anwar is not only a greatest work on Imamat ever written but also perhaps as one of the greatest masterpieces of scholarship ever compiled on a doctrinal issue anywhere in the history of any religion.</p>
+<p><strong>Aqa Buzurg Tehrani</strong> says about the Abaqat al-Anwar: “It is the greatest of books compiled on the subject (ie. Imamat) from the outset of the Islamic era to the present.”</p>
+<p><strong>1-Mirza Abul Fazl Author of Shafa-us Sudur</strong></p>
+<p>Abaqat is the book by Mir Hamid Hussain, ‘The Great Sayed’, ‘The Perfect Mohaddis’, ‘The shining star of Hind’, ‘Pride of Lucknow’,  ‘The Last of Mutakallimin’, May Allah sends His Blessing on his Grave.<br/>
+Since the beginning of Ilm Kalam till the day of writing of this Book .No book has been written like it, Where the sayings of “ Excellence of Aimma Athar “ has been collected from the books of opponents themselves.<br/>
+Ref; Safa us sudur 99-100.</p>
+<p><strong>2-Sayed Mohsin Ameen Aamuli Author of Ayan-us Shia</strong></p>
+<p>The Book written in Persian Abqatul Anwar is such that, never a book has been written on this topic in the past as well as present. Shah Abdul Aziz Dehlavi the Author of Tuhfeh with different excuses has denied all those Ahadith which proves the Imamat of Ali (AS). The Author of Abaqat has established the continuity (Tawator) of those Ahadith from the books of Ahle Sunnat themselves. One can understand the comprehensives of the knowledge of the author. One of the volumes of Abaqat is regarding Hadith Tair. All the volumes are published from India. I have done study of it and found it is bursting spring and free flowing river of knowledge and then I realized the vastness of knowledge of the Author.<br/>
+Ayan-us Shia vol 18 p 371</p>
+<p><strong>3-Shaikh Buzurg Tehrani Author Az zariyah ila Tasanif Shia</strong></p>
+<p>“Abaqat al-Anwar: It is the greatest of books compiled on the subject (ie. Imamat) from the outset of the Islamic era to the present.”<br/>
+Alamus-shia Vol 1 p 348</p>
+<p>Sheikh Buzurg Tehrani writes at another place, “This book is one amongst Theology (Kalami), Narrators (Rijali)  and  History (Tarikhi) book. It contains knowedges which has not been discussed earlier in any of the books”.<br/>
+Mosaffal Makal fi musannaf fi ilm rijal p 149</p>
+<p><strong>4-Sheikh Abbas Qummi Author of Safinat-ul- Bihar</strong></p>
+<p>Since the advent of Islam till the present day, No book has been written like Abaqat .It is not possible to write such a book without Taufeeq and Grace from Allah and Special Attention of Wali ASR (AJTF).<br/>
+Hadeyatul ahbab p 177 and Fawaid-e- Razaviya</p>
+<p><strong>5-Mohaqaiq Shaikh Mohammed Ali Tabrezi Author of Rehant-ul- Ahbab</strong></p>
+<p>Whoever read Abaqat  will conclude the in Ilm Qalam especially on the topic of Imamat, since the advent of Islam till the day none has written such a book with such unique methodology. Such a comprehensive knowledge is possible only by the help Allah and attention of Wali Asr (AJTF)</p>
+<p><strong>6-Allameh Ameeni Author of Al- Ghadeer</strong></p>
+<p>Mir Hamid Hussain Hindi Lucknowi, who died in the year 1306 AH at the age of sixty, wrote two big volumes of Hadith Ghadeer comprising of 1080 pages. He wrote about the continuous chain of narrators and meaning of Hadith Ghadeer. These two volumes are bigger as compared to other volumes of Abaqat. The Great Sayed like his pure father was always eager and ready to defend the religion of Allah from the enemies of truth. They both were great signs of Ayat-e-Ilahi. Allah through him only has finalized the truth and clarified the way. The sweet smell of Abaqat has engulfed the whole world and their stories have reached Far East and west. Whoever studies the book will realize that it is an open miracle and falsehood cannot face. I have been greatly benefitted by various knowledge from the book<br/>
+Al Ghadeer Vol 1, page 156</p>
+<p><strong>7-Imam Al Khomeini author of Kashf-ul Asrar</strong></p>
+<p>The Like of Abaqat of Respected Sayed Mir Hamid Hussain has not been written so far. I have heard it is in 30 Volumes, In Iran only 15 Volumes are available. I have seen some about seven to eight volumes. New publications are on its way. It is compulsory on every person according to his capacity to see it publication and distribution, Before we lose this great encyclopedia. The enemy is in waiting for its destruction.<br/>
+Kashf-ul Asrar:  p 142</p>
+									<hr class="major" />
+
+									<h2>Interdum sed dapibus</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Magna etiam veroeros</h2>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+									<p>Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
+
+									<hr class="major" />
+
+									<h2>Lorem aliquam bibendum</h2>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+
+
       </div>
 
       <div class="back-bar">
-        <a href="← Back to English Page" class="btn btn-primary">All Languages</a>
-        <a href="../index.html" class="btn btn-secondary">        <p>Below are seven classic scholarly eulogies testifying to the unmatched stature of <em>‘Abaqat al-Anwar</em>:</p>
-
-        <ol>
-          <li><strong>Mirza Abul Fazl</strong> (<em>Safa al-Sudur</em>, pp. 99–100): Praised the author’s extraordinary command of Sunni Hadith literature and precision in refutation.</li>
-          <li><strong>Sayyid Muhsin Amin ‘Amuli</strong> (<em>A‘yan al-Shi‘ah</em>, Vol. 18, p. 371): Described <em>‘Abaqat</em> as “a bursting spring and free-flowing river of knowledge” revealing the vast erudition of its author.</li>
-          <li><strong>Shaikh Aqa Buzurg Tehrani</strong> (<em>Alamus-Shi‘ah</em>, Vol. 1, p. 348 &amp; <em>Musaffa al-Maqal</em>, p. 149): Declared it “the greatest of books compiled on the subject of Imamate from the outset of the Islamic era to the present.”</li>
-          <li><strong>Sheikh ‘Abbas Qummi</strong> (<em>Hadiyat al-Ahbab</em>, p. 177 &amp; <em>Fawa’id-e Razaviyyah</em>): Stated that since the advent of Islam, no book like <em>‘Abaqat</em> had been written, and such an achievement is impossible without divine <em>Tawfiq</em> and grace.</li>
-          <li><strong>Shaikh Muhammad ‘Ali Tabrizi</strong> (<em>Rayhanat al-Adab / Ahbab</em>): Highlighted the author’s unmatched mastery of Islamic bibliography and polemical rigor.</li>
-          <li><strong>Allamah ‘Abd al-Husayn Amini</strong> (<em>Al-Ghadeer</em>, Vol. 1, p. 156): Wrote that “the sweet fragrance of <em>‘Abaqat</em> has engulfed the whole world” and that anyone who studies it realizes “it is an open miracle.”</li>
-          <li><strong>Imam Ruhullah al-Khomeini</strong> (<em>Kashf al-Asrar</em>, p. 142): Commended Allamah Mir Hamid Hussain’s monumental contribution to defending the Imamate of the Ahl al-Bayt (AS).</li>
-        </ol></a>
+        <a href="../en_index.html" class="btn btn-primary">← Back to English Page</a>
+        <a href="../index.html" class="btn btn-secondary">All Languages</a>
       </div>
     </article>
   </main>
@@ -257,8 +314,8 @@ https://alabaqat.com/9.html
   <footer class="footer">
     <p>
       <strong>ABAQAT AL-ANWAR — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
-      आधिकारिक स्रोत: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
-      संपर्क: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+      Official Resource: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      Contact: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
     </p>
   </footer>
 
