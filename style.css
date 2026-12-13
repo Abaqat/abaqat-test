@@ -1191,3 +1191,30 @@ html[dir="rtl"] .fact-list li {
     height: 420px;
   }
 }
+
+/* Mobile Grid View: show 2+ books side-by-side inside Google Drive widget without overflow */
+.drive-frame-wrap {
+  width: 100%;
+  direction: ltr;
+  overflow: hidden;
+}
+
+@media (max-width: 680px) {
+  .drive-frame-wrap {
+    height: 460px;
+  }
+  .drive-box:not(.list-mode) .drive-frame {
+    width: 175%;
+    height: 805px;
+    transform: scale(0.571428);
+    transform-origin: top left;
+  }
+  .drive-box.list-mode .drive-frame-wrap {
+    height: 440px;
+  }
+  .drive-box.list-mode .drive-frame {
+    width: 100%;
+    height: 440px;
+    transform: none;
+  }
+}
