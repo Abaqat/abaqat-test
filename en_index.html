@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abaqat al-Anwar (English) — عبقات الأنوار في إمامة الأئمة الأطهار</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-title">ABAQAT AL-ANWAR</span>
+        <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
+        <span class="brand-badge">English</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigation">
+        <button type="button" class="nav-home-tab" id="homeTabBtn">Home</button>
+        <a href="#library">Library</a>
+        <a href="#articles">Articles</a>
+        <button type="button" id="backLangBtn">All Languages</button>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" class="hero-banner" aria-label="Featured Hadith Banner">
+    <div class="banner-inner">
+      <div class="banner-media">
+        <div class="banner-img-wrap">
+          <img src="images/abaqat-books.png" alt="Volumes of Abaqat al-Anwar" />
+        </div>
+        <span class="banner-caption"><em>Abaqat al-Anwar</em><br />Multivolume Masterpiece</span>
+      </div>
+
+      <div class="banner-hadith">
+        <span class="hadith-label">Hadith of Prophet Muhammad (PBUH)</span>
+        <p class="hadith-ar">«مَنْ كُنْتُ مَوْلَاهُ فَعَلِيٌّ مَوْلَاهُ»</p>
+        <p class="hadith-trans">“Of whomsoever I am Master (Mawla), ‘Ali is his Master (Mawla).”</p>
+        <p class="hadith-ref">Reference: <em>‘Abaqat al-Anwar fi Imamat al-A’immat al-Athar</em> — Hadith al-Ghadeer, Vol. 1, pp. 203–205 (confirming Tawatur via Jalal al-Din al-Suyuti)</p>
+      </div>
+
+      <div class="banner-media">
+        <div class="banner-img-wrap">
+          <img src="images/resting-place.png" alt="Resting place of Allamah Mir Hamid Hussain Lakhnawi at Ghufran Ma'ab Imambara, Lucknow" style="transform: scale(1.14);" />
+        </div>
+        <span class="banner-caption">Resting Place of<br />Mir Hamid Hussain Lakhnawi</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-container" id="mainContainer">
+    <section id="library" class="section">
+      <div class="section-header">
+        <h1 class="section-title">English Library — Google Drive Folder</h1>
+        <span class="section-subtitle">Browse and download books directly from the official Google Drive folder</span>
+      </div>
+      <div class="drive-box">
+        <div class="drive-toolbar">
+          <span class="drive-title">English Library — Google Drive Folder</span>
+          <div class="drive-actions">
+            <button type="button" id="driveGridBtn" class="drive-toggle-btn active">Grid View</button>
+            <button type="button" id="driveListBtn" class="drive-toggle-btn">List View</button>
+            <a href="https://drive.google.com/drive/folders/1icqFVg1yqO8U0wetZG7gNZ0KtpnFvNXS" target="_blank" rel="noopener noreferrer" class="drive-open-link">Open Folder ↗</a>
+          </div>
+        </div>
+        <iframe id="gdriveLibraryFrame" class="drive-frame" src="https://drive.google.com/embeddedfolderview?id=1icqFVg1yqO8U0wetZG7gNZ0KtpnFvNXS#grid" title="Abaqat al-Anwar English Library on Google Drive" loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <section id="articles" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Articles & Scholarly Tributes</h2>
+        <span class="section-subtitle">Adapted from alabaqat.com</span>
+      </div>
+      <div class="articles-grid" id="articlesGrid"></div>
+      <h3 class="sub-heading">Scholarly Eulogies</h3>
+      <div class="eulogy-grid" id="eulogyGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      <strong>ABAQAT AL-ANWAR — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
+      Official Resource: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      Contact: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+    </p>
+  </footer>
+
+  <script src="articles.js"></script>
+  <script>
+    /* =========================================================================
+       EASY CONTENT CONFIGURATION (EN)
+       1. Google Drive Folder ID: change LIBRARY_FOLDER_ID below
+       2. Add an article for this language: add an object to ARTICLES_DATA below
+          (Or add to articles.js to show an article on ALL language pages at once!)
+       3. Add a scholarly eulogy: add an object to EULOGIES_DATA below
+       4. Add a new section: add an object to CUSTOM_SECTIONS_DATA below
+       ========================================================================= */
+    const PAGE_LANG = 'en';
+    const LIBRARY_FOLDER_ID = '1icqFVg1yqO8U0wetZG7gNZ0KtpnFvNXS';
+    const DEFAULT_ARTICLE_LINK_TEXT = "Read Article";
+
+    /* To add a new article here, copy-paste this block inside ARTICLES_DATA:
+       {
+         title: 'New Article Title',
+         paragraphs: ['Brief summary of the article.'],
+         url: 'articles/new_article.html',
+         linkText: "Read Article"
+       },
+    */
+    const ARTICLES_DATA = [
+      {
+            "title": "The Empirical Book of Shia Islam",
+            "paragraphs": [
+                  "<strong><em>‘Abaqat al-Anwar fi Imamat al-A’immat al-Athar</em></strong> is widely regarded as one of the greatest masterpieces of Islamic scholarship on the subject of Imamate. Written in Persian by <strong>Allamah Mir Hamid Hussain Musavi Lakhnawi</strong>, it was authored as a comprehensive scholarly refutation of the seventh chapter of Shah ‘Abd al-‘Aziz Dehlavi’s <em>Tuhfah-ye Ithna ‘Ashariyyah</em>.",
+                  "In <em>Tuhfah</em>, Shah ‘Abd al-‘Aziz denied the traditions proving the Imamate of Imam ‘Ali (AS). In response, Allamah Mir Hamid Hussain established the unbroken continuity (<em>Tawatur</em>) and authentic chains of narration of those Prophetic Hadiths directly from classical Sunni primary sources."
+            ]
+      },
+      {
+            "title": "Biography of Allamah Mir Hamid Hussain Lakhnawi",
+            "facts": [
+                  {
+                        "label": "Full Name",
+                        "value": "Sayyid Mir Hamid Hussain Musavi Kintoori Lakhnawi Nishapuri"
+                  },
+                  {
+                        "label": "Born",
+                        "value": "4th Muharram 1246 AH (25 June 1830 CE) in Lucknow, India"
+                  },
+                  {
+                        "label": "Lineage & Teachers",
+                        "value": "Son of Mufti Sayyid Muhammad Quli Musavi; studied jurisprudence, theology (<em>Kalam</em>), and ethics under leading scholars of Lucknow"
+                  },
+                  {
+                        "label": "Passed Away",
+                        "value": "1306 AH (1888 CE) in Lucknow, at the age of sixty"
+                  },
+                  {
+                        "label": "Resting Place",
+                        "value": "Ghufran Ma’ab Imambara, Lucknow, India"
+                  }
+            ]
+      }
+];
+
+    const EULOGIES_DATA = [
+      {
+            "quote": "“‘Abaqat al-Anwar: It is the greatest of books compiled on the subject (i.e., Imamate) from the outset of the Islamic era to the present.”",
+            "author": "Shaikh Aqa Buzurg Tehrani",
+            "source": "<em>Alamus-Shia</em>, Vol. 1, p. 348"
+      },
+      {
+            "quote": "“I have done study of it and found it is a bursting spring and free-flowing river of knowledge, and then I realized the vastness of knowledge of the author.”",
+            "author": "Sayyid Muhsin Amin ‘Amuli",
+            "source": "<em>A‘yan al-Shia</em>, Vol. 18, p. 371"
+      },
+      {
+            "quote": "“Since the advent of Islam till the present day, no book has been written like ‘Abaqat. It is not possible to write such a book without Tawfiq and Grace from Allah.”",
+            "author": "Sheikh ‘Abbas Qummi",
+            "source": "<em>Hadiyat al-Ahbab</em>, p. 177 &amp; <em>Fawa’id-e Razaviyya</em>"
+      },
+      {
+            "quote": "“The sweet fragrance of ‘Abaqat has engulfed the whole world and its renown has reached Far East and West. Whoever studies the book will realize that it is an open miracle.”",
+            "author": "Allamah ‘Abd al-Husayn Amini",
+            "source": "<em>Al-Ghadeer</em>, Vol. 1, p. 156"
+      }
+];
+
+    const CUSTOM_SECTIONS_DATA = [];
+
+    (function () {
+      const articlesGrid = document.getElementById('articlesGrid');
+      const eulogyGrid = document.getElementById('eulogyGrid');
+      const mainContainer = document.getElementById('mainContainer');
+      const navLinks = document.getElementById('navLinks');
+      const backLangBtn = document.getElementById('backLangBtn');
+      const homeTabBtn = document.getElementById('homeTabBtn');
+      const driveFrame = document.getElementById('gdriveLibraryFrame');
+      const driveGridBtn = document.getElementById('driveGridBtn');
+      const driveListBtn = document.getElementById('driveListBtn');
+
+      function getAllArticles() {
+        const shared = (typeof SHARED_ARTICLES !== 'undefined' && Array.isArray(SHARED_ARTICLES))
+          ? SHARED_ARTICLES.filter(function (a) {
+              return !a.languages || a.languages.indexOf('all') !== -1 || a.languages.indexOf(PAGE_LANG) !== -1;
+            })
+          : [];
+        return ARTICLES_DATA.concat(shared);
+      }
+
+      function renderArticles() {
+        articlesGrid.innerHTML = '';
+        getAllArticles().forEach(function (art) {
+          const card = document.createElement('article');
+          card.className = 'card';
+          let contentHtml = '<h3>' + art.title + '</h3>';
+          if (art.paragraphs) {
+            art.paragraphs.forEach(function (p) { contentHtml += '<p>' + p + '</p>'; });
+          }
+          if (art.facts) {
+            contentHtml += '<ul class="fact-list">';
+            art.facts.forEach(function (f) { contentHtml += '<li><strong>' + f.label + ':</strong> ' + f.value + '</li>'; });
+            contentHtml += '</ul>';
+          }
+          if (art.url) {
+            contentHtml += '<a class="article-link" href="' + art.url + '">' + (art.linkText || DEFAULT_ARTICLE_LINK_TEXT) + ' &#8599;</a>';
+          }
+          card.innerHTML = contentHtml;
+          articlesGrid.appendChild(card);
+        });
+      }
+
+      function renderEulogies() {
+        eulogyGrid.innerHTML = '';
+        EULOGIES_DATA.forEach(function (eul) {
+          const card = document.createElement('article');
+          card.className = 'eulogy-card';
+          card.innerHTML =
+            '<p class="eulogy-quote">' + eul.quote + '</p>' +
+            '<div class="eulogy-author">' + eul.author + '</div>' +
+            '<div class="eulogy-source">' + eul.source + '</div>';
+          eulogyGrid.appendChild(card);
+        });
+      }
+
+      function renderCustomSections() {
+        CUSTOM_SECTIONS_DATA.forEach(function (sec) {
+          if (sec.showInNav) {
+            const link = document.createElement('a');
+            link.href = '#' + sec.id;
+            link.textContent = sec.title;
+            navLinks.insertBefore(link, backLangBtn);
+          }
+          const sectionEl = document.createElement('section');
+          sectionEl.id = sec.id;
+          sectionEl.className = 'section';
+          let cardsHtml = '';
+          (sec.cards || []).forEach(function (c) {
+            cardsHtml += '<article class="card"><h3>' + c.title + '</h3>';
+            (c.paragraphs || []).forEach(function (p) { cardsHtml += '<p>' + p + '</p>'; });
+            cardsHtml += '</article>';
+          });
+          sectionEl.innerHTML =
+            '<div class="section-header">' +
+              '<h2 class="section-title">' + sec.title + '</h2>' +
+              '<span class="section-subtitle">' + (sec.subtitle || '') + '</span>' +
+            '</div>' +
+            '<div class="articles-grid">' + cardsHtml + '</div>';
+          mainContainer.appendChild(sectionEl);
+        });
+      }
+
+      if (driveFrame && driveGridBtn && driveListBtn) {
+        driveGridBtn.addEventListener('click', function () {
+          driveFrame.src = 'https://drive.google.com/embeddedfolderview?id=' + LIBRARY_FOLDER_ID + '#grid';
+          driveGridBtn.classList.add('active');
+          driveListBtn.classList.remove('active');
+        });
+        driveListBtn.addEventListener('click', function () {
+          driveFrame.src = 'https://drive.google.com/embeddedfolderview?id=' + LIBRARY_FOLDER_ID + '#list';
+          driveListBtn.classList.add('active');
+          driveGridBtn.classList.remove('active');
+        });
+      }
+
+      renderArticles();
+      renderEulogies();
+      renderCustomSections();
+
+      homeTabBtn.addEventListener('click', function () {
+        window.location.href = 'index.html';
+      });
+
+      backLangBtn.addEventListener('click', function () {
+        window.location.href = 'index.html';
+      });
+    })();
+  </script>
+</body>
+</html>

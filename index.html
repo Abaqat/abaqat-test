@@ -165,6 +165,9 @@
     // 1. Set LIVE_NAVIGATION = true when pushing to GitHub Pages so language cards open directly.
     const LIVE_NAVIGATION = true;
 
+    // To add a new language page in the future:
+    // 1. Copy en_index.html as <code_index.html> (e.g., id_index.html) and update PAGE_LANG + LIBRARY_FOLDER_ID
+    // 2. Add one line below: { lang: 'Indonesian', native: 'Bahasa Indonesia', dir: 'ltr', subtitle: 'Indonesian Edition', route: 'id_index.html' }
     const LANGUAGES_DATA = [
       { lang: 'English',  native: 'English',  dir: 'ltr', subtitle: 'English Edition',    route: 'en_index.html' },
       { lang: 'Persian',  native: 'فارسی',    dir: 'rtl', subtitle: 'Persian (Original)', route: 'fa_index.html' },
