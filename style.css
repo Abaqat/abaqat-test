@@ -1227,3 +1227,24 @@ html[dir="rtl"] .fact-list li {
     transform: none;
   }
 }
+
+/* Larger readable font sizes for Urdu (Jameel Noori Nastaleeq renders smaller at 1rem) */
+html[lang="ur"] body {
+  font-size: 1.15rem;
+  line-height: 2.1;
+}
+html[lang="ur"] .card h3 {
+  font-size: 1.32rem;
+}
+html[lang="ur"] .card p,
+html[lang="ur"] .fact-list li,
+html[lang="ur"] .eulogy-quote {
+  font-size: 1.15rem;
+  line-height: 2.05;
+}
+html[lang="ur"] .hadith-trans {
+  font-size: 1.18rem;
+}
+html[lang="ur"] .article-link {
+  font-size: 0.98rem;
+}
