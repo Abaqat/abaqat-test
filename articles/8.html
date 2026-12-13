@@ -269,6 +269,28 @@
         max-width: 100%;
       }
     }
+
+    /* Full-screen width in desktop mode */
+    .topbar-inner,
+    .main-container,
+    .article-shell {
+      max-width: 100%;
+      width: 100%;
+    }
+    .topbar-inner {
+      padding: 10px 32px;
+    }
+    .main-container {
+      padding: 32px 40px 56px;
+    }
+    @media (max-width: 680px) {
+      .topbar-inner {
+        padding: 10px 14px;
+      }
+      .main-container {
+        padding: 20px 14px 40px;
+      }
+    }
   </style>
 </head>
 <body>
