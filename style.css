@@ -1158,3 +1158,36 @@ html[dir="rtl"] .fact-list li {
   border: 0;
   display: block;
 }
+
+/* Additional Cross-Device Responsiveness Safeguards */
+.main-container,
+.section,
+.card,
+.eulogy-card,
+.book-card,
+.link-card,
+.yt-card,
+.gallery-card,
+.drive-box {
+  min-width: 0;
+  max-width: 100%;
+}
+
+@media (max-width: 680px) {
+  .nav-links {
+    gap: 10px;
+  }
+  .nav-tabs {
+    gap: 4px;
+  }
+  .tab-btn {
+    padding: 6px 10px;
+    font-size: 0.82rem;
+  }
+  .section-title {
+    font-size: 1.18rem;
+  }
+  .drive-frame {
+    height: 420px;
+  }
+}
