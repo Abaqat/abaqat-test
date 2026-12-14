@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr" translate="no" class="notranslate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google" content="notranslate" />
+  <title>अबक़ात में लेखक की शैली और इसके खंड — अबक़ातुल अनवार</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../style.css" />
+  <style>
+    body {
+      font-family: 'Noto Sans Devanagari', 'Inter', "Segoe UI", Roboto, Arial, sans-serif;
+      color: #000000;
+      background-color: #ffffff;
+      line-height: 1.9;
+    }
+    .topbar-inner,
+    .main-container,
+    .article-shell {
+      max-width: 100%;
+      width: 100%;
+    }
+    .topbar-inner {
+      padding: 10px 32px;
+    }
+    .main-container {
+      padding: 32px 40px 56px;
+    }
+    .article-header {
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid #475569;
+    }
+    .article-kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #1e3a8a;
+      background: #eff6ff;
+      border: 1.5px solid #475569;
+      padding: 3px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .article-title {
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: #1e3a8a;
+      line-height: 1.38;
+      margin-bottom: 8px;
+    }
+    .article-source {
+      font-size: 0.88rem;
+      color: #000000;
+    }
+    .article-source a {
+      color: #1e3a8a;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .article-source a:hover {
+      text-decoration: underline;
+    }
+    .article-body {
+      font-size: 1.1rem;
+      color: #000000;
+      line-height: 1.9;
+    }
+    .article-body h1,
+    .article-body h2 {
+      font-size: 1.38rem;
+      font-weight: 800;
+      color: #1e3a8a;
+      margin: 28px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid #475569;
+      line-height: 1.45;
+    }
+    .article-body h3,
+    .article-body h4 {
+      font-size: 1.16rem;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 20px 0 10px;
+      line-height: 1.45;
+    }
+    .article-body p,
+    .article-body li,
+    .article-body strong,
+    .article-body em,
+    .article-body span {
+      color: #000000;
+    }
+    .article-body h1 strong,
+    .article-body h2 strong,
+    .article-body h3 strong,
+    .article-body h4 strong {
+      color: #1e3a8a;
+    }
+    .article-body p {
+      margin-bottom: 14px;
+      overflow-wrap: anywhere;
+    }
+    .article-body ul,
+    .article-body ol {
+      margin: 10px 0 18px 24px;
+      color: #000000;
+    }
+    .article-body li {
+      margin-bottom: 8px;
+      line-height: 1.85;
+    }
+    .ar-quote {
+      direction: rtl;
+      text-align: right;
+      unicode-bidi: plaintext;
+      font-family: 'Amiri', 'Scheherazade New', 'Noto Naskh Arabic', Tahoma, serif;
+      font-size: 1.3rem;
+      line-height: 2.15;
+      background: #f8fafc;
+      border: 1.5px solid #475569;
+      border-right: 4px solid #1e3a8a;
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin: 14px 0 18px;
+      color: #000000;
+    }
+    .article-body a {
+      color: #1e3a8a;
+      font-weight: 700;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+    .article-body img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin: 12px 0;
+      border: 2px solid #475569;
+    }
+    .img-float-left {
+      float: left;
+      margin: 4px 20px 14px 0;
+      max-width: 240px;
+    }
+    .article-body::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 16px 0 22px;
+      border: 2px solid #475569;
+      border-radius: 10px;
+    }
+    .article-body table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 1rem;
+      text-align: left;
+    }
+    .article-body th {
+      background: #eff6ff;
+      color: #1e3a8a;
+      font-weight: 700;
+      padding: 11px 14px;
+      border-bottom: 2px solid #475569;
+    }
+    .article-body td {
+      padding: 11px 14px;
+      border-bottom: 1px solid #64748b;
+      color: #000000;
+      vertical-align: top;
+      overflow-wrap: anywhere;
+    }
+    .article-body tr:last-child td {
+      border-bottom: none;
+    }
+    .article-body tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+    .pdf-btn {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #1e3a8a;
+      color: #ffffff !important;
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-decoration: none !important;
+      white-space: nowrap;
+    }
+    .pdf-btn:hover {
+      background: #172554;
+    }
+    .img-card {
+      border: 2px solid #475569;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+    }
+    .img-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+      margin: 0;
+      border: none;
+      border-radius: 0;
+      background: #f8fafc;
+    }
+    .img-card-footer {
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1.5px solid #475569;
+      color: #000000;
+    }
+    .img-card-footer a {
+      text-decoration: none;
+    }
+    .back-bar {
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 2px solid #475569;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .back-bar a {
+      text-decoration: none;
+    }
+    @media (max-width: 680px) {
+      .topbar-inner {
+        padding: 10px 14px;
+      }
+      .main-container {
+        padding: 20px 14px 40px;
+      }
+      .article-title {
+        font-size: 1.45rem;
+      }
+      .article-body {
+        font-size: 1.02rem;
+      }
+      .article-body h1,
+      .article-body h2 {
+        font-size: 1.2rem;
+      }
+      .ar-quote {
+        font-size: 1.15rem;
+        padding: 10px 12px;
+      }
+      .img-float-left {
+        float: none;
+        margin: 12px auto;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="../../index.html" class="brand">
+        <span class="brand-title">अबक़ातुल अनवार</span>
+        <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
+        <span class="brand-badge">हिन्दी</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigation">
+        <a href="../../hi_index.html" class="nav-home-tab">← हिन्दी पृष्ठ पर वापस</a>
+        <a href="../../index.html">सभी भाषाएँ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <article class="article-shell">
+      <header class="article-header">
+        <span class="article-kicker">शैली एवं संरचना</span>
+        <h1 class="article-title">अबक़ात में लेखक की शैली और इसके खंड</h1>
+        <p class="article-source">मूल पृष्ठ: <a href="https://alabaqat.com/5.html" target="_blank" rel="noopener noreferrer">https://alabaqat.com/5.html</a></p>
+      </header>
+
+      <div class="article-body">
+        <p><em>तुहफ़ा</em> के सातवें अध्याय में, जहाँ शाह अब्दुल अज़ीज़ ने शिया इमामत के सिद्धांत पर आक्रमण किया है, उन्होंने दावा किया कि शियाओं का दावा केवल क़ुरआन की छह आयतों और पैग़म्बर (स.) की बारह हदीसों पर आधारित है। इसी के अनुसार सैय्यद हामिद हुसैन ने अपनी पुस्तक दो भागों में लिखी:</p>
+        <ul>
+          <li><strong>पहला भाग:</strong> इमामत के क़ुरआनी आधार से संबंधित है (यह प्रकाशित नहीं हुआ है)।</li>
+          <li><strong>दूसरा भाग:</strong> पैग़म्बर (स.) की हदीसों में इमामत के आधार से संबंधित है।</li>
+        </ul>
+
+        <h2>दूसरे भाग के बारह खंड (अहादीस-ए-इमामत)</h2>
+        <p>दूसरे भाग में 12 खंड हैं, जिनमें से प्रत्येक खंड अली इब्न अबी तालिब (अ.स.) या अहलुल-बैत (अ.स.) से संबंधित उन बारह हदीसों की <strong>सनद</strong> (वर्णन-श्रृंखला) और <strong>दलालतः</strong> (अर्थ) पर चर्चा करता है जिन्हें शाह अब्दुल अज़ीज़ ने इमामत के समर्थन में मानने से इनकार किया था:</p>
+        <ol>
+          <li><strong>पहला खंड — हदीस-ए-ग़दीर (1):</strong> यह 3 खंडों में है; पहला खंड 1293/1876 में 1251 पृष्ठों में और शेष दो खंड 1294/1877 में 609 और 399 पृष्ठों में प्रकाशित हुए।</li>
+          <li><strong>दूसरा खंड — हदीस-ए-मंज़िलत (2):</strong> 1295/1878 में 977 पृष्ठों में प्रकाशित हुआ।</li>
+          <li><strong>तीसरा खंड — हदीस-ए-विलायत (3):</strong> 1303/1885 में 585 पृष्ठों में प्रकाशित हुआ।</li>
+          <li><strong>चौथा खंड — हदीस-ए-तैर (4):</strong> 1306/1888 में मतबआ-ए-बुस्तान, लखनऊ से 512 और 224 पृष्ठों के दो खंडों में प्रकाशित हुआ।</li>
+          <li><strong>पाँचवाँ खंड — हदीस-ए-मदीनतुल-इल्म (5):</strong> दो खंडों में है; पहला 1317/1899 में 745 पृष्ठों में और दूसरा 1327/1909 में 600 पृष्ठों में प्रकाशित हुआ।</li>
+          <li><strong>छठा खंड — हदीस-ए-तशबीह (6):</strong> 1301/1883 में 456 और 248 पृष्ठों के दो खंडों में प्रकाशित हुआ।</li>
+          <li><strong>सातवाँ खंड — हदीस-ए-मुनासबत (7):</strong> इसे सैय्यद मुहम्मद सईद बिन सैय्यद नासिर हुसैन बिन सैय्यद हामिद हुसैन ने पूरा किया, पर अभी तक प्रकाशित नहीं हुआ।</li>
+          <li><strong>आठवाँ खंड — हदीस-ए-नूर (8):</strong> 1303/1885 में मतबआ-ए-मशरिक़ुल-अनवार, लखनऊ से 786 पृष्ठों में प्रकाशित हुआ।</li>
+          <li><strong>नौवाँ खंड — हदीस-ए-रायत (9):</strong> अप्रकाशित।</li>
+          <li><strong>दसवाँ खंड — हदीस «अल-हक़्क़ु मअ अली व अली मअल-हक़्क़» (10):</strong> अप्रकाशित।</li>
+          <li><strong>ग्यारहवाँ खंड — हदीस-ए-मुक़ातला (11):</strong> अप्रकाशित।</li>
+          <li><strong>बारहवाँ खंड — हदीस-ए-सक़लैन एवं हदीस-ए-सफ़ीना (12):</strong> दो बड़े खंडों में प्रकाशित; पहला 1314/1896 में 664 पृष्ठों में और दूसरा 1351/1932 में 891 पृष्ठों में।</li>
+        </ol>
+
+        <h2>अल्लामा आक़ा बुज़ुर्ग तेहरानी का कथन</h2>
+        <p>सैय्यद हामिद हुसैन और उनकी कृति <em>अबक़ात</em> को प्रमुख शिया विद्वानों में अत्यंत उच्च सम्मान प्राप्त रहा है। मिर्ज़ा सैय्यद हसन शीराज़ी से लेकर समकालीन विद्वानों तक अनेक लोगों ने लेखक और इस महान ग्रंथ की प्रशंसा की है। <em>अज़-ज़रीआ इला तसानीफ़िश-शिया</em> के लेखक <strong>अल्लामा आक़ा बुज़ुर्ग तेहरानी</strong> लिखते हैं:</p>
+        <div class="ar-quote">من أكابر متكلمي الامامية وأعاظم علماء الشيعة المتبحرين في أوليات هذا القرن ، كان كثير التتبع ، واسع الاطلاع والإحاطة بالآثار والاخبار والتراث الإسلامي ، بلغ في ذلك مبلغا لم يبلغه أحد من معاصريه ولا المتأخرين عنه ، بل ولا كثير من أعلام القرون السابقة ، أفنى عمره الشريف في البحث عن اسرار الديانة والذب عن بيضة الإسلام وحوزة الدين الحنيف ، ولا أعهد في القرون المتأخرة من جاهد جهاده وبذل في سبيل الحقائق الراهنة طارفه وتلاده ، ولم تر عين الزمان في جميع الأمصار والاعصار مضاهيا له في تتبعه وكثرة اطلاعه ودقته وذكائه وشدة حفظه وضبطه.</div>
+        <p><strong>अनुवाद:</strong> “वे इस सदी के प्रारंभिक काल के महानतम इमामी मुतकल्लिमीन और गहन विद्वान शिया आलिमों में से थे। वे अत्यंत शोधशील थे और इस्लामी हदीसों व विरासत पर इतना व्यापक अधिकार रखते थे कि उनके समकालीन, परवर्ती विद्वान और यहाँ तक कि पिछली सदियों के अधिकांश प्रसिद्ध विद्वान भी उस स्थान तक नहीं पहुँच सके। उन्होंने अपना पूरा पावन जीवन धर्म के रहस्यों की खोज और इस्लाम की रक्षा में बिता दिया। परवर्ती सदियों में मुझे कोई ऐसा व्यक्ति ज्ञात नहीं जिसने उनके जैसा जिहाद किया हो और शाश्वत सत्य के मार्ग में अपना सब कुछ बलिदान कर दिया हो। समय ने सभी युगों और देशों में शोध, व्यापक ज्ञान, सूक्ष्मता, बुद्धिमत्ता और स्मरण-शक्ति में उनके समान कोई नहीं देखा।”</p>
+        <p><em>अबक़ात</em> के बारे में आक़ा बुज़ुर्ग तेहरानी कहते हैं: “यह इस्लामी युग के आरंभ से लेकर वर्तमान तक इस विषय (इमामत) पर संकलित पुस्तकों में सबसे महान है।” (13)</p>
+
+        <h2>अबक़ात में लेखक की शोध-शैली</h2>
+        <p><em>अबक़ातुल अनवार</em> फ़ारसी में लिखी गई क्योंकि शाह अब्दुल अज़ीज़ की <em>तुहफ़ा</em> भी फ़ारसी में थी। शाह अब्दुल अज़ीज़ ने केवल कुछ आयतों और बारह हदीसों को शिया इमामत का आधार बताकर कमज़ोर बहानों से उन्हें खारिज कर दिया था।</p>
+        <p><em>अबक़ात</em> के प्रकाशित भाग इन आठ हदीसों की सनद और अर्थ से संबंधित हैं। सैय्यद हामिद हुसैन की शैली यह है कि वे प्रत्येक हदीस को <strong>मुतवातिर</strong> सिद्ध करते हैं—सहाबा के समय से लेकर अपने युग तक की हर पीढ़ी के सुन्नी मुहद्दिसों के नाम, उनके द्वारा वर्णित हदीस के शब्द और सुन्नी रिजाल-शास्त्रियों द्वारा उनकी विश्वसनीयता के प्रमाण प्रस्तुत करते हैं।</p>
+        <p>सनद पर चर्चा के बाद वे हदीस के अर्थ (दलालतः) पर आते हैं और सुन्नी विद्वानों द्वारा उठाए गए सभी तर्कों का एक-एक करके तार्किक, सूक्ष्म और पूर्ण उत्तर देते हैं। उनका यह अध्ययन इतना गहन है कि पाठक को लगता है मानो तेरह सदियों की पूरी इस्लामी ज्ञान-परंपरा एक खुली किताब की तरह उनके सामने थी।</p>
+
+        <h2>ईरान में अबक़ात के पुनर्प्रकाशन</h2>
+        <ul>
+          <li><em>हदीस-ए-ग़दीर</em> की सनद से संबंधित पहला भाग 1369/1949 में तेहरान से 600 पृष्ठों में प्रकाशित हुआ।</li>
+          <li>बारहवाँ भाग (<em>हदीस-ए-सक़लैन</em> व <em>सफ़ीना</em>) 6 भागों और 3 खंडों में मुअस्ससा-ए-नश्र-ए-नफ़ाइस-ए-मख़्तूतात, इस्फ़हान से प्रकाशित हुआ।</li>
+          <li>लेखक की प्रथम पुण्यतिथि शताब्दी पर मदरसतुल-इमाम अल-महदी, क़ुम ने भारतीय लिथोग्राफ़ मुद्रण के ऑफ़सेट संस्करण प्रकाशित किए (विलायत 1406, तैर 1405, मदीनतुल-इल्म 1406, तशबीह 1406, नूर 1406)।</li>
+          <li>अल्लामा शैख़ ग़ुलाम रज़ा बुरूजरदी ने सभी संदर्भों के साथ एक नया संस्करण तैयार किया।</li>
+          <li>सैय्यद अली मीलानी ने <em>ख़ुलासतु अबक़ातिल-अनवार</em> का 10 खंडों में अरबी संक्षिप्त अनुवाद प्रकाशित किया।</li>
+        </ul>
+
+        <h2>संदर्भ एवं पादटिप्पणियाँ (References)</h2>
+        <ol>
+          <li><strong>हदीस-ए-ग़दीर:</strong> अल-हाकिम ने <em>मुस्तदरक</em> (3/109-110) में उल्लेख किया है कि अंतिम हज से लौटते समय ग़दीर-ए-ख़ुम में पैग़म्बर (स.) ने घोषणा की: <span dir="rtl">«من كنت مولاه فعلي مولاه»</span> (जिसका मैं मौला हूँ, अली भी उसके मौला हैं)। इसे तिर्मिज़ी, इब्ने माजा, हाकिम, अहमद बिन हंबल, अबू नईम, फ़ख़्रुद्दीन राज़ी, ख़तीब बग़दादी, नसाई, मुहिब्ब तबरी, इब्ने हजर असक़लानी, मुत्तक़ी हिंदी, इब्ने असीर, इब्ने क़ुतैबा, तहावी, मनावी, हैसमी और अली क़ारी ने भी दर्ज किया है।</li>
+          <li><strong>हदीस-ए-मंज़िलत:</strong> बुख़ारी और मुस्लिम में पैग़म्बर (स.) ने अली (अ.स.) से फ़रमाया: <span dir="rtl">«أما ترضى أن تكون مني بمنزلة هارون من موسى؟»</span> (क्या तुम इससे प्रसन्न नहीं हो कि तुम्हारा मुझसे वही स्थान हो जो हारून का मूसा से था?)। इसे तिर्मिज़ी, इब्ने माजा, हाकिम, अहमद, नसाई, इब्ने सअद, अबू नईम, ख़तीब, तबरी, इब्ने असीर, मुत्तक़ी हिंदी, हैसमी और मुहिब्ब तबरी ने दर्ज किया है।</li>
+          <li><strong>हदीस-ए-विलायत:</strong> तिर्मिज़ी (2/297) में दर्ज है: <span dir="rtl">«إن عليا مني وأنا منه، وهو ولي كل مؤمن بعدي»</span> (निश्चय ही अली मुझसे हैं और मैं अली से हूँ, और वे मेरे बाद हर मोमिन के वली हैं)। इसे अहमद, तयालिसी, हैसमी, ख़तीब, मुहिब्ब तबरी, मुत्तक़ी, इब्ने असीर, अबू नईम और नसाई ने भी दर्ज किया है।</li>
+          <li><strong>हदीस-ए-तैर:</strong> तिर्मिज़ी में वर्णित है कि पैग़म्बर (स.) ने पक्षी का भोजन करते समय प्रार्थना की: <span dir="rtl">«اللهم ائتني بأحب خلقك إليك يأكل معي هذا الطير فجاء علي عليه السلام فأكل معه»</span> (हे ईश्वर, अपनी सृष्टि में सबसे प्रिय व्यक्ति को भेज जो मेरे साथ यह पक्षी खाए; तब अली अ.स. आए और साथ खाया)। इसे हाकिम, अबू नईम, ख़तीब, मुहिब्ब तबरी, हैसमी, मुत्तक़ी और इब्ने असीर ने भी दर्ज किया है।</li>
+          <li><strong>हदीस-ए-मदीनतुल-इल्म:</strong> हाकिम ने <em>मुस्तदरक</em> (3/126-127) में दर्ज किया: <span dir="rtl">«أنا مدينة العلم وعلي بابها فمن أراد المدينة فليأت الباب»</span> (मैं ज्ञान का नगर हूँ और अली उसका द्वार हैं; जो नगर में आना चाहे वह द्वार से आए)। इसे ख़तीब, मुहिब्ब तबरी, मुत्तक़ी, इब्ने हजर, मनावी, हैसमी और इब्ने असीर ने भी दर्ज किया है।</li>
+          <li><strong>हदीस-ए-तशबीह:</strong> <span dir="rtl">«من أراد أن ينظر إلى آدم في علمه وإلى نوح في تقواه وإلى إبراهيم في حلمه وإلى موسى في بطشه وإلى عيسى في عبادته فلينظر إلى علي بن أبي طالب»</span> (जो आदम के ज्ञान, नूह की परहेज़गारी, इब्राहीम की सहनशीलता, मूसा की शक्ति और ईसा की भक्ति को देखना चाहे वह अली इब्न अबी तालिब को देखे)। इसे मुहिब्ब तबरी, मुत्तक़ी, इब्ने अबिल-हदीद, क़ुंदूज़ी, इब्ने असाकिर, फ़ख़्र राज़ी, इब्ने मग़ाज़िली और इब्ने सब्बाग़ ने दर्ज किया है।</li>
+          <li><strong>हदीस-ए-मुनासबत:</strong> <span dir="rtl">«من ناصب عليا الخلافة فهو كافر»</span> (जो ख़िलाफ़त के विषय में अली से शत्रुता रखे वह काफ़िर है)। इसे इब्ने मग़ाज़िली (मनाक़िब, पृ. 45) और अल्लामा ऐनी हैदराबादी ने दर्ज किया है।</li>
+          <li><strong>हदीस-ए-नूर:</strong> मुहिब्ब तबरी ने सलमान से वर्णन किया: <span dir="rtl">«كنت أنا وعلي نورا بين يدي الله تعالى قبل أن يخلق آدم عليه السلام بأربعة عشر ألف عام...»</span> (आदम अ.स. की सृष्टि से चौदह हज़ार वर्ष पूर्व मैं और अली ईश्वर के समक्ष एक नूर थे...)। अबक़ात के इस खंड में सुन्नी और शिया (कुलैनी, फ़ुरात कूफ़ी, सदूक़, मुफ़ीद, तूसी, रावंदी, हिल्ली, मजलिसि) की 55 रिवायतों पर चर्चा है।</li>
+          <li><strong>हदीस-ए-रायत (ख़ैबर):</strong> बुख़ारी व मुस्लिम में सहल बिन सअद से वर्णित है कि ख़ैबर के दिन पैग़म्बर (स.) ने फ़रमाया: <span dir="rtl">«لأعطين الراية غدا رجلا يفتح الله على يديه يحب الله ورسوله ويحبه الله ورسوله...»</span> (कल मैं ध्वज उस व्यक्ति को दूँगा जिसके हाथ से अल्लाह विजय देगा...) और आपने अली (अ.स.) की आँखों पर अपना लुआब लगाकर उन्हें ध्वज प्रदान किया।</li>
+          <li><strong>हदीस-ए-हक़्क़:</strong> तिर्मिज़ी (2/298) में दर्ज है: <span dir="rtl">«رحم الله عليا، اللهم أدر الحق معه حيث دار»</span> (अल्लाह अली पर दया करे; हे ईश्वर, सत्य को उधर मोड़ दे जिधर अली मुड़ें)। इसे हाकिम, ख़तीब, हैसमी और मुत्तक़ी ने भी दर्ज किया है।</li>
+          <li><strong>हदीस-ए-मुक़ातला:</strong> नसाई ने <em>ख़साइस</em> (पृ. 40) में अबू सईद ख़ुदरी से दर्ज किया कि पैग़म्बर (स.) ने कहा: <span dir="rtl">«إن منكم رجلا يقاتل الناس على تأويل القرآن كما قاتلت على تنزيله... ولكن خاصف النعل»</span> (तुममें से एक व्यक्ति क़ुरआन की व्याख्या पर युद्ध करेगा जैसे मैंने इसके अवतरण पर किया, और वह जूता सिलने वाला यानी अली है)।</li>
+          <li><strong>हदीस-ए-सफ़ीना:</strong> हाकिम ने <em>मुस्तदरक</em> (2/343, 3/150) में दर्ज किया: <span dir="rtl">«مثل أهل بيتي مثل سفينة نوح من ركبها نجا ومن تخلف عنها غرق»</span> (मेरे अहलुल-बैत का उदाहरण नूह की नाव जैसा है; जो उस पर सवार हुआ बच गया और जो पीछे रहा डूब गया)।</li>
+          <li>देखें: अल-सैय्यद अली अल-मीलानी, “अल-सैय्यद हामिद हुसैन व किताबुहु अल-अबक़ात”, <em>तुरासुना</em>, अंक 4 (रबीउल-अव्वल 1406 हि.), पृ. 144–156।</li>
+        </ol>
+      </div>
+
+      <div class="back-bar">
+        <a href="../../hi_index.html" class="btn btn-primary">← हिन्दी पृष्ठ पर वापस</a>
+        <a href="../../index.html" class="btn btn-secondary">सभी भाषाएँ</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>
+      <strong>अबक़ातुल अनवार — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
+      आधिकारिक स्रोत: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      संपर्क: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+    </p>
+  </footer>
+
+</body>
+</html>
