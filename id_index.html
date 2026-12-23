@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr" translate="no" class="notranslate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google" content="notranslate" />
+  <title>Abaqat al-Anwar (Bahasa Indonesia) — عبقات الأنوار في إمامة الأئمة الأطهار</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-title">ABAQAT AL-ANWAR</span>
+        <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
+        <span class="brand-badge">Bahasa Indonesia</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigation">
+        <button type="button" class="nav-home-tab" id="homeTabBtn">Beranda</button>
+        <a href="#library">Perpustakaan</a>
+        <a href="#articles">Artikel</a>
+        <button type="button" id="backLangBtn">Semua Bahasa</button>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" class="hero-banner" aria-label="Featured Hadith Banner">
+    <div class="banner-inner">
+      <div class="banner-media">
+        <div class="banner-img-wrap">
+          <img src="images/abaqat-books.png" alt="Volumes of Abaqat al-Anwar" />
+        </div>
+        <span class="banner-caption"><em>Abaqat al-Anwar</em><br />Mahakarya Multi-Jilid</span>
+      </div>
+
+      <div class="banner-hadith">
+        <span class="hadith-label">Hadis Nabi Muhammad SAW</span>
+        <p class="hadith-ar">«مَنْ كُنْتُ مَوْلَاهُ فَعَلِيٌّ مَوْلَاهُ»</p>
+        <p class="hadith-trans">“Barang siapa yang aku menjadi pemimpinnya (Mawla), maka ‘Ali adalah pemimpinnya (Mawla).”</p>
+        <p class="hadith-ref">Referensi: <em>‘Abaqat al-Anwar fi Imamat al-A’immat al-Athar</em> — Hadis Ghadir, Jilid 1, hlm. 203–205 (konfirmasi Tawatur melalui Jalal al-Din al-Suyuti)</p>
+      </div>
+
+      <div class="banner-media">
+        <div class="banner-img-wrap">
+          <img src="images/resting-place.png" alt="Resting place of Allamah Mir Hamid Hussain Lakhnawi at Ghufran Ma'ab Imambara, Lucknow" style="transform: scale(1.14);" />
+        </div>
+        <span class="banner-caption">Makam<br />Mir Hamid Hussain Lakhnawi</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-container" id="mainContainer">
+    <section id="library" class="section">
+      <div class="section-header">
+        <h1 class="section-title">Perpustakaan Indonesia — Folder Google Drive</h1>
+        <span class="section-subtitle">Jelajahi dan unduh buku langsung dari folder Google Drive resmi</span>
+      </div>
+      <div class="drive-box">
+        <div class="drive-toolbar">
+          <span class="drive-title">Perpustakaan Indonesia — Folder Google Drive</span>
+          <div class="drive-actions">
+            <button type="button" id="driveGridBtn" class="drive-toggle-btn active">Tampilan Grid</button>
+            <button type="button" id="driveListBtn" class="drive-toggle-btn">Tampilan Daftar</button>
+            <a href="https://drive.google.com/drive/folders/1icqFVg1yqO8U0wetZG7gNZ0KtpnFvNXS" target="_blank" rel="noopener noreferrer" class="drive-open-link">Buka Folder ↗</a>
+          </div>
+        </div>
+        <div class="drive-frame-wrap">
+          <iframe id="gdriveLibraryFrame" class="drive-frame" src="https://drive.google.com/embeddedfolderview?id=1icqFVg1yqO8U0wetZG7gNZ0KtpnFvNXS#grid" title="Abaqat al-Anwar Indonesian Library on Google Drive" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="articles" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Artikel & Pujian Para Ulama</h2>
+        <span class="section-subtitle">Diadaptasi dari alabaqat.com (tautan artikel sementara dibuka dalam bahasa Inggris hingga terjemahan Indonesia tersedia)</span>
+      </div>
+      <div class="articles-grid" id="articlesGrid"></div>
+      <h3 class="sub-heading">Testimoni & Pujian Para Ulama</h3>
+      <div class="eulogy-grid" id="eulogyGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      <strong>ABAQAT AL-ANWAR — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
+      Sumber Resmi: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      Kontak: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+    </p>
+  </footer>
+
+  <script src="articles.js"></script>
+  <script>
+    /* =========================================================================
+       EASY CONTENT CONFIGURATION (ID)
+       1. Google Drive Folder ID: replace LIBRARY_FOLDER_ID below with your
+          dedicated Indonesian Google Drive folder ID when ready.
+       2. Replace each article url below with articles/id/... when translated.
+       ========================================================================= */
+    const PAGE_LANG = 'id';
+    const LIBRARY_FOLDER_ID = '1icqFVg1yqO8U0wetZG7gNZ0KtpnFvNXS';
+    const DEFAULT_ARTICLE_LINK_TEXT = "Baca Artikel";
+
+    const ARTICLES_DATA = [
+      {
+            "title": "Ringkasan Lengkap Abaqat al-Anwar",
+            "paragraphs": [
+                  "Ringkasan menyeluruh struktur 12 jilid hadis dan sejarah penerbitan <em>‘Abaqat al-Anwar</em>."
+            ],
+            "url": "articles/id/10.html",
+            "linkText": "Baca Ringkasan Lengkap"
+      },
+      {
+            "title": "Kitab Ilmiah & Empiris Islam Syiah",
+            "paragraphs": [
+                  "<strong><em>‘Abaqat al-Anwar fi Imamat al-A’immat al-Athar</em></strong> diakui secara luas sebagai mahakarya terbesar tentang Imamah, disertai tujuh pujian ulama besar."
+            ],
+            "url": "articles/id/9.html",
+            "linkText": "Baca Artikel Lengkap"
+      },
+      {
+            "title": "Biografi Allamah Mir Hamid Hussain Lakhnawi",
+            "paragraphs": [
+                  "Biografi lengkap mencakup kelahirannya di Lucknow (1246 H / 1830 M), keluarga, para guru, 21 karya besar, dan Perpustakaan Naseriya."
+            ],
+            "url": "articles/id/biography.html",
+            "linkText": "Baca Biografi Lengkap"
+      },
+      {
+            "title": "Karya-Karya Lain Mir Hamid Hussain",
+            "paragraphs": [
+                  "Unduh PDF digital Risala e Taqayyah (Urdu), Shawaariq al-Nusoos (Inggris), dan Isteqsa al-Ifhaam (Inggris)."
+            ],
+            "url": "articles/id/otherwritings.html",
+            "linkText": "Lihat Karya"
+      },
+      {
+            "title": "Galeri Gambar Sejarah & Manuskrip",
+            "paragraphs": [
+                  "Foto arsip, manuskrip langka, dan tulisan tangan Allamah Mir Hamid Hussain Hindi."
+            ],
+            "url": "articles/id/images.html",
+            "linkText": "Lihat Gambar"
+      },
+      {
+            "title": "Hadis Ghadir — Tawatur & Faydh al-Qadeer",
+            "paragraphs": [
+                  "Konfirmasi tawatur melalui Jalal al-Din al-Suyuti, tanggapan terhadap Shah Abdul-Aziz Dehlavi, dan daftar perawi abad demi abad karya Syekh Abbas Qummi."
+            ],
+            "url": "articles/id/3.html",
+            "linkText": "Baca Artikel Lengkap"
+      },
+      {
+            "title": "Karya-Karya tentang Abaqat al-Anwar",
+            "paragraphs": [
+                  "<em>Khulasat ‘Abaqat al-Anwar</em> karya Sayyid ‘Ali al-Husayni al-Milani dan <em>Faydh al-Ghadeer</em> karya Syekh Abbas Qummi."
+            ],
+            "url": "articles/id/4.html",
+            "linkText": "Baca Artikel Lengkap"
+      },
+      {
+            "title": "Pendekatan Penulis dalam Abaqat & Bagian-Bagiannya",
+            "paragraphs": [
+                  "Rincian dua divisi utama, 12 pembahasan hadis, sejarah cetak ulang, metodologi penelitian, dan daftar rujukan."
+            ],
+            "url": "articles/id/5.html",
+            "linkText": "Baca Artikel Lengkap"
+      },
+      {
+            "title": "Pujian Para Ulama (Makarem Shirazi & Saeed Akhtar Rizvi)",
+            "paragraphs": [
+                  "Pujian lengkap dari Ayatullah al-Uzma Nasir Makarim Shirazi dan Allamah Sayyid Saeed Akhtar Rizvi (RA)."
+            ],
+            "url": "articles/id/6.html",
+            "linkText": "Baca Artikel Lengkap"
+      },
+      {
+            "title": "Mengapa Abaqat al-Anwar Ditulis",
+            "paragraphs": [
+                  "Konteks sejarah keilmuan Awadh dan sebelas bantahan terhadap <em>Tuhfah-ye Ithna ‘Ashariyyah</em> yang dihimpun oleh ‘Allamah Tabataba’i."
+            ],
+            "url": "articles/id/7.html",
+            "linkText": "Baca Artikel Lengkap"
+      },
+      {
+            "title": "Tuhfah-e-Ithna Ashariyyah dan Abaqat al-Anwar",
+            "paragraphs": [
+                  "Analisis komparatif dan tabel yang mengungkap klaim serta atribusi keliru dalam <em>Tuhfah-ye Ithna ‘Ashariyyah</em>."
+            ],
+            "url": "articles/id/8.html",
+            "linkText": "Baca Artikel Lengkap"
+      }
+];
+
+    const EULOGIES_DATA = [
+      {
+            "quote": "“‘Abaqat al-Anwar adalah kitab terbesar yang pernah disusun mengenai tema ini (Imamah) sejak awal era Islam hingga hari ini.”",
+            "author": "Syekh Aqa Buzurg Tehrani",
+            "source": "<em>Alamus-Shia</em>, Jilid 1, hlm. 348"
+      },
+      {
+            "quote": "“Saya telah mempelajarinya dan menemukannya bagai mata air yang memancar serta sungai ilmu yang mengalir deras; saat itulah saya menyadari keluasan ilmu penulisnya.”",
+            "author": "Sayyid Muhsin Amin ‘Amuli",
+            "source": "<em>A‘yan al-Shia</em>, Jilid 18, hlm. 371"
+      },
+      {
+            "quote": "“Sejak hadirnya Islam hingga kini, belum pernah ditulis kitab seperti ‘Abaqat. Tidak mungkin menulis kitab semacam ini tanpa taufiq dan karunia Allah.”",
+            "author": "Syekh ‘Abbas Qummi",
+            "source": "<em>Hadiyat al-Ahbab</em>, hlm. 177 &amp; <em>Fawa’id-e Razaviyya</em>"
+      },
+      {
+            "quote": "“Keharuman ‘Abaqat telah meliputi seluruh dunia dan kemasyhurannya menjangkau Timur dan Barat. Siapa pun yang mempelajarinya akan menyadari bahwa kitab ini adalah mukjizat nyata.”",
+            "author": "Allamah ‘Abd al-Husayn Amini",
+            "source": "<em>Al-Ghadeer</em>, Jilid 1, hlm. 156"
+      }
+];
+
+    const CUSTOM_SECTIONS_DATA = [];
+
+    (function () {
+      const articlesGrid = document.getElementById('articlesGrid');
+      const eulogyGrid = document.getElementById('eulogyGrid');
+      const mainContainer = document.getElementById('mainContainer');
+      const navLinks = document.getElementById('navLinks');
+      const backLangBtn = document.getElementById('backLangBtn');
+      const homeTabBtn = document.getElementById('homeTabBtn');
+      const driveFrame = document.getElementById('gdriveLibraryFrame');
+      const driveGridBtn = document.getElementById('driveGridBtn');
+      const driveListBtn = document.getElementById('driveListBtn');
+
+      function getAllArticles() {
+        const shared = (typeof SHARED_ARTICLES !== 'undefined' && Array.isArray(SHARED_ARTICLES))
+          ? SHARED_ARTICLES.filter(function (a) {
+              return !a.languages || a.languages.indexOf('all') !== -1 || a.languages.indexOf(PAGE_LANG) !== -1;
+            })
+          : [];
+        return ARTICLES_DATA.concat(shared);
+      }
+
+      function renderArticles() {
+        articlesGrid.innerHTML = '';
+        getAllArticles().forEach(function (art) {
+          const card = document.createElement('article');
+          card.className = 'card';
+          let contentHtml = '<h3>' + art.title + '</h3>';
+          if (art.paragraphs) {
+            art.paragraphs.forEach(function (p) { contentHtml += '<p>' + p + '</p>'; });
+          }
+          if (art.facts) {
+            contentHtml += '<ul class="fact-list">';
+            art.facts.forEach(function (f) { contentHtml += '<li><strong>' + f.label + ':</strong> ' + f.value + '</li>'; });
+            contentHtml += '</ul>';
+          }
+          if (art.url) {
+            contentHtml += '<a class="article-link" href="' + art.url + '">' + (art.linkText || DEFAULT_ARTICLE_LINK_TEXT) + ' &#8599;</a>';
+          }
+          card.innerHTML = contentHtml;
+          articlesGrid.appendChild(card);
+        });
+      }
+
+      function renderEulogies() {
+        eulogyGrid.innerHTML = '';
+        EULOGIES_DATA.forEach(function (eul) {
+          const card = document.createElement('article');
+          card.className = 'eulogy-card';
+          card.innerHTML =
+            '<p class="eulogy-quote">' + eul.quote + '</p>' +
+            '<div class="eulogy-author">' + eul.author + '</div>' +
+            '<div class="eulogy-source">' + eul.source + '</div>';
+          eulogyGrid.appendChild(card);
+        });
+      }
+
+      function renderCustomSections() {
+        CUSTOM_SECTIONS_DATA.forEach(function (sec) {
+          if (sec.showInNav) {
+            const link = document.createElement('a');
+            link.href = '#' + sec.id;
+            link.textContent = sec.title;
+            navLinks.insertBefore(link, backLangBtn);
+          }
+          const sectionEl = document.createElement('section');
+          sectionEl.id = sec.id;
+          sectionEl.className = 'section';
+          let cardsHtml = '';
+          (sec.cards || []).forEach(function (c) {
+            cardsHtml += '<article class="card"><h3>' + c.title + '</h3>';
+            (c.paragraphs || []).forEach(function (p) { cardsHtml += '<p>' + p + '</p>'; });
+            cardsHtml += '</article>';
+          });
+          sectionEl.innerHTML =
+            '<div class="section-header">' +
+              '<h2 class="section-title">' + sec.title + '</h2>' +
+              '<span class="section-subtitle">' + (sec.subtitle || '') + '</span>' +
+            '</div>' +
+            '<div class="articles-grid">' + cardsHtml + '</div>';
+          mainContainer.appendChild(sectionEl);
+        });
+      }
+
+      if (driveFrame && driveGridBtn && driveListBtn) {
+        driveGridBtn.addEventListener('click', function () {
+          driveFrame.src = 'https://drive.google.com/embeddedfolderview?id=' + LIBRARY_FOLDER_ID + '#grid';
+          driveGridBtn.classList.add('active');
+          driveListBtn.classList.remove('active');
+          driveFrame.closest('.drive-box').classList.remove('list-mode');
+        });
+        driveListBtn.addEventListener('click', function () {
+          driveFrame.src = 'https://drive.google.com/embeddedfolderview?id=' + LIBRARY_FOLDER_ID + '#list';
+          driveListBtn.classList.add('active');
+          driveGridBtn.classList.remove('active');
+          driveFrame.closest('.drive-box').classList.add('list-mode');
+        });
+      }
+
+      renderArticles();
+      renderEulogies();
+      renderCustomSections();
+
+      homeTabBtn.addEventListener('click', function () {
+        window.location.href = 'index.html';
+      });
+
+      backLangBtn.addEventListener('click', function () {
+        window.location.href = 'index.html';
+      });
+    })();
+  </script>
+</body>
+</html>
