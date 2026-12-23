@@ -87,7 +87,7 @@
         <div id="channelVideoGrid" class="yt-grid"></div>
       </div>
 
-     <div class="yt-subblock">
+      <div class="yt-subblock">
         <h3 class="sub-heading">Featured Videos from Other Channels</h3>
         <div class="yt-add-bar">
           <input type="text" id="ytTitleInput" class="input-field" placeholder="Video title (e.g., Hadith al-Ghadeer Lecture)" aria-label="Video title" />
@@ -168,17 +168,21 @@
     const LIVE_NAVIGATION = true;
 
     // To add a new language page in the future:
-    // 1. Copy en_index.html as <code_index.html> (e.g., id_index.html) and update PAGE_LANG + LIBRARY_FOLDER_ID
-    // 2. Add one line below: { lang: 'Indonesian', native: 'Bahasa Indonesia', dir: 'ltr', subtitle: 'Indonesian Edition', route: 'id_index.html' }
+    // 1. Add one line below with comingSoon: true until its <code_index.html> file is uploaded.
+    // 2. When <code_index.html> is ready, remove comingSoon: true (or set it to false) so the card opens directly.
     const LANGUAGES_DATA = [
-      { lang: 'English',  native: 'English',  dir: 'ltr', subtitle: 'English Edition',    route: 'en_index.html' },
-      { lang: 'Persian',  native: 'فارسی',    dir: 'rtl', subtitle: 'Persian (Original)', route: 'fa_index.html' },
-      { lang: 'Arabic',   native: 'العربية',  dir: 'rtl', subtitle: 'Arabic Edition',     route: 'ar_index.html' },
-      { lang: 'Hindi',    native: 'हिन्दी',    dir: 'ltr', subtitle: 'Hindi Edition',      route: 'hi_index.html' },
-      { lang: 'Urdu',     native: 'اردو',     dir: 'rtl', subtitle: 'Urdu Edition',       route: 'ur_index.html' },
-      { lang: 'Gujarati', native: 'ગુજરાતી',  dir: 'ltr', subtitle: 'Gujarati Edition',   route: 'gu_index.html' },
-      { lang: 'Bengali',  native: 'বাংলা',    dir: 'ltr', subtitle: 'Bengali Edition',    route: 'bn_index.html' },
-      { lang: 'French',   native: 'Français', dir: 'ltr', subtitle: 'French Edition',     route: 'fr_index.html' }
+      { lang: 'English',    native: 'English',          dir: 'ltr', subtitle: 'English Edition',    route: 'en_index.html' },
+      { lang: 'Persian',    native: 'فارسی',            dir: 'rtl', subtitle: 'Persian (Original)', route: 'fa_index.html' },
+      { lang: 'Arabic',     native: 'العربية',          dir: 'rtl', subtitle: 'Arabic Edition',     route: 'ar_index.html' },
+      { lang: 'Hindi',      native: 'हिन्दी',            dir: 'ltr', subtitle: 'Hindi Edition',      route: 'hi_index.html' },
+      { lang: 'Urdu',       native: 'اردو',             dir: 'rtl', subtitle: 'Urdu Edition',       route: 'ur_index.html' },
+      { lang: 'Gujarati',   native: 'ગુજરાતી',          dir: 'ltr', subtitle: 'Gujarati Edition',   route: 'gu_index.html' },
+      { lang: 'Bengali',    native: 'বাংলা',            dir: 'ltr', subtitle: 'Bengali Edition',    route: 'bn_index.html' },
+      { lang: 'French',     native: 'Français',         dir: 'ltr', subtitle: 'French Edition',     route: 'fr_index.html' },
+      { lang: 'Telugu',     native: 'తెలుగు',            dir: 'ltr', subtitle: 'Telugu Edition',     route: 'te_index.html', comingSoon: true },
+      { lang: 'Marathi',    native: 'मराठी',             dir: 'ltr', subtitle: 'Marathi Edition',    route: 'mr_index.html', comingSoon: true },
+      { lang: 'Punjabi',    native: 'ਪੰਜਾਬੀ',            dir: 'ltr', subtitle: 'Punjabi Edition',    route: 'pa_index.html', comingSoon: true },
+      { lang: 'Indonesian', native: 'Bahasa Indonesia', dir: 'ltr', subtitle: 'Indonesian Edition', route: 'id_index.html', comingSoon: true }
     ];
 
     // 2. Add more gallery photos here
@@ -195,7 +199,7 @@
 
     // 3. Put your YouTube Channel ID (starts with UC...) to auto-load your channel videos in a grid!
     const YOUTUBE_CONFIG = {
-      channelId: 'https://www.youtube.com/channel/UC9SQWqg2vIT-Uh3yJcPCqbQ'
+      channelId: 'YOUR_YOUTUBE_CHANNEL_ID'
     };
 
     // 4. Add videos from ANY other YouTube channel here (paste full YouTube URL or video ID)
@@ -315,10 +319,17 @@
         btn.className = 'lang-card';
         btn.innerHTML =
           '<span class="lang-native" dir="' + item.dir + '">' + item.native + '</span>' +
-          '<span class="lang-english">' + item.subtitle + '</span>';
+          '<span class="lang-english">' + item.subtitle + '</span>' +
+          (item.comingSoon ? '<span class="lang-path">Coming Soon</span>' : '');
 
         btn.addEventListener('click', function () {
-          if (LIVE_NAVIGATION) {
+          if (item.comingSoon) {
+            openModal({
+              title: item.native + ' (' + item.lang + ') — Coming Soon',
+              text: 'This language edition is currently being prepared. When ready, upload ' + item.route + ' and remove comingSoon: true from LANGUAGES_DATA in index.html.',
+              code: item.route
+            });
+          } else if (LIVE_NAVIGATION) {
             window.location.href = item.route;
           } else {
             openModal({
