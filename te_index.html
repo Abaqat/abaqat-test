@@ -70,11 +70,11 @@
           <div class="drive-actions">
             <button type="button" id="driveGridBtn" class="drive-toggle-btn active">గ్రిడ్ వీక్షణ</button>
             <button type="button" id="driveListBtn" class="drive-toggle-btn">లిస్ట్ వీక్షణ</button>
-            <a href="https://drive.google.com/drive/u/6/folders/15O48bKETHR_S-k7y8xpbsJwKoI7B2I8T" target="_blank" rel="noopener noreferrer" class="drive-open-link">ఫోల్డర్ తెరవండి ↗</a>
+            <a href="https://drive.google.com/drive/folders/15O48bKETHR_S-k7y8xpbsJwKoI7B2I8T" target="_blank" rel="noopener noreferrer" class="drive-open-link">ఫోల్డర్ తెరవండి ↗</a>
           </div>
         </div>
         <div class="drive-frame-wrap">
-          <iframe id="gdriveLibraryFrame" class="drive-frame" src="https://drive.google.com/drive/u/6/folders/15O48bKETHR_S-k7y8xpbsJwKoI7B2I8T#grid" title="Abaqat al-Anwar Telugu Library on Google Drive" loading="lazy"></iframe>
+          <iframe id="gdriveLibraryFrame" class="drive-frame" src="https://drive.google.com/embeddedfolderview?id=15O48bKETHR_S-k7y8xpbsJwKoI7B2I8T#grid" title="Abaqat al-Anwar Telugu Library on Google Drive" loading="lazy"></iframe>
         </div>
       </div>
     </section>
@@ -310,7 +310,7 @@
 
       if (driveFrame && driveGridBtn && driveListBtn) {
         driveGridBtn.addEventListener('click', function () {
-          driveFrame.src = 'https://drive.google.com/drive/u/6/folders/15O48bKETHR_S-k7y8xpbsJwKoI7B2I8T#grid';
+          driveFrame.src = 'https://drive.google.com/embeddedfolderview?id=' + LIBRARY_FOLDER_ID + '#grid';
           driveGridBtn.classList.add('active');
           driveListBtn.classList.remove('active');
           driveFrame.closest('.drive-box').classList.remove('list-mode');
