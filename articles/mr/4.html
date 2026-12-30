@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="mr" dir="ltr" translate="no" class="notranslate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google" content="notranslate" />
+  <title>अबाकातुल अनवार वरील साहित्य — अबाकातुल अनवार</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../style.css" />
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+    html,
+    body {
+      max-width: 100%;
+      overflow-x: hidden;
+      -webkit-text-size-adjust: 100%;
+    }
+    body {
+      font-family: 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      color: #000000;
+      background-color: #ffffff;
+      line-height: 1.85;
+      margin: 0;
+    }
+    .topbar-inner,
+    .main-container,
+    .article-shell {
+      max-width: 100%;
+      width: 100%;
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      padding: 12px clamp(14px, 3vw, 36px);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px 10px;
+      min-width: 0;
+      max-width: 100%;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .main-container {
+      padding: clamp(18px, 3vw, 36px) clamp(14px, 4vw, 44px) clamp(36px, 5vw, 60px);
+    }
+    .article-header {
+      margin-bottom: clamp(18px, 2.5vw, 26px);
+      padding-bottom: 16px;
+      border-bottom: 2px solid #475569;
+    }
+    .article-kicker {
+      display: inline-block;
+      font-size: clamp(0.74rem, 1.5vw, 0.82rem);
+      font-weight: 700;
+      color: #1e3a8a;
+      background: #eff6ff;
+      border: 1.5px solid #475569;
+      padding: 3px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .article-title {
+      font-size: clamp(1.32rem, 3vw, 1.9rem);
+      font-weight: 800;
+      color: #1e3a8a;
+      line-height: 1.4;
+      margin: 0 0 8px;
+      overflow-wrap: anywhere;
+    }
+    .article-source {
+      font-size: clamp(0.84rem, 1.6vw, 0.92rem);
+      color: #000000;
+      overflow-wrap: anywhere;
+    }
+    .article-source a {
+      color: #1e3a8a;
+      text-decoration: none;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+    .article-source a:hover {
+      text-decoration: underline;
+    }
+    .article-body {
+      font-size: clamp(0.96rem, 1.4vw, 1.08rem);
+      color: #000000;
+      line-height: 1.88;
+      overflow-wrap: anywhere;
+    }
+    .article-body h1,
+    .article-body h2 {
+      font-size: clamp(1.14rem, 2.2vw, 1.38rem);
+      font-weight: 800;
+      color: #1e3a8a;
+      margin: clamp(20px, 3vw, 28px) 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid #475569;
+      line-height: 1.45;
+      overflow-wrap: anywhere;
+    }
+    .article-body h3,
+    .article-body h4 {
+      font-size: clamp(1.04rem, 1.8vw, 1.16rem);
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 20px 0 10px;
+      line-height: 1.45;
+    }
+    .article-body p,
+    .article-body li,
+    .article-body strong,
+    .article-body em,
+    .article-body span {
+      color: #000000;
+    }
+    .article-body h1 strong,
+    .article-body h2 strong,
+    .article-body h3 strong,
+    .article-body h4 strong {
+      color: #1e3a8a;
+    }
+    .article-body p {
+      margin: 0 0 14px;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .article-body ul,
+    .article-body ol {
+      margin: 10px 0 18px clamp(18px, 3vw, 26px);
+      padding-left: 0;
+      color: #000000;
+    }
+    .article-body li {
+      margin-bottom: 8px;
+      line-height: 1.78;
+    }
+    .article-body blockquote {
+      background: #f8fafc;
+      border: 1.5px solid #475569;
+      border-left: 4px solid #1e3a8a;
+      padding: clamp(10px, 2vw, 14px) clamp(12px, 2.5vw, 18px);
+      border-radius: 8px;
+      margin: 14px 0;
+      color: #000000;
+    }
+    .ar-quote {
+      direction: rtl;
+      text-align: right;
+      unicode-bidi: plaintext;
+      font-family: 'Amiri', 'Noto Naskh Arabic', Tahoma, serif;
+      font-size: clamp(1.1rem, 2.2vw, 1.32rem);
+      line-height: 2.15;
+      background: #f8fafc;
+      border: 1.5px solid #475569;
+      border-right: 4px solid #1e3a8a;
+      padding: clamp(10px, 2vw, 14px) clamp(12px, 2.5vw, 18px);
+      border-radius: 8px;
+      margin: 12px 0 16px;
+      color: #000000;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .article-body hr.major {
+      border: none;
+      border-top: 2px solid #475569;
+      margin: 24px 0;
+    }
+    .article-body a {
+      color: #1e3a8a;
+      font-weight: 700;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+    .article-body a:hover {
+      color: #172554;
+    }
+    .article-body img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin: 12px 0;
+      border: 2px solid #475569;
+    }
+    .img-float-left {
+      float: left;
+      margin: 4px 20px 14px 0;
+      max-width: 240px;
+    }
+    .article-body::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    .table-scroll,
+    .table-wrap {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 16px 0 22px;
+      border: 2px solid #475569;
+      border-radius: 10px;
+    }
+    .article-body table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: clamp(0.86rem, 1.4vw, 0.96rem);
+      text-align: left;
+    }
+    .article-body th {
+      background: #eff6ff;
+      color: #1e3a8a;
+      font-weight: 700;
+      padding: 10px 12px;
+      border-bottom: 2px solid #475569;
+    }
+    .article-body td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #64748b;
+      color: #000000;
+      vertical-align: top;
+      overflow-wrap: anywhere;
+    }
+    .article-body tr:last-child td {
+      border-bottom: none;
+    }
+    .article-body tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+    .pdf-btn {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #1e3a8a;
+      color: #ffffff !important;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-decoration: none !important;
+      white-space: nowrap;
+    }
+    .pdf-btn:hover {
+      background: #172554;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+      gap: 18px;
+      margin: 14px 0;
+    }
+    .img-card {
+      border: 2px solid #475569;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+    }
+    .img-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+      margin: 0;
+      border: none;
+      border-radius: 0;
+      background: #f8fafc;
+    }
+    .img-card-footer {
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-top: 1.5px solid #475569;
+      color: #000000;
+    }
+    .img-card-footer a {
+      text-decoration: none;
+    }
+    .back-bar {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 2px solid #475569;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .back-bar a {
+      text-decoration: none;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .footer {
+      padding: 18px clamp(14px, 4vw, 36px);
+      text-align: center;
+      overflow-wrap: anywhere;
+    }
+
+    /* Tablet breakpoint */
+    @media (max-width: 1024px) {
+      .topbar-inner {
+        padding: 10px 20px;
+      }
+      .main-container {
+        padding: 24px 24px 48px;
+      }
+    }
+
+    /* Mobile breakpoint */
+    @media (max-width: 680px) {
+      .topbar-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 14px;
+        gap: 8px;
+      }
+      .nav-links {
+        width: 100%;
+      }
+      .nav-links a {
+        flex: 1 1 auto;
+        text-align: center;
+        min-height: 40px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .main-container {
+        padding: 18px 14px 36px;
+      }
+      .img-float-left {
+        float: none;
+        margin: 12px auto;
+        max-width: 100%;
+      }
+    }
+
+    /* Small phone breakpoint */
+    @media (max-width: 420px) {
+      .main-container {
+        padding: 14px 12px 32px;
+      }
+      .ar-quote {
+        font-size: 1.04rem;
+        line-height: 2.0;
+        padding: 10px 12px;
+      }
+      .back-bar {
+        flex-direction: column;
+      }
+      .back-bar a {
+        width: 100%;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="../../index.html" class="brand">
+        <span class="brand-title">अबाकातुल अनवार</span>
+        <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
+        <span class="brand-badge">मराठी</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigation">
+        <a href="../../mr_index.html" class="nav-home-tab">← मराठी मुख्यपृष्ठावर परत जा</a>
+        <a href="../../index.html">सर्व भाषा</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <article class="article-shell">
+      <header class="article-header">
+        <span class="article-kicker">संबंधित ग्रंथ</span>
+        <h1 class="article-title">अबाकातुल अनवार वरील साहित्य</h1>
+        <p class="article-source">मूळ पृष्ठ: <a href="https://alabaqat.com/4.html" target="_blank" rel="noopener noreferrer">https://alabaqat.com/4.html</a></p>
+      </header>
+
+      <div class="article-body">
+
+<h2>१ — <em>खुलासत अबाकातुल अनवार</em></h2>
+<p>सय्यद अली मिलानी यांनी <em>खुलासत अबाकातुल अनवार</em> चे दहा खंड प्रकाशित केले आहेत, जे या ग्रंथाचा अरबी भाषेतील संक्षिप्त अनुवाद आहे. <em>हदीस-ए-सकलैन</em> पासून सुरू होणारे पहिले दोन खंड १३९८ हिजरीत प्रकाशित झाले. बुन्याद-ए-बिअसत, तेहरान यांनी या <em>खुलासा</em> ची नवी आवृत्ती प्रकाशित केली असून, तिच्या दहा भागांमध्ये <em>हदीस-ए-सकलैन, हदीस-ए-सफीना, हदीस-ए-नूर</em> आणि <em>हदीस-ए-गदीर</em> यांची चर्चा आहे.</p>
+<p><strong>सय्यद अली अल-हुसैनी अल-मिलानी (अल्लाह त्यांना दीर्घायुष्य देवो) — <em>खुलासत अबाकातुल अनवार</em> चे लेखक</strong></p>
+
+<h2>२ — <em>फैजुल गदीर</em></h2>
+<p><strong>शेख अब्बास कुम्मी: या महान विद्वानांनी <em>‘अबाकात’</em> मधील <em>हदीस-ए-गदीर</em> च्या खंडाचा संक्षेप <em>फैजुल गदीर</em> या नावाने केला आहे.</strong></p>
+
+<p><strong>हे लक्षात घेण्यासारखे आहे की हदीस-ए-गदीरचे निवेदक आणि नोंद करणारे विद्वान हे अत्यंत प्रतिष्ठित इमाम, महान शास्त्रज्ञ, इस्लामचे शेख, थोर संशोधक, विश्वसनीय मुहद्दिस, प्रामाणिक अभ्यासक, हुफ्फाज (हाफिजचे बहुवचन — ज्या विद्वानांनी कुराण आणि/किंवा हदीस मुखोद्गत केल्या आहेत), निष्णात हदीस-समीक्षक, गुण व परिपूर्णतेचे स्रोत, हदीस आणि रिजाल शास्त्राचे संशोधक, दिराया आणि उसूल शास्त्राचे रक्षक, ज्येष्ठ नेते तसेच महान व प्रभावशाली विद्वान आहेत. त्यापैकी प्रमुख खालीलप्रमाणे आहेत:</strong></p>
+
+<h3>दुसऱ्या हिजरी शतकातील विद्वान:</h3>
+<ul>
+  <li>मुहम्मद बिन इस्हाक</li>
+  <li>मुअम्मर बिन राशिद, अबू उर्वाह अल-अज्दी</li>
+  <li>इस्राईल बिन यूनुस अल-सुबैई, अबू यूसुफ अल-कूफी</li>
+  <li>शुरैक बिन अब्दुल्लाह अल-काझी</li>
+  <li>मुहम्मद बिन जाफर अल-मदनी, गंदर म्हणून प्रसिद्ध</li>
+  <li>अल-वकी बिन अल-जर्राह बिन मुलैह अल-रवासी</li>
+  <li>अब्दुल्लाह बिन नुमैर अल-हमदानी</li>
+</ul>
+
+<h3>तिसऱ्या हिजरी शतकातील विद्वान:</h3>
+<ul>
+  <li>मुहम्मद बिन अब्दुल्लाह, अबू अहमद अल-जुबैरी अल-हब्बाल</li>
+  <li>यह्या बिन आदम बिन सुलेमान अल-उमवी</li>
+  <li>मुहम्मद बिन इद्रीस अल-शाफई</li>
+  <li>अस्वद बिन आमिर, शाझान अल-शामी</li>
+  <li>अब्दुर्रज्जाक बिन हम्माम अल-सनआनी</li>
+  <li>हुसैन बिन मुहम्मद अल-मरवजी</li>
+  <li>अल-फजल बिन दुकैन, अबू नुऐम अल-कूफी</li>
+  <li>अफ्फान बिन मुस्लिम अल-सफ्फार</li>
+  <li>सईद बिन मन्सूर अल-खुरासानी</li>
+  <li>इब्राहीम बिन अल-हज्जाज अल-शामी</li>
+  <li>अली बिन हकीम अल-इवादी</li>
+  <li>अली बिन मुहम्मद अल-तनफसी</li>
+  <li>हदबा बिन खालिद अल-बसरी</li>
+  <li>अब्दुल्लाह बिन मुहम्मद बिन अबी शैबा अल-अब्सी</li>
+  <li>उबैदुल्लाह बिन उमर अल-कवारीरी</li>
+  <li>इस्हाक बिन इब्राहीम अल-हंझली, इब्न राहवैह म्हणून प्रसिद्ध</li>
+  <li>उस्मान बिन मुहम्मद, अबुल-हसन बिन अबी शैबा</li>
+  <li>कुतैबा बिन सईद अल-बलखी</li>
+  <li>अहमद बिन मुहम्मद बिन हंबल अल-शैबानी</li>
+  <li>हारून बिन अब्दुल्लाह, अबू मूसा अल-हम्माल</li>
+  <li>मुहम्मद बिन बशार अल-अब्दी</li>
+  <li>मुहम्मद बिन अल-मुसन्ना, अबू मूसा अल-अंजी</li>
+  <li>अल-हसन बिन उर्फा अल-अब्दी</li>
+  <li>मुहम्मद बिन यह्या अल-जुहली</li>
+  <li>हज्जाज बिन यूसुफ अल-शाइर अल-बगदादी</li>
+  <li>इस्माईल बिन अब्दुल्लाह अल-इस्फहानी, समवैह म्हणून प्रसिद्ध</li>
+  <li>हसन बिन अली बिन अफ्फान अल-आमिरी</li>
+  <li>मुहम्मद बिन यझीद बिन माजा अल-कज्विनी</li>
+  <li>अहमद बिन यह्या अल-बलाजुरी</li>
+  <li>अब्दुल्लाह बिन मुस्लिम अल-दीनवरी, इब्न कुतैबा म्हणून प्रसिद्ध</li>
+  <li>मुहम्मद बिन ईसा बिन सूरा अल-तिर्मिजी</li>
+  <li>अहमद बिन अम्र अल-शैबानी, इब्न अबी आसिम म्हणून प्रसिद्ध</li>
+  <li>जकरिया बिन यह्या अल-खय्यात</li>
+  <li>अब्दुल्लाह बिन अहमद बिन मुहम्मद बिन हंबल अल-शैबानी</li>
+  <li>अली बिन मुहम्मद अल-मिसीसी</li>
+  <li>इब्राहीम बिन यूनुस अल-बगदादी, हरमी म्हणून प्रसिद्ध</li>
+  <li>अहमद बिन अम्र बिन अब्दुल-खालिक अल-बज्जार</li>
+</ul>
+
+<h3>चौथ्या हिजरी शतकातील विद्वान:</h3>
+<ul>
+  <li>अहमद बिन शुऐब अल-नसाई</li>
+  <li>हसन बिन सुफियान अल-नसवी</li>
+  <li>अहमद बिन अली, अबू याला अल-मौसिली</li>
+  <li>मुहम्मद बिन जरीर अल-तबरी</li>
+  <li>अब्दुल्लाह बिन मुहम्मद, अबुल-कासिम अल-बगवी</li>
+  <li>मुहम्मद बिन अली बिन अल-हुसैन बिन बशीर, अबू अब्दुल्लाह अल-जाहिद अल-हाकिम अल-तिर्मिजी</li>
+  <li>अहमद बिन सलामा अल-तहावी</li>
+  <li>अहमद बिन मुहम्मद बिन अब्द-रब्बिही, अबू अम्र अल-कुर्तुबी</li>
+  <li>हुसैन बिन इस्माईल अल-महामिली</li>
+  <li>अहमद बिन मुहम्मद बिन सईद, अबुल-अब्बास, इब्न उकदा म्हणून प्रसिद्ध</li>
+  <li>यह्या बिन अब्दुल्लाह अल-गबारी</li>
+  <li>दअलज बिन अहमद अल-संजरी</li>
+  <li>मुहम्मद बिन अब्दुल्लाह अल-बज्जार अल-शाफई</li>
+  <li>मुहम्मद बिन हय्यान अल-बुस्ती</li>
+  <li>सुलेमान बिन अहमद अल-तबरानी</li>
+  <li>अहमद बिन जाफर अल-कतीई</li>
+  <li>अली बिन उमर अल-दारकुत्नी</li>
+  <li>उबैदुल्लाह बिन अब्दुल्लाह, इब्न बत्ता म्हणून प्रसिद्ध</li>
+</ul>
+
+<h3>पाचव्या हिजरी शतकातील विद्वान:</h3>
+<ul>
+  <li>मुहम्मद बिन अब्दुल्लाह, अबू अब्दिल्लाह अल-हाकिम</li>
+  <li>अब्दुल-मलिक बिन मुहम्मद बिन इब्राहीम अल-खरकूशी</li>
+  <li>अहमद बिन अब्दुर्रहमान बिन अहमद अल-फारिसी अल-शिराजी</li>
+  <li>अहमद बिन मूसा बिन मर्दवैह अल-इस्फहानी</li>
+  <li>अहमद बिन मुहम्मद बिन याकूब, अबू अली मिस्कवैह</li>
+  <li>अहमद बिन मुहम्मद बिन इब्राहीम अल-सालबी</li>
+  <li>अहमद बिन अब्दुल्लाह, अबू नुऐम अल-इस्फहानी</li>
+  <li>इस्माईल बिन अली बिन अल-हुसैन बिन जंजवैह अल-राजी, इब्न अल-सम्मान म्हणून प्रसिद्ध</li>
+  <li>अहमद बिन अल-हुसैन बिन अली अल-बैहकी</li>
+  <li>यूसुफ बिन अब्दुल्लाह, इब्न अब्दुल-बर्र अल-नमरी अल-कुर्तुबी म्हणून प्रसिद्ध</li>
+  <li>अहमद बिन अली, अल-खतीब अल-बगदादी म्हणून प्रसिद्ध</li>
+  <li>अली बिन अहमद, अबुल-हसन अल-वाहिदी</li>
+  <li>मसूद बिन नासिर अल-सिजिस्तानी</li>
+  <li>अली बिन मुहम्मद अल-जिलाबी, इब्न अल-मगाजिली म्हणून प्रसिद्ध</li>
+  <li>उबैदुल्लाह बिन अब्दुल्लाह, अबुल-कासिम अल-हसकानी</li>
+  <li>अली बिन अल-हसन बिन अल-हुसैन अल-खिलाई</li>
+</ul>
+
+<h3>सहाव्या हिजरी शतकातील विद्वान:</h3>
+<ul>
+  <li>मुहम्मद बिन मुहम्मद, अबू हामिद अल-गझाली</li>
+  <li>अल-हुसैन बिन मसूद अल-बगवी</li>
+  <li>रझीन बिन मुआविया अल-अब्दरी</li>
+  <li>अहमद बिन मुहम्मद अल-आसिमी</li>
+  <li>महमूद बिन उमर अल-जमखशरी</li>
+  <li>मुहम्मद बिन अली बिन इब्राहीम, अबुल-फतह अल-नतंजी</li>
+  <li>मुवफ्फक बिन अहमद, अबुल-मुअय्यद, अख्तब ख्वारझम म्हणून प्रसिद्ध</li>
+  <li>उमर बिन मुहम्मद बिन खिझ्र अल-अर्दबीली, अल-मुल्ला म्हणून प्रसिद्ध</li>
+  <li>अली बिन अल-हसन बिन हिबतुल्लाह, इब्न असाकिर अल-दिमश्की म्हणून प्रसिद्ध</li>
+  <li>मुहम्मद बिन उमर बिन अहमद बिन अबू मूसा अल-मदीनी अल-इस्फहानी</li>
+  <li>फजलुल्लाह बिन अबी सईद, अल-हसन बिन अल-हसन अल-तुरबश्ती</li>
+  <li>असअद बिन महमूद बिन खलफ, अबुल-फतह अल-इजली</li>
+</ul>
+
+<h3>सातव्या हिजरी शतकातील विद्वान:</h3>
+<ul>
+  <li>मुहम्मद बिन उमर अल-राजी</li>
+  <li>मुबारक बिन मुहम्मद बिन मुहम्मद, अबुस-सआदात, इब्न अल-असीर म्हणून प्रसिद्ध</li>
+  <li>अली बिन मुहम्मद बिन मुहम्मद बिन अब्दुल-करीम अल-जजरी, अबुल-हसन (हे देखील इब्न अल-असीर म्हणून प्रसिद्ध)</li>
+  <li>मुहम्मद बिन अब्दुल-वाहिद अल-मकदिसी अल-हंबली</li>
+  <li>मुहम्मद बिन तल्हा अल-नुसैबी</li>
+  <li>यूसुफ बिन मुहम्मद, अबुल-हज्जाज अल-बलवी, इब्न अल-शेख म्हणून प्रसिद्ध</li>
+  <li>यूसुफ बिन कजगली, इब्न अल-जौजी यांचे नातू</li>
+  <li>मुहम्मद बिन यूसुफ अल-गंजी अल-शाफई</li>
+  <li>अब्दुर्रज्जाक बिन रिज्कुल्लाह अल-रसअनी</li>
+  <li>यह्या बिन शरफ अल-नववी</li>
+  <li>अहमद बिन अब्दुल्लाह, मुहिब्बुद्दीन, अल-तबरी अल-मक्की</li>
+  <li>इब्राहीम बिन अब्दुल्लाह अल-विसाबी अल-यमनी अल-शाफई</li>
+</ul>
+
+<h3>आठव्या हिजरी शतकातील विद्वान:</h3>
+<ul>
+  <li>इब्राहीम बिन मुहम्मद अल-हमवैनी</li>
+  <li>अहमद बिन मुहम्मद बिन अहमद, अलाउद्दौला अल-सिमनानी</li>
+  <li>यूसुफ बिन अब्दुर्रहमान अल-मिज्जी</li>
+  <li>हसन बिन हुसैन, निजामुद्दीन अल-आरज अल-निशापुरी</li>
+  <li>मुहम्मद बिन अब्दुल्लाह, वलीउद्दीन अल-खतीब</li>
+  <li>उमर बिन मुजफ्फर बिन उमर, अबू हफ्स अल-मअर्री अल-हलबी, इब्न अल-वर्दी म्हणून प्रसिद्ध</li>
+  <li>अहमद बिन अब्दुल-कादिर बिन मक्तूम, ताजुद्दीन अल-कैसी अल-नहवी</li>
+  <li>मुहम्मद बिन यूसुफ अल-जरंदी</li>
+  <li>मुहम्मद बिन मसूद अल-काजरूनी</li>
+  <li>अब्दुल्लाह बिन असअद बिन अली अल-यमनी अल-याफई</li>
+  <li>इस्माईल बिन उमर अल-दिमश्की, इब्न कसीर म्हणून प्रसिद्ध</li>
+  <li>उमर बिन अल-हसन, अबू हफ्स अल-मरागी</li>
+  <li>अली बिन शिहाबुद्दीन अल-हमदानी</li>
+  <li>मुहम्मद बिन अब्दुल्लाह बिन अहमद अल-मकदिसी</li>
+  <li>मुहम्मद बिन अहमद अल-फरगानी</li>
+</ul>
+
+<h3>नवव्या हिजरी शतकातील विद्वान:</h3>
+<ul>
+  <li>मुहम्मद बिन मुहम्मद, ख्वाजा पारसा म्हणून प्रसिद्ध</li>
+  <li>मुहम्मद बिन मुहम्मद, शम्सुद्दीन अल-जजरी</li>
+  <li>अहमद बिन अली बिन अब्दुल-कादिर अल-मकरीजी</li>
+  <li>शिहाबुद्दीन बिन शम्सुद्दीन अल-दौलताबादी</li>
+  <li>अहमद बिन अली बिन मुहम्मद, इब्न हजर अल-अस्कलानी म्हणून प्रसिद्ध</li>
+  <li>अली बिन मुहम्मद बिन अहमद, इब्न अल-सब्बाग अल-मालिकी अल-मक्की म्हणून प्रसिद्ध</li>
+  <li>महमूद बिन अहमद अल-ऐनी अल-हनफी</li>
+  <li>हुसैन बिन मुईनुद्दीन अल-यज्दी अल-मैबुदी</li>
+  <li>अब्दुल्लाह बिन अब्दुर्रहमान, असील अल-दीन अल-मुहद्दिस म्हणून प्रसिद्ध</li>
+  <li>फजलुल्लाह बिन रूझबहान बिन फजलुल्लाह अल-खुंजी अल-शिराजी</li>
+</ul>
+
+<h3>दहाव्या हिजरी शतकातील विद्वान:</h3>
+<ul>
+  <li>अली बिन अब्दुल्लाह, नूरुद्दीन अल-समहूदी</li>
+  <li>अब्दुर्रहमान बिन अबी बक्र, जलालुद्दीन अल-सुयूती</li>
+  <li>अताउल्लाह बिन फजलुल्लाह अल-शिराजी, जमालुद्दीन अल-मुहद्दिस म्हणून प्रसिद्ध</li>
+  <li>अब्दुल-वहाब बिन मुहम्मद, रफीउद्दीन अहमद</li>
+  <li>अहमद बिन मुहम्मद बिन अली बिन हजर अल-हैसमी अल-मक्की</li>
+  <li>अली बिन हुसामुद्दीन अल-मुत्तकी</li>
+  <li>मुहम्मद ताहिर अल-फत्तनी</li>
+  <li>मिर्झा मखदूम बिन अब्दुल-बाकी</li>
+</ul>
+
+<h3>अकराव्या हिजरी शतकातील विद्वान:</h3>
+<ul>
+  <li>अली बिन सुलतान मुहम्मद अल-हरवी, अल-कारी म्हणून प्रसिद्ध</li>
+  <li>मुहम्मद बिन अब्दुर्रऊफ बिन ताजुल-आरिफीन अल-मुनावी</li>
+  <li>शेख बिन अब्दुल्लाह अल-अयदरूस अल-यमनी</li>
+  <li>महमूद बिन मुहम्मद बिन अली अल-शेखानी अल-कादिरी अल-मदनी</li>
+  <li>अली बिन इब्राहीम बिन अहमद बिन अली, नूरुद्दीन अल-हलबी</li>
+  <li>अहमद बिन अल-फजल बिन मुहम्मद, बाकसीर अल-मक्की</li>
+  <li>अब्दुल-हक बिन सैफुद्दीन अल-बुखारी अल-देहलवी</li>
+  <li>मुहम्मद बिन मुहम्मद अल-मिस्री</li>
+  <li>मुहम्मद बिन सफीउद्दीन, जाफर, महबूब-ए-आलम म्हणून प्रसिद्ध</li>
+  <li>सालेह बिन महदी अल-मुकबिली</li>
+</ul>
+
+<h3>बाराव्या हिजरी शतकातील विद्वान:</h3>
+<ul>
+  <li>मुहम्मद बिन अब्दुर्रसूल अल-बरजंजी अल-मदनी</li>
+  <li>हुसामुद्दीन बिन मुहम्मद बायजीद अल-सहारनपुरी</li>
+  <li>मिर्झा मुहम्मद बिन मोतमिद खान अल-बदख्शानी</li>
+  <li>मुहम्मद सद्र आलम, <em>मआरिजुल-उला</em> चे लेखक</li>
+  <li>वलीउल्लाह अहमद बिन अब्दुर्रहीम अल-देहलवी</li>
+  <li>मुहम्मद बिन इस्माईल बिन सालाह अल-अमीर अल-यमनी अल-सनआनी</li>
+  <li>मुहम्मद बिन अली अल-सब्बान</li>
+  <li>इब्राहीम बिन मरई बिन अतिय्या अल-शबरखिती अल-मालिकी</li>
+  <li>अहमद बिन अब्दुल-कादिर अल-इजली</li>
+</ul>
+
+<h3>तेराव्या हिजरी शतकातील विद्वान:</h3>
+<ul>
+  <li>रशीदुद्दीन खान अल-देहलवी</li>
+  <li>अल-मौलवी मुहम्मद मुबीन अल-लखनवी</li>
+  <li>मुहम्मद सलीम अल-बुखारी अल-देहलवी</li>
+  <li>अल-मौलवी वलीउल्लाह अल-लखनवी</li>
+  <li>अल-मौलवी हैदर अली अल-फैजाबादी</li>
+</ul>
+
+<p><strong>संदर्भ: <em>फैजुल कदीर</em>, पृष्ठे १७४–१८२.</strong></p>
+
+
+      </div>
+
+      <div class="back-bar">
+        <a href="../../mr_index.html" class="btn btn-primary">← मराठी मुख्यपृष्ठावर परत जा</a>
+        <a href="../../index.html" class="btn btn-secondary">सर्व भाषा</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>
+      <strong>अबाकातुल अनवार — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
+      अधिकृत स्रोत: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      संपर्क: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+    </p>
+  </footer>
+
+</body>
+</html>
