@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="mr" dir="ltr" translate="no" class="notranslate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google" content="notranslate" />
+  <title>अबाकातुल अनवार (मराठी) — عبقات الأنوار في إمامة الأئمة الأطهار</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-title">अबाकातुल अनवार</span>
+        <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
+        <span class="brand-badge">मराठी</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigation">
+        <button type="button" class="nav-home-tab" id="homeTabBtn">मुख्यपृष्ठ</button>
+        <a href="#library">ग्रंथालय</a>
+        <a href="#articles">लेख</a>
+        <button type="button" id="backLangBtn">सर्व भाषा</button>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" class="hero-banner" aria-label="Featured Hadith Banner">
+    <div class="banner-inner">
+      <div class="banner-media">
+        <div class="banner-img-wrap">
+          <img src="images/abaqat-books.png" alt="Volumes of Abaqat al-Anwar" />
+        </div>
+        <span class="banner-caption"><em>अबाकातुल अनवार</em><br />बहुखंडीय महान ग्रंथ</span>
+      </div>
+
+      <div class="banner-hadith">
+        <span class="hadith-label">प्रेषित मुहम्मद (स.अ.व.) यांची हदीस</span>
+        <p class="hadith-ar">«مَنْ كُنْتُ مَوْلَاهُ فَعَلِيٌّ مَوْلَاهُ»</p>
+        <p class="hadith-trans">“ज्याचा मी मौला (अधिकारी/स्वामी) आहे, त्याचा अली मौला आहे.”</p>
+        <p class="hadith-ref">संदर्भ: <em>‘अबाकातुल अनवार फी इमामतिल अइम्मतिल अतहार’</em> — हदीस-ए-गदीर, खंड १, पृष्ठे २०३–२०५ (जलालुद्दीन सुयूती यांच्याद्वारे तवातुरची पुष्टी)</p>
+      </div>
+
+      <div class="banner-media">
+        <div class="banner-img-wrap">
+          <img src="images/resting-place.png" alt="Resting place of Allamah Mir Hamid Hussain Lakhnawi at Ghufran Ma'ab Imambara, Lucknow" style="transform: scale(1.14);" />
+        </div>
+        <span class="banner-caption">मीर हामिद हुसैन लखनवी<br />यांचे विश्रांतीस्थळ</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-container" id="mainContainer">
+    <section id="library" class="section">
+      <div class="section-header">
+        <h1 class="section-title">मराठी ग्रंथालय — Google Drive फोल्डर</h1>
+        <span class="section-subtitle">अधिकृत Google Drive फोल्डरमधून पुस्तके थेट पहा आणि डाउनलोड करा</span>
+      </div>
+      <div class="drive-box">
+        <div class="drive-toolbar">
+          <span class="drive-title">मराठी ग्रंथालय — Google Drive फोल्डर</span>
+          <div class="drive-actions">
+            <button type="button" id="driveGridBtn" class="drive-toggle-btn active">ग्रिड दृश्य</button>
+            <button type="button" id="driveListBtn" class="drive-toggle-btn">यादी दृश्य</button>
+            <a href="https://drive.google.com/drive/folders/1icqFVg1yqO8U0wetZG7gNZ0KtpnFvNXS" target="_blank" rel="noopener noreferrer" class="drive-open-link">फोल्डर उघडा ↗</a>
+          </div>
+        </div>
+        <div class="drive-frame-wrap">
+          <iframe id="gdriveLibraryFrame" class="drive-frame" src="https://drive.google.com/embeddedfolderview?id=1icqFVg1yqO8U0wetZG7gNZ0KtpnFvNXS#grid" title="Abaqat al-Anwar Marathi Library on Google Drive" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="articles" class="section">
+      <div class="section-header">
+        <h2 class="section-title">लेख आणि विद्वानांच्या प्रशंसा</h2>
+        <span class="section-subtitle">alabaqat.com वरून मराठीत अनुवादित संपूर्ण लेख</span>
+      </div>
+      <div class="articles-grid" id="articlesGrid"></div>
+      <h3 class="sub-heading">विद्वानांच्या प्रशंसा</h3>
+      <div class="eulogy-grid" id="eulogyGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      <strong>ABAQAT AL-ANWAR — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
+      अधिकृत स्रोत: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      संपर्क: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+    </p>
+  </footer>
+
+  <script src="articles.js"></script>
+  <script>
+    /* =========================================================================
+       EASY CONTENT CONFIGURATION (MR)
+       1. Google Drive Folder ID: replace LIBRARY_FOLDER_ID below with your
+          dedicated Marathi Google Drive folder ID when ready.
+       2. Replace each article url below with articles/mr/... when translated.
+       ========================================================================= */
+    const PAGE_LANG = 'mr';
+    const LIBRARY_FOLDER_ID = '1icqFVg1yqO8U0wetZG7gNZ0KtpnFvNXS';
+    const DEFAULT_ARTICLE_LINK_TEXT = "लेख वाचा";
+
+    const ARTICLES_DATA = [
+      {
+            "title": "अबाकातुल अनवार — संपूर्ण सारांश आणि रचना",
+            "paragraphs": [
+                  "१२ हदीस खंडांची रचना, प्रत्येक हदीसचा अरबी मजकूर व मराठी अनुवाद आणि प्रकाशन इतिहासाचा संपूर्ण सारांश."
+            ],
+            "url": "articles/mr/10.html",
+            "linkText": "संपूर्ण सारांश वाचा"
+      },
+      {
+            "title": "शिया इस्लामचा महान संशोधनात्मक ग्रंथ",
+            "paragraphs": [
+                  "<strong><em>‘अबाकातुल अनवार’</em></strong> वर सात महान इस्लामी विद्वानांच्या प्रशंसा."
+            ],
+            "url": "articles/mr/9.html",
+            "linkText": "संपूर्ण लेख वाचा"
+      },
+      {
+            "title": "अल्लामा मीर हामिद हुसैन लखनवी यांचे चरित्र",
+            "paragraphs": [
+                  "लखनऊमधील जन्म (१२४६ हिजरी / १८३०), कौटुंबिक वंशपरंपरा, गुरू, २१ प्रमुख ग्रंथ आणि नासिरिया ग्रंथालयाचा संपूर्ण इतिहास."
+            ],
+            "url": "articles/mr/biography.html",
+            "linkText": "संपूर्ण चरित्र वाचा"
+      },
+      {
+            "title": "मीर हामिद हुसैन यांचे इतर लेखन",
+            "paragraphs": [
+                  "रिसाला-ए-तकीय्या (उर्दू), शवारिकुल नुसूस (इंग्रजी) आणि इस्तिक्सा अल-इफ्हाम (इंग्रजी) यांच्या डिजिटल PDF प्रती डाउनलोड करा."
+            ],
+            "url": "articles/mr/otherwritings.html",
+            "linkText": "साहित्य पहा"
+      },
+      {
+            "title": "ऐतिहासिक छायाचित्रे आणि हस्तलिखितांची गॅलरी",
+            "paragraphs": [
+                  "अल्लामा मीर हामिद हुसैन हिंदी यांची दुर्मिळ छायाचित्रे, हस्तलिखिते आणि हस्ताक्षराचे नमुने."
+            ],
+            "url": "articles/mr/images.html",
+            "linkText": "छायाचित्रे पहा"
+      },
+      {
+            "title": "हदीस-ए-गदीर — तवातुर आणि फैजुल कदीर",
+            "paragraphs": [
+                  "जलालुद्दीन सुयूती यांच्याद्वारे तवातुरची पुष्टी, शाह अब्दुल अजीज देहलवी यांना उत्तर आणि शेख अब्बास कुम्मी यांची शतकानुशतके दिलेली निवेदकांची यादी."
+            ],
+            "url": "articles/mr/3.html",
+            "linkText": "संपूर्ण लेख वाचा"
+      },
+      {
+            "title": "अबाकातुल अनवार वरील साहित्य",
+            "paragraphs": [
+                  "सय्यद अली अल-हुसैनी अल-मिलानी यांचा <em>खुलासत अबाकातुल अनवार</em> आणि शेख अब्बास कुम्मी यांचा <em>फैजुल गदीर</em>."
+            ],
+            "url": "articles/mr/4.html",
+            "linkText": "संपूर्ण लेख वाचा"
+      },
+      {
+            "title": "अबाकातमधील लेखकाची पद्धत आणि त्याचे विभाग",
+            "paragraphs": [
+                  "दोन मुख्य विभाग, १२ हदीस खंड, प्रकाशन इतिहास, संशोधन पद्धती आणि संदर्भांचे सविस्तर विवेचन."
+            ],
+            "url": "articles/mr/5.html",
+            "linkText": "संपूर्ण लेख वाचा"
+      },
+      {
+            "title": "विद्वानांच्या प्रशंसा (मकारेम शिराजी आणि सईद अख्तर रिझवी)",
+            "paragraphs": [
+                  "आयतुल्लाह अल-उज्मा नासिर मकारेम शिराजी आणि अल्लामा सय्यद सईद अख्तर रिझवी (र.अ.) यांचे संपूर्ण प्रशंसापर लेख."
+            ],
+            "url": "articles/mr/6.html",
+            "linkText": "संपूर्ण लेख वाचा"
+      },
+      {
+            "title": "अबाकातुल अनवार का लिहिला गेला",
+            "paragraphs": [
+                  "अवधमधील विद्वत्तेची ऐतिहासिक पार्श्वभूमी आणि अल्लामा तबातबाई यांनी संकलित केलेली <em>तुहफा-ए-इस्ना अशरिया</em> ची अकरा खंडने."
+            ],
+            "url": "articles/mr/7.html",
+            "linkText": "संपूर्ण लेख वाचा"
+      },
+      {
+            "title": "तुहफा-ए-इस्ना अशरिया आणि अबाकातुल अनवार",
+            "paragraphs": [
+                  "<em>तुहफा-ए-इस्ना अशरिया</em> मधील चुकीचे दावे आणि आरोप उघड करणारे तुलनात्मक विश्लेषण व तक्ते."
+            ],
+            "url": "articles/mr/8.html",
+            "linkText": "संपूर्ण लेख वाचा"
+      }
+];
+
+    const EULOGIES_DATA = [
+      {
+            "quote": "“‘अबाकातुल अनवार’: इस्लामी युगाच्या आरंभापासून आजपर्यंत या विषयावर (इमामत) संकलित झालेला हा सर्वात महान ग्रंथ आहे.”",
+            "author": "शेख आगा बुजुर्ग तेहरानी",
+            "source": "<em>अलामुश-शिया</em>, खंड १, पृष्ठ ३४८"
+      },
+      {
+            "quote": "“मी याचा अभ्यास केला असता मला हा ज्ञानाचा उसळणारा झरा आणि वाहणारी नदी वाटला; तेव्हाच मला लेखकाच्या ज्ञानाची विशालता समजली.”",
+            "author": "सय्यद मुहसीन अमीन आमुली",
+            "source": "<em>अयानुश-शिया</em>, खंड १८, पृष्ठ ३७१"
+      },
+      {
+            "quote": "“इस्लामच्या आगमनापासून आजपर्यंत अबाकात सारखे पुस्तक लिहिले गेलेले नाही. अल्लाहच्या तौफीक आणि कृपेशिवाय असा ग्रंथ लिहिणे शक्य नाही.”",
+            "author": "शेख अब्बास कुम्मी",
+            "source": "<em>हदियतुल अहबाब</em>, पृष्ठ १७७ व <em>फवाइद-ए रजविया</em>"
+      },
+      {
+            "quote": "“अबाकातचा सुगंध जगभर पसरला आहे आणि त्याची कीर्ती पूर्व-पश्चिमेकडे पोहोचली आहे. जो कोणी या ग्रंथाचा अभ्यास करेल, त्याला तो एक उघड चमत्कार वाटेल.”",
+            "author": "अल्लामा अब्दुल हुसैन अमीनी",
+            "source": "<em>अल-गदीर</em>, खंड १, पृष्ठ १५६"
+      }
+];
+
+    const CUSTOM_SECTIONS_DATA = [];
+
+    (function () {
+      const articlesGrid = document.getElementById('articlesGrid');
+      const eulogyGrid = document.getElementById('eulogyGrid');
+      const mainContainer = document.getElementById('mainContainer');
+      const navLinks = document.getElementById('navLinks');
+      const backLangBtn = document.getElementById('backLangBtn');
+      const homeTabBtn = document.getElementById('homeTabBtn');
+      const driveFrame = document.getElementById('gdriveLibraryFrame');
+      const driveGridBtn = document.getElementById('driveGridBtn');
+      const driveListBtn = document.getElementById('driveListBtn');
+
+      function getAllArticles() {
+        const shared = (typeof SHARED_ARTICLES !== 'undefined' && Array.isArray(SHARED_ARTICLES))
+          ? SHARED_ARTICLES.filter(function (a) {
+              return !a.languages || a.languages.indexOf('all') !== -1 || a.languages.indexOf(PAGE_LANG) !== -1;
+            })
+          : [];
+        return ARTICLES_DATA.concat(shared);
+      }
+
+      function renderArticles() {
+        articlesGrid.innerHTML = '';
+        getAllArticles().forEach(function (art) {
+          const card = document.createElement('article');
+          card.className = 'card';
+          let contentHtml = '<h3>' + art.title + '</h3>';
+          if (art.paragraphs) {
+            art.paragraphs.forEach(function (p) { contentHtml += '<p>' + p + '</p>'; });
+          }
+          if (art.facts) {
+            contentHtml += '<ul class="fact-list">';
+            art.facts.forEach(function (f) { contentHtml += '<li><strong>' + f.label + ':</strong> ' + f.value + '</li>'; });
+            contentHtml += '</ul>';
+          }
+          if (art.url) {
+            contentHtml += '<a class="article-link" href="' + art.url + '">' + (art.linkText || DEFAULT_ARTICLE_LINK_TEXT) + ' &#8599;</a>';
+          }
+          card.innerHTML = contentHtml;
+          articlesGrid.appendChild(card);
+        });
+      }
+
+      function renderEulogies() {
+        eulogyGrid.innerHTML = '';
+        EULOGIES_DATA.forEach(function (eul) {
+          const card = document.createElement('article');
+          card.className = 'eulogy-card';
+          card.innerHTML =
+            '<p class="eulogy-quote">' + eul.quote + '</p>' +
+            '<div class="eulogy-author">' + eul.author + '</div>' +
+            '<div class="eulogy-source">' + eul.source + '</div>';
+          eulogyGrid.appendChild(card);
+        });
+      }
+
+      function renderCustomSections() {
+        CUSTOM_SECTIONS_DATA.forEach(function (sec) {
+          if (sec.showInNav) {
+            const link = document.createElement('a');
+            link.href = '#' + sec.id;
+            link.textContent = sec.title;
+            navLinks.insertBefore(link, backLangBtn);
+          }
+          const sectionEl = document.createElement('section');
+          sectionEl.id = sec.id;
+          sectionEl.className = 'section';
+          let cardsHtml = '';
+          (sec.cards || []).forEach(function (c) {
+            cardsHtml += '<article class="card"><h3>' + c.title + '</h3>';
+            (c.paragraphs || []).forEach(function (p) { cardsHtml += '<p>' + p + '</p>'; });
+            cardsHtml += '</article>';
+          });
+          sectionEl.innerHTML =
+            '<div class="section-header">' +
+              '<h2 class="section-title">' + sec.title + '</h2>' +
+              '<span class="section-subtitle">' + (sec.subtitle || '') + '</span>' +
+            '</div>' +
+            '<div class="articles-grid">' + cardsHtml + '</div>';
+          mainContainer.appendChild(sectionEl);
+        });
+      }
+
+      if (driveFrame && driveGridBtn && driveListBtn) {
+        driveGridBtn.addEventListener('click', function () {
+          driveFrame.src = 'https://drive.google.com/embeddedfolderview?id=' + LIBRARY_FOLDER_ID + '#grid';
+          driveGridBtn.classList.add('active');
+          driveListBtn.classList.remove('active');
+          driveFrame.closest('.drive-box').classList.remove('list-mode');
+        });
+        driveListBtn.addEventListener('click', function () {
+          driveFrame.src = 'https://drive.google.com/embeddedfolderview?id=' + LIBRARY_FOLDER_ID + '#list';
+          driveListBtn.classList.add('active');
+          driveGridBtn.classList.remove('active');
+          driveFrame.closest('.drive-box').classList.add('list-mode');
+        });
+      }
+
+      renderArticles();
+      renderEulogies();
+      renderCustomSections();
+
+      homeTabBtn.addEventListener('click', function () {
+        window.location.href = 'index.html';
+      });
+
+      backLangBtn.addEventListener('click', function () {
+        window.location.href = 'index.html';
+      });
+    })();
+  </script>
+</body>
+</html>
