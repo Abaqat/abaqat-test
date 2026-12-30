@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="te" dir="ltr" translate="no" class="notranslate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google" content="notranslate" />
+  <title>అబఖాతుల్ అన్వార్ గ్రంథ నిర్మాణం — అబకాతుల్ అన్వార్</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../style.css" />
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+    html,
+    body {
+      max-width: 100%;
+      overflow-x: hidden;
+      -webkit-text-size-adjust: 100%;
+    }
+    body {
+      font-family: 'Noto Sans Telugu', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      color: #000000;
+      background-color: #ffffff;
+      line-height: 1.85;
+      margin: 0;
+    }
+    .topbar-inner,
+    .main-container,
+    .article-shell {
+      max-width: 100%;
+      width: 100%;
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      padding: 12px clamp(14px, 3vw, 36px);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px 10px;
+      min-width: 0;
+      max-width: 100%;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .main-container {
+      padding: clamp(18px, 3vw, 36px) clamp(14px, 4vw, 44px) clamp(36px, 5vw, 60px);
+    }
+    .article-header {
+      margin-bottom: clamp(18px, 2.5vw, 26px);
+      padding-bottom: 16px;
+      border-bottom: 2px solid #475569;
+    }
+    .article-kicker {
+      display: inline-block;
+      font-size: clamp(0.74rem, 1.5vw, 0.82rem);
+      font-weight: 700;
+      color: #1e3a8a;
+      background: #eff6ff;
+      border: 1.5px solid #475569;
+      padding: 3px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .article-title {
+      font-size: clamp(1.32rem, 3vw, 1.9rem);
+      font-weight: 800;
+      color: #1e3a8a;
+      line-height: 1.4;
+      margin: 0 0 8px;
+      overflow-wrap: anywhere;
+    }
+    .article-source {
+      font-size: clamp(0.84rem, 1.6vw, 0.92rem);
+      color: #000000;
+      overflow-wrap: anywhere;
+    }
+    .article-source a {
+      color: #1e3a8a;
+      text-decoration: none;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+    .article-source a:hover {
+      text-decoration: underline;
+    }
+    .article-body {
+      font-size: clamp(0.96rem, 1.4vw, 1.08rem);
+      color: #000000;
+      line-height: 1.88;
+      overflow-wrap: anywhere;
+    }
+    .article-body h1,
+    .article-body h2 {
+      font-size: clamp(1.14rem, 2.2vw, 1.38rem);
+      font-weight: 800;
+      color: #1e3a8a;
+      margin: clamp(20px, 3vw, 28px) 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid #475569;
+      line-height: 1.45;
+      overflow-wrap: anywhere;
+    }
+    .article-body h3,
+    .article-body h4 {
+      font-size: clamp(1.04rem, 1.8vw, 1.16rem);
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 20px 0 10px;
+      line-height: 1.45;
+    }
+    .article-body p,
+    .article-body li,
+    .article-body strong,
+    .article-body em,
+    .article-body span {
+      color: #000000;
+    }
+    .article-body h1 strong,
+    .article-body h2 strong,
+    .article-body h3 strong,
+    .article-body h4 strong {
+      color: #1e3a8a;
+    }
+    .article-body p {
+      margin: 0 0 14px;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .article-body ul,
+    .article-body ol {
+      margin: 10px 0 18px clamp(18px, 3vw, 26px);
+      padding-left: 0;
+      color: #000000;
+    }
+    .article-body li {
+      margin-bottom: 8px;
+      line-height: 1.78;
+    }
+    .article-body blockquote {
+      background: #f8fafc;
+      border: 1.5px solid #475569;
+      border-left: 4px solid #1e3a8a;
+      padding: clamp(10px, 2vw, 14px) clamp(12px, 2.5vw, 18px);
+      border-radius: 8px;
+      margin: 14px 0;
+      color: #000000;
+    }
+    .ar-quote {
+      direction: rtl;
+      text-align: right;
+      unicode-bidi: plaintext;
+      font-family: 'Amiri', 'Noto Naskh Arabic', Tahoma, serif;
+      font-size: clamp(1.1rem, 2.2vw, 1.32rem);
+      line-height: 2.15;
+      background: #f8fafc;
+      border: 1.5px solid #475569;
+      border-right: 4px solid #1e3a8a;
+      padding: clamp(10px, 2vw, 14px) clamp(12px, 2.5vw, 18px);
+      border-radius: 8px;
+      margin: 12px 0 16px;
+      color: #000000;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .article-body hr.major {
+      border: none;
+      border-top: 2px solid #475569;
+      margin: 24px 0;
+    }
+    .article-body a {
+      color: #1e3a8a;
+      font-weight: 700;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+    .article-body a:hover {
+      color: #172554;
+    }
+    .article-body img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin: 12px 0;
+      border: 2px solid #475569;
+    }
+    .img-float-left {
+      float: left;
+      margin: 4px 20px 14px 0;
+      max-width: 240px;
+    }
+    .article-body::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    .table-scroll,
+    .table-wrap {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 16px 0 22px;
+      border: 2px solid #475569;
+      border-radius: 10px;
+    }
+    .article-body table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: clamp(0.86rem, 1.4vw, 0.96rem);
+      text-align: left;
+    }
+    .article-body th {
+      background: #eff6ff;
+      color: #1e3a8a;
+      font-weight: 700;
+      padding: 10px 12px;
+      border-bottom: 2px solid #475569;
+    }
+    .article-body td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #64748b;
+      color: #000000;
+      vertical-align: top;
+      overflow-wrap: anywhere;
+    }
+    .article-body tr:last-child td {
+      border-bottom: none;
+    }
+    .article-body tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+    .pdf-btn {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #1e3a8a;
+      color: #ffffff !important;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-decoration: none !important;
+      white-space: nowrap;
+    }
+    .pdf-btn:hover {
+      background: #172554;
+    }
+    .back-bar {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 2px solid #475569;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .back-bar a {
+      text-decoration: none;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .footer {
+      padding: 18px clamp(14px, 4vw, 36px);
+      text-align: center;
+      overflow-wrap: anywhere;
+    }
+
+    /* Tablet breakpoint */
+    @media (max-width: 1024px) {
+      .topbar-inner {
+        padding: 10px 20px;
+      }
+      .main-container {
+        padding: 24px 24px 48px;
+      }
+    }
+
+    /* Mobile breakpoint */
+    @media (max-width: 680px) {
+      .topbar-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 14px;
+        gap: 8px;
+      }
+      .nav-links {
+        width: 100%;
+      }
+      .nav-links a {
+        flex: 1 1 auto;
+        text-align: center;
+        min-height: 40px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .main-container {
+        padding: 18px 14px 36px;
+      }
+      .img-float-left {
+        float: none;
+        margin: 12px auto;
+        max-width: 100%;
+      }
+    }
+
+    /* Small phone breakpoint */
+    @media (max-width: 420px) {
+      .main-container {
+        padding: 14px 12px 32px;
+      }
+      .ar-quote {
+        font-size: 1.04rem;
+        line-height: 2.0;
+        padding: 10px 12px;
+      }
+      .back-bar {
+        flex-direction: column;
+      }
+      .back-bar a {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="../../index.html" class="brand">
+        <span class="brand-title">అబకాతుల్ అన్వార్</span>
+        <span class="brand-ar">عبقات الأنوار في إمامة الأئمة الأطهار</span>
+        <span class="brand-badge">తెలుగు</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigation">
+        <a href="../../te_index.html" class="nav-home-tab">← తెలుగు పేజీకి తిరిగి వెళ్ళండి</a>
+        <a href="../../index.html">అన్ని భాషలు</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <article class="article-shell">
+      <header class="article-header">
+        <span class="article-kicker">సమగ్ర సారాంశం</span>
+        <h1 class="article-title">అబఖాతుల్ అన్వార్ గ్రంథ నిర్మాణం</h1>
+        <p class="article-source">మూల పేజీ: <a href="https://alabaqat.com/10.html" target="_blank" rel="noopener noreferrer">https://alabaqat.com/10.html</a></p>
+      </header>
+
+      <div class="article-body">
+
+<h2>అబఖాతుల్ అన్వార్ గ్రంథ నిర్మాణం</h2>
+<p>షాహ్ అబ్దుల్ అజీజ్ తన ‘తుహ్ఫా’ గ్రంథంలోని ఏడవ అధ్యాయంలో షియా ఇమామత్ సిద్ధాంతాన్ని విమర్శిస్తూ, షియాల వాదన కేవలం ఖుర్ఆన్‌లోని ఆరు ఆయతులు మరియు ప్రవక్త (S) యొక్క పన్నెండు హదీసులపై ఆధారపడి ఉందని పేర్కొన్నారు.</p>
+<p>దీనికి అనుగుణంగా సయ్యద్ హామిద్ హుసైన్ తన గ్రంథాన్ని రెండు విభాగాలుగా రచించారు.</p>
+<p><strong>I – మొదటి విభాగం:</strong> ఇమామత్‌కు ఖుర్ఆన్‌లో ఉన్న ఆధారాలకు సంబంధించినది. (ఇది ప్రచురించబడలేదు.)</p>
+<p><strong>II – రెండవ విభాగం:</strong> ప్రవక్త హదీసులలో ఇమామత్‌కు ఉన్న ఆధారాలకు సంబంధించినది.</p>
+<p>రెండవ విభాగం పన్నెండు భాగాలను కలిగి ఉంది. ఇమామత్ సిద్ధాంతానికి ఆధారాలుగా షాహ్ అబ్దుల్ అజీజ్ తిరస్కరించిన, అలీ ఇబ్నె అబీ తాలిబ్ (A) లేదా అహ్లుల్ బైత్ (A)కు సంబంధించిన ప్రవక్త (S) యొక్క పన్నెండు హదీసులలో ఒక్కొక్క హదీసు యొక్క సనద్ (ఉల్లేఖన పరంపర) మరియు దలాలత్ (అర్థం) గురించి ఒక్కొక్క భాగంలో పరిశీలించబడింది.</p>
+
+<h2>మొదటి భాగం</h2>
+<p>మొదటి భాగంలో <strong>హదీసె గదీర్ (Hadith al-Ghadir)</strong> అని పిలువబడే హదీసు యొక్క ఇస్నాద్ మరియు దలాలత్ పరిశీలించబడ్డాయి.</p>
+<p class="ar-quote" dir="rtl" lang="ar">قَالَ رَسُولُ اللهِ ﷺ: «أَيُّهَا النَّاسُ، إِنَّ اللهَ مَوْلايَ وَأَنَا مَوْلَى الْمُؤْمِنِينَ، وَأَنَا أَوْلَى بِهِمْ مِنْ أَنْفُسِهِمْ، فَمَنْ كُنْتُ مَوْلاهُ فَعَلِيٌّ مَوْلاهُ، اللَّهُمَّ وَالِّ مَنْ وَالاَهُ، وَعَادِ مَنْ عَادَاهُ».</p>
+<p><strong>అనువాదం:</strong> &quot;ఓ ప్రజలారా! అల్లాహ్ నా మౌలా (ప్రభువు), నేను విశ్వాసుల మౌలాను. వారి స్వీయ ప్రాణాల కంటే వారిపై నాకే ఎక్కువ అధికారం ఉంది. కాబట్టి, నేను ఎవరికి మౌలానో వారికి అలీ కూడా మౌలా. ఓ అల్లాహ్! అలీతో స్నేహం చేసేవారితో స్నేహం చేయి, ఆయనతో శత్రుత్వం వహించేవారితో శత్రుత్వం వహించు.&quot;</p>
+<p>ఇది మూడు సంపుటాలలో పొందుపరచబడింది. వీటిలో మొదటి సంపుటం 1251 పేజీలతో 1293/1876లో ప్రచురించబడింది. మిగిలిన రెండు సంపుటాలు వరుసగా 609 మరియు 399 పేజీలతో 1294/1877లో ప్రచురించబడ్డాయి.</p>
+
+<h2>రెండవ భాగం</h2>
+<p>రెండవ భాగం <strong>హదీసె మంజిలత్ (Hadith al-Manzilah)</strong> గురించి వివరిస్తుంది.</p>
+<p class="ar-quote" dir="rtl" lang="ar">قَالَ رَسُولُ اللهِ ﷺ لِعَلِيٍّ عَلَيْهِ السَّلَامُ: «أَلا تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى، إِلَّا أَنَّهُ لَا نَبِيَّ بَعْدِي».</p>
+<p><strong>అనువాదం:</strong> &quot;అల్లాహ్ ప్రవక్త (S) అలీ (A)తో ఇలా అన్నారు: ‘మూసా పట్ల హారూన్‌కు ఉన్న స్థానం నా పట్ల నీకు ఉండటం పట్ల నీవు సంతోషించవా? అయితే, నా తరువాత ఏ ప్రవక్తా ఉండరు.’&quot;</p>
+<p>ఇది 977 పేజీలతో 1295/1878లో ప్రచురించబడింది.</p>
+
+<h2>మూడవ భాగం</h2>
+<p>మూడవ భాగం <strong>హదీసె విలాయత్ (Hadith al-Wilayah)</strong> గురించి వివరిస్తుంది.</p>
+<p class="ar-quote" dir="rtl" lang="ar">قَالَ رَسُولُ اللهِ ﷺ: «إِنَّ عَلِيًّا مِنِّي وَأَنَا مِنْهُ، وَهُوَ وَلِيُّ كُلِّ مُؤْمِنٍ بَعْدِي».</p>
+<p><strong>అనువాదం:</strong> &quot;అల్లాహ్ ప్రవక్త (S) ఇలా అన్నారు: ‘నిశ్చయంగా అలీ నా నుండి ఉన్నారు, నేను ఆయన నుండి ఉన్నాను. నా తరువాత ప్రతి విశ్వాసికి ఆయన సంరక్షకుడు (వలీ).’&quot;</p>
+<p>ఇది 585 పేజీలతో 1303/1885లో ప్రచురించబడింది.</p>
+
+<h2>నాలుగవ భాగం</h2>
+<p>నాలుగవ భాగం <strong>హదీసె తైర్ (Hadith al-Tayr)</strong> గురించి వివరిస్తుంది.</p>
+<p class="ar-quote" dir="rtl" lang="ar">قَالَ رَسُولُ اللهِ ﷺ: «اللَّهُمَّ أَتِنِي بِأَحَبِّ خَلْقِكَ إِلَيْكَ يَأْكُلُ هَذَا الطَّيْرَ مَعَى».</p>
+<p><strong>అనువాదం:</strong> &quot;అల్లాహ్ ప్రవక్త (S) ఇలా అన్నారు: ‘ఓ అల్లాహ్! నీ సృష్టిలో నీకు అత్యంత ప్రియమైన వ్యక్తిని నా వద్దకు పంపించు, తద్వారా అతడు నాతో కలిసి ఈ పక్షిని భుజించగలడు.’&quot; అప్పుడు అలీ (A) వచ్చి ఆయనతో కలిసి భుజించారు.</p>
+<p>ఇది 512 మరియు 224 పేజీలు కలిగిన రెండు సంపుటాలుగా 1306/1888లో Matba’ah-ye Bustan, Lucknow నుండి ప్రచురించబడింది.</p>
+
+<h2>ఐదవ భాగం</h2>
+<p>ఐదవ భాగం <strong>హదీసె మదీనతుల్ ఇల్మ్ (Hadith Madinat al-‘ilm)</strong> గురించి వివరిస్తుంది.</p>
+<p class="ar-quote" dir="rtl" lang="ar">قَالَ رَسُولُ اللهِ ﷺ: «أَنَا مَدِينَةُ الْعِلْمِ وَعَلِيٌُّ بَابِهَا، فَمَنْ أَرَادَ الْعِلْمَ فَلْيَأْتِ الْبَابَ».</p>
+<p><strong>అనువాదం:</strong> &quot;అల్లాహ్ ప్రవక్త (S) ఇలా అన్నారు: ‘నేను జ్ఞాన నగరాన్ని, అలీ దాని ద్వారం. కాబట్టి జ్ఞానాన్ని కోరుకునేవారు ఆ ద్వారం వద్దకు రావాలి.’&quot;</p>
+<p>ఇది రెండు సంపుటాలను కలిగి ఉంది. వీటిలో మొదటి సంపుటం 745 పేజీలతో 1317/1899లో, రెండవ సంపుటం 600 పేజీలతో 1327/1909లో ప్రచురించబడింది.</p>
+
+<h2>ఆరవ భాగం</h2>
+<p>ఆరవ భాగం <strong>హదీసె తష్బీహ్ (Hadith al-Tashbih)</strong> గురించి వివరిస్తుంది.</p>
+<p class="ar-quote" dir="rtl" lang="ar">قَالَ رَسُولُ اللهِ ﷺ: «مَنْ أَرَادَ أَنْ يَنظَرَ إِلَى آدَمَ فِي عِلْمِهِ، وَإِلَى نُوحٍ فِي تَقْوَاهُ، وَإِلَى إِبْرَاهِيمَ فِي حِلْمِِهِ، وَإِلَى مُوسَى فِي بَطْشِهِ، وَإِلَى عِيسَى فِي عِبَادَتِِهِ، فَلْيَنْظُرْ إِلَى عَلِيِّ بْنِ أَبِي طَالِبٍ».</p>
+<p><strong>అనువాదం:</strong> &quot;అల్లాహ్ ప్రవక్త (S) ఇలా అన్నారు: ‘ఆదమ్‌ను ఆయన జ్ఞానంలో, నూహ్‌ను ఆయన దైవభీతిలో, ఇబ్రాహీమ్‌ను ఆయన సహనశీలతలో, మూసాను ఆయన బలంలో మరియు ఈసాను ఆయన ఆరాధనలో, భక్తిలో చూడాలని కోరుకునేవారు అలీ ఇబ్నె అబీ తాలిబ్‌ను చూడాలి.’&quot;</p>
+<p>ఇది 456 మరియు 248 పేజీలు కలిగిన రెండు సంపుటాలుగా 1301/1883లో ప్రచురించబడింది.</p>
+
+<h2>ఏడవ భాగం</h2>
+<p>ఏడవ భాగం <strong>హదీసె మునాసబత్ (Hadith al-Munasabah)</strong> గురించి వివరిస్తుంది. దీనిని సయ్యద్ హామిద్ హుసైన్ కుమారుడైన సయ్యద్ నాసిర్ హుసైన్ యొక్క కుమారుడు సయ్యద్ ముహమ్మద్ సయీద్ పూర్తి చేశారు. అయితే ఇది ఇంకా ప్రచురించబడలేదు.</p>
+<p class="ar-quote" dir="rtl" lang="ar">قَالَ رَسُولُ اللهِ ﷺ: «مَنْ نَاصَبَ عَلِيًّا الْخِلَافَةَ فَهُوَ كَافِرٌ».</p>
+<p><strong>అనువాదం:</strong> &quot;అల్లాహ్ ప్రవక్త (S) ఇలా అన్నారు: ‘ఖిలాఫత్ విషయంలో అలీతో పోటీ పడేవాడు (అనగా, ఖిలాఫత్ విషయంలో తనను తాను అలీకి ప్రత్యర్థిగా నిలబెట్టుకునేవాడు) అవిశ్వాసి.’&quot;</p>
+
+<h2>ఎనిమిదవ భాగం</h2>
+<p>ఎనిమిదవ భాగం <strong>హదీసె నూర్ (Hadith al-Nur)</strong> గురించి వివరిస్తుంది. ఇది 786 పేజీలతో 1303/1885లో Matba’ah-ye Mashriq al-Anwar, Lucknow ద్వారా ప్రచురించబడింది.</p>
+<p class="ar-quote" dir="rtl" lang="ar">قَالَ رَسُولُ اللهِ ﷺ: «كُنْتُ أَنَا وَعَلِيٌّ نُورًا بَيْنَ يَدَيِ اللهِ تَعَالَى قَبْلَ أَنْ يَخْلُقَ آدَمَ عَلَيْهِ السَّلَامُ بِأَرْبَعَةِ عَشَرَ أَلْفَ عَامٍ، فَلَمَّا خَلَقَ اللهُ آدَمَ قَسَمَ ذَلِكَ النُّورَ جُزْءَيْنِ، فَجُزْءٌ أَنَا وَجُزْءٌ عَلِيٌّ».</p>
+<p><strong>అనువాదం:</strong> &quot;అల్లాహ్ ప్రవక్త (S) ఇలా అన్నారు: ‘ఆదమ్ సృష్టించబడటానికి పద్నాలుగు వేల సంవత్సరాల ముందు నేను మరియు అలీ సర్వశక్తిమంతుడైన అల్లాహ్ సన్నిధిలో ఒక దివ్యజ్యోతిగా ఉన్నాము. అల్లాహ్ ఆదమ్‌ను సృష్టించినప్పుడు ఆ దివ్యజ్యోతిని రెండు భాగాలుగా విభజించాడు. అందులో ఒక భాగం నేను, మరొక భాగం అలీ.’&quot;</p>
+
+<h2>తొమ్మిదవ భాగం</h2>
+<p>తొమ్మిదవ భాగం <strong>హదీసె రాయత్ (Hadith al-Rayah)</strong> గురించి వివరిస్తుంది. ఇది కూడా ప్రచురించబడలేదు.</p>
+<p class="ar-quote" dir="rtl" lang="ar">قَالَ رَسُولُ اللهِ ﷺ يَوْمَ خَيْبَرَ: «لְأُعْطِيَنَّ الرَّايَةَ غَدًا رَجُلًا يَفْتَحُ اللهُ عَلَى يَدَيْهِ، يُحِبُّ اللهَ وَرَسُولَهُ وَيُحِبُّهُ اللهُ وَرَسُولُهُ».</p>
+<p><strong>అనువాదం:</strong> &quot;ఖైబర్ రోజున అల్లాహ్ ప్రవక్త (S) ఇలా అన్నారు: ‘రేపు నేను జెండాను ఒక వ్యక్తికి ఇస్తాను. అతని చేతుల మీదుగా అల్లాహ్ విజయాన్ని ప్రసాదిస్తాడు. అతడు అల్లాహ్‌ను మరియు ఆయన ప్రవక్తను ప్రేమిస్తాడు. అల్లాహ్ మరియు ఆయన ప్రవక్త కూడా అతడిని ప్రేమిస్తారు.’&quot;</p>
+
+<h2>పదవ భాగం</h2>
+<p>పదవ భాగం క్రింది హదీసుకు సంబంధించినది:</p>
+<p class="ar-quote" dir="rtl" lang="ar">قَالَ رَسُولُ اللهِ ﷺ: «رَحْمَةُ اللهِ عَلَى عَلِيٍّ، اللَّهُمَّ ادْرِ الْحَقَّ مَعَهُ حَيْثُ دَارَ». وَقَالَ أَيْضًا: «الْحَقُّ مَعَ عَلِيٍّ، وَعَلِيٌّ مَعَ الْحَقِّ».</p>
+<p><strong>అనువాదం:</strong> &quot;అల్లాహ్ ప్రవక్త (S) ఇలా అన్నారు: ‘అలీపై అల్లాహ్ కారుణ్యం ఉండుగాక! ఓ అల్లాహ్! అలీ ఎటువైపు తిరిగినా సత్యాన్ని (అల్-హఖ్) ఆయనతోనే ఉంచు.’&quot;</p>
+<p>ఆయన ఇంకా ఇలా అన్నారు:</p>
+<p>&quot;సత్యం అలీతో ఉంది, అలీ సత్యంతో ఉన్నారు.&quot;</p>
+<p>ఈ భాగం కూడా ప్రచురించబడలేదు.</p>
+
+<h2>పదకొండవ భాగం</h2>
+<p>పదకొండవ భాగం <strong>హదీసె ముఖాతల (Hadith al-Muqatalah)</strong> గురించి వివరిస్తుంది. ఇది కూడా ప్రచురించబడలేదు.</p>
+<p class="ar-quote" dir="rtl" lang="ar">قَالَ رَسُولُ اللهِ ﷺ: «إِنَّ مِنْكُمْ رَجُلًا يُقَاتِلُ النَّاسَ عَلَى تَأْوِيلِ الْقُرْآنِ، كَمَا قَاتَلْتُ عَلَى تَنْزِيلِِهِ»، فَقَالَ أَبُو بَكْرٍ: أَنَا؟ قَالَ: لَا، قَالَ عُمَرُ: أَنَا؟ قَالَ: لَا، وَلَكِنْ خَاصِفُ النَّعْلِ.</p>
+<p><strong>అనువాదం:</strong> &quot;అల్లాహ్ ప్రవక్త (S) ఇలా అన్నారు: ‘ఖుర్ఆన్ అవతరణ (తంజీల్) విషయంలో నేను ప్రజలతో పోరాడినట్లుగానే, ఖుర్ఆన్ వ్యాఖ్యానం (తావీల్) విషయంలో ప్రజలతో పోరాడే ఒక వ్యక్తి మీలో ఉన్నాడు.’</p>
+<p>అబూ బకర్: ‘అది నేనా?’ అని అడిగారు.</p>
+<p>ప్రవక్త: ‘కాదు’ అని అన్నారు.</p>
+<p>ఉమర్: ‘అది నేనా?’ అని అడిగారు.</p>
+<p>ప్రవక్త: ‘కాదు, చెప్పును మరమ్మతు చేస్తున్న వ్యక్తి’ అని అన్నారు — అనగా అలీ.&quot;</p>
+
+<h2>పన్నెండవ భాగం</h2>
+<p>పన్నెండవ భాగం <strong>హదీసె సఖలైన్ (Hadith al-Thaqalayn)</strong> మరియు <strong>హదీసె సఫీనా (Hadith al-Safinah)</strong> గురించి వివరిస్తుంది.</p>
+<p>ఇది రెండు పెద్ద సంపుటాలుగా ప్రచురించబడింది. మొదటి సంపుటం 664 పేజీలతో 1314/1896లో, రెండవ సంపుటం 891 పేజీలతో 1351/ 1932లో ప్రచురించబడింది.</p>
+<p class="ar-quote" dir="rtl" lang="ar">قَالَ رَسُولُ اللهِ ﷺ: «إِنَّا تَارِكٌ فِيكُمْ الثَّقَلَيْنِ: كِتَابَ اللهِ وَعِتْرَتِي أَهْلَ بَيْتِي، مَا إنْ تَمَسَّكْتُمْ بِهِمَا لَنْ تَضِلُّوا بَعْدِي أَبَدًا».</p>
+<p class="ar-quote" dir="rtl" lang="ar">وَقَالَ ﷺ: «مَثَلُ أَهْلِ بَيْتِي مَثَلُ سَفِينَةِ نُوحٍ، مَنْ رَكَبَهَا نَجَا وَمَنْ تَخَلَّفَ عَنْهَا غَرِقَ».</p>
+<p><strong>అనువాదం:</strong> &quot;అల్లాహ్ ప్రవక్త (S) ఇలా అన్నారు: ‘నేను మీ మధ్య రెండు మహత్తరమైన వాటిని (అల్-సఖలైన్) విడిచిపెట్టి వెళుతున్నాను. అవి అల్లాహ్ గ్రంథం మరియు నా కుటుంబం, అనగా నా అహ్లుల్ బైత్. మీరు ఈ రెండింటినీ దృఢంగా అంటిపెట్టుకొని ఉన్నంతకాలం నా తరువాత ఎన్నటికీ మార్గభ్రష్టులు కారు.’&quot;</p>
+<p>ఆయన ఇంకా ఇలా అన్నారు:</p>
+<p>&quot;నా అహ్లుల్ బైత్ ఉపమానం నూహ్ నౌక వంటిది. దానిని ఎక్కినవారు రక్షించబడతారు. దానికి దూరంగా ఉండేవారు మునిగిపోతారు.&quot;</p>
+
+      </div>
+
+      <div class="back-bar">
+        <a href="../../te_index.html" class="btn btn-primary">← తెలుగు పేజీకి తిరిగి వెళ్ళండి</a>
+        <a href="../../index.html" class="btn btn-secondary">అన్ని భాషలు</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>
+      <strong>అబకాతుల్ అన్వార్ — عبقات الأنوار في إمامة الأئمة الأطهار</strong> &middot;
+      అధికారిక మూలం: <a href="https://alabaqat.com" target="_blank" rel="noopener noreferrer">alabaqat.com</a> &middot;
+      సంప్రదించండి: <a href="mailto:abaqaat@gmail.com">abaqaat@gmail.com</a>
+    </p>
+  </footer>
+
+</body>
+</html>
